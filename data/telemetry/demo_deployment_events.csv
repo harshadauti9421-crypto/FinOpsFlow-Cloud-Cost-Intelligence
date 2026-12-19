@@ -1,0 +1,4 @@
+deployment_id,dataset_scope,DeploymentDate,ServiceName,Environment,ReleaseVersion,Description,is_demonstration_data,data_classification
+DEP-2024-09-15-ML-API,focus_sandbox_multi_cloud_anonymized,2024-09-15,AmazonEC2,prod,v2.4.0,Simulated release: inference & caching microservice scale-out (DEMONSTRATION EVENT),True,DEMONSTRATION_DEPLOYMENT_EVENT
+DEP-2024-09-22-STORAGE,focus_sandbox_multi_cloud_anonymized,2024-09-22,AmazonS3,prod,v2.5.0,Simulated release: analytics tiering & snapshot pipeline (DEMONSTRATION EVENT),True,DEMONSTRATION_DEPLOYMENT_EVENT
+DEP-2024-06-10-AZ-AKS,microsoft_ea_demo_account,2024-06-10,Azure Kubernetes Service,Untagged,v1.8.0,Simulated release: cluster node-pool autoscaler update (DEMONSTRATION EVENT),True,DEMONSTRATION_DEPLOYMENT_EVENT

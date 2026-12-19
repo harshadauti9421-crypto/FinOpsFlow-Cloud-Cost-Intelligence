@@ -1,0 +1,26 @@
+{
+  "source_dataset": "focus_sample_100k",
+  "source_file": "focus_sample_100000.csv.gz",
+  "total_rows_before_filter": 100000,
+  "provider_counts_before_filter": {
+    "AWS": 94351,
+    "Microsoft": 4964,
+    "Oracle": 683,
+    "Google Cloud": 2
+  },
+  "mvp_included_providers": [
+    "AWS",
+    "Microsoft"
+  ],
+  "aws_rows": 94351,
+  "azure_rows": 4964,
+  "mvp_filtered_rows_total": 99315,
+  "excluded_providers": {
+    "Oracle": 683,
+    "Google Cloud": 2
+  },
+  "excluded_rows_total": 685,
+  "aws_parquet_path": "aws_focus_cleaned.parquet",
+  "azure_parquet_path": "azure_focus_cleaned.parquet",
+  "note": "MVP focuses on AWS and Microsoft Azure. Oracle (683 rows) and Google Cloud (2 rows) are preserved in raw/full audit scope and excluded from the AWS+Azure MVP subset."
+}

@@ -1,0 +1,104 @@
+{
+  "generated_at_utc": "2026-12-14T17:20:20.529700+00:00",
+  "provenance": {
+    "dataset_key": "ref_pricing_units",
+    "display_name": "Microsoft FinOps Toolkit PricingUnits Reference",
+    "publisher": "Microsoft Corporation (FinOps Toolkit v15)",
+    "source_url": "https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/open-data",
+    "license": "MIT",
+    "classification": "supplementary_reference_data",
+    "input_kind": "reference_lookup",
+    "organization_scope": "reference_metadata",
+    "focus_version": null,
+    "file_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\raw\\microsoft_toolkit\\reference\\PricingUnits.csv",
+    "file_size_bytes": 11922,
+    "sha256": "3d4993bcf88478e995b1159c5a642567d26b9f8bd1d7c200b16567584022fe27",
+    "compression": null,
+    "notes": "Maps Azure UnitOfMeasure strings to PricingBlockSize and DistinctUnits."
+  },
+  "performance": {
+    "ingestion_seconds": 0.0024,
+    "dataframe_memory_mb": 0.064
+  },
+  "shape": {
+    "row_count": 383,
+    "column_count": 4,
+    "columns": [
+      "UnitOfMeasure",
+      "AccountTypes",
+      "PricingBlockSize",
+      "DistinctUnits"
+    ],
+    "dtypes": {
+      "UnitOfMeasure": "object",
+      "AccountTypes": "object",
+      "PricingBlockSize": "int64",
+      "DistinctUnits": "object"
+    }
+  },
+  "integrity": {
+    "validation_passed": true,
+    "missing_required_columns": [],
+    "validation_issues": [],
+    "full_row_duplicates": 0,
+    "primary_key_columns": [
+      "UnitOfMeasure",
+      "AccountTypes"
+    ],
+    "primary_key_duplicates": 0,
+    "null_counts": {
+      "UnitOfMeasure": 0,
+      "AccountTypes": 0,
+      "PricingBlockSize": 0,
+      "DistinctUnits": 0
+    },
+    "null_percentages": {
+      "UnitOfMeasure": 0.0,
+      "AccountTypes": 0.0,
+      "PricingBlockSize": 0.0,
+      "DistinctUnits": 0.0
+    }
+  },
+  "coverage": {
+    "dates": {},
+    "providers": {},
+    "currencies": {},
+    "charge_categories": {},
+    "top_units": {
+      "print job": 1,
+      "1": 1,
+      "1 ": 1,
+      "1 /Day": 1,
+      "1 /Hour": 1,
+      "1 /Minute": 1,
+      "1 /Month": 1,
+      "1 /Year": 1,
+      "1 1 Hour": 1,
+      "1 API Calls": 1,
+      "1 Agents": 1,
+      "1 Annual Domain": 1,
+      "1 Annual Domains": 1,
+      "1 Annual Subscriptions": 1,
+      "1 Border Routers": 1
+    },
+    "top_services": {},
+    "resource_id_coverage": null,
+    "tag_keys_top": {}
+  },
+  "numeric_summary": {
+    "costs": {},
+    "usage": {
+      "PricingBlockSize": {
+        "non_null_count": 383,
+        "sum": 229049166894.0,
+        "min": 1.0,
+        "median": 50.0,
+        "mean": 598039600.245431,
+        "max": 100000000000.0,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    }
+  },
+  "limitations": []
+}

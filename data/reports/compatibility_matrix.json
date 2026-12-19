@@ -1,0 +1,56 @@
+[
+  {
+    "feature": "Daily cloud cost",
+    "required_columns": "Date, Cost",
+    "available_columns": "FOCUS: ChargePeriodStart, EffectiveCost, BilledCost (31 distinct days); Azure EA: Date, CostInBillingCurrency (19 distinct days)",
+    "feasibility": "Feasible"
+  },
+  {
+    "feature": "Service-wise cost",
+    "required_columns": "Service, Cost",
+    "available_columns": "FOCUS: ServiceName, ServiceCategory, EffectiveCost; Azure EA: MeterCategory, ConsumedService, CostInBillingCurrency",
+    "feasibility": "Feasible"
+  },
+  {
+    "feature": "Resource-wise cost",
+    "required_columns": "Resource ID, Cost",
+    "available_columns": "FOCUS: ResourceId (91.55% non-null), EffectiveCost; Azure EA: ResourceId, ResourceName, CostInBillingCurrency",
+    "feasibility": "Feasible (report unattributed rows explicitly)"
+  },
+  {
+    "feature": "Cost allocation (Environment / Business Unit)",
+    "required_columns": "Allocation Tags / CostCenter, Cost",
+    "available_columns": "FOCUS: Tags JSON keys ['application', 'environment', 'business_unit', 'org', 'env']; Azure EA: Tags, CostCenter, ResourceGroup",
+    "feasibility": "Partially Feasible (untagged rows tracked separately)"
+  },
+  {
+    "feature": "Cost anomaly detection (Isolation Forest)",
+    "required_columns": "Historical daily cost observations, service/provider",
+    "available_columns": "FOCUS: 31 distinct daily dates (30 contiguous in Sept 2024), ProviderName, ServiceCategory, EffectiveCost",
+    "feasibility": "Feasible (short 30-day window documented)"
+  },
+  {
+    "feature": "Cost forecasting (Linear Regression vs baseline)",
+    "required_columns": "Sufficient historical cost observations",
+    "available_columns": "FOCUS: 31 distinct dates (30 contiguous Sept 2024 days); Azure EA: 19 contiguous June 2024 days",
+    "feasibility": "Partially Feasible (short-horizon 1-7d evaluation only; 30d/multi-month unsupported)"
+  },
+  {
+    "feature": "Cost per usage unit & Cost per GB-Month",
+    "required_columns": "Cost, Usage Quantity, Unit",
+    "available_columns": "FOCUS: EffectiveCost, ConsumedQuantity, ConsumedUnit (GB-Months, Hours, Requests, GB); Azure EA: CostInBillingCurrency, Quantity, UnitOfMeasure + PricingUnits.csv",
+    "feasibility": "Feasible (grouped strictly by matching unit)"
+  },
+  {
+    "feature": "Cost per 1,000 API Calls",
+    "required_columns": "Allocated cloud cost, Genuine API call count",
+    "available_columns": "FOCUS: ConsumedUnit='Requests' / 'API Requests' (cloud-metered only); No application gateway telemetry",
+    "feasibility": "Partially Feasible (cloud-metered request units only)"
+  },
+  {
+    "feature": "Cost per Active User / Premium User",
+    "required_columns": "Cost, Genuine matching user activity",
+    "available_columns": "None (no user telemetry in billing datasets)",
+    "feasibility": "Unavailable (requires matching org telemetry)"
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "dataset_key": "azure_ea_amortized",
+  "input_rows": 135271,
+  "output_rows": 135271,
+  "exact_duplicate_rows_detected": 0,
+  "exact_duplicate_rows_removed": 0,
+  "invalid_rows_flagged": 0,
+  "rejected_rows_count": 0,
+  "preserved_negative_cost_rows": 40143,
+  "currencies_detected": {
+    "USD": 135271
+  },
+  "resource_id_valid_rows": 135271,
+  "resource_id_missing_rows": 0,
+  "outlier_line_item_count": 39947,
+  "missing_values_summary": {
+    "SubscriptionId": 19,
+    "ResourceGroup": 266,
+    "MeterSubCategory": 7311,
+    "MeterId": 19,
+    "MeterRegion": 79140,
+    "UnitOfMeasure": 22,
+    "CostCenter": 19,
+    "Tags": 1955,
+    "OfferId": 19,
+    "AdditionalInfo": 76922,
+    "ServiceInfo1": 135271,
+    "ServiceInfo2": 131895,
+    "ResourceName": 247,
+    "ReservationId": 134654,
+    "ReservationName": 134654,
+    "ProductOrderId": 134569,
+    "ProductOrderName": 134569,
+    "Term": 134611,
+    "PublisherName": 636,
+    "AvailabilityZone": 135271,
+    "InvoiceSectionId": 135271,
+    "PartNumber": 19,
+    "PlanName": 636,
+    "CostAllocationRuleName": 52927,
+    "benefitId": 134569,
+    "benefitName": 134569
+  },
+  "cleaning_seconds": 2.0207,
+  "cleaned_parquet_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\processed\\azure\\cleaned_azure_ea_amortized.parquet",
+  "rejected_log_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\reports\\cleaning_report_azure_ea_amortized.json",
+  "steps": [
+    {
+      "step_name": "missing_value_analysis",
+      "description": "Analyzed per-column missing counts without fabricating missing values.",
+      "affected_rows": 1700060,
+      "details": {
+        "columns_with_nulls": 26
+      }
+    },
+    {
+      "step_name": "duplicate_detection",
+      "description": "Checked full-row exact duplicates across all columns.",
+      "affected_rows": 0,
+      "details": {
+        "removed": 0
+      }
+    },
+    {
+      "step_name": "date_standardization",
+      "description": "Standardized 3 date/timestamp columns.",
+      "affected_rows": 0,
+      "details": {
+        "columns": [
+          "Date",
+          "BillingPeriodStartDate",
+          "BillingPeriodEndDate"
+        ]
+      }
+    },
+    {
+      "step_name": "numerical_validation_and_negative_preservation",
+      "description": "Validated numeric cost/usage columns; preserved negative credits/adjustments.",
+      "affected_rows": 0,
+      "details": {
+        "cost_columns": [
+          "CostInBillingCurrency"
+        ],
+        "preserved_negative_cost_rows": 40143
+      }
+    },
+    {
+      "step_name": "currency_validation",
+      "description": "Normalized ISO currency codes and verified currency homogeneity.",
+      "affected_rows": 0,
+      "details": {
+        "currency_column": "BillingCurrencyCode",
+        "currencies": {
+          "USD": 135271
+        }
+      }
+    },
+    {
+      "step_name": "resource_id_validation",
+      "description": "Verified non-empty ResourceId coverage without inventing missing IDs.",
+      "affected_rows": 0,
+      "details": {
+        "valid_rows": 135271,
+        "missing_rows": 0
+      }
+    },
+    {
+      "step_name": "line_item_outlier_investigation",
+      "description": "Flagged line-item cost IQR outliers for audit without deleting records.",
+      "affected_rows": 39947,
+      "details": {
+        "cost_column": "CostInBillingCurrency"
+      }
+    }
+  ],
+  "flagged_sample_rows": []
+}

@@ -1,0 +1,284 @@
+{
+  "dataset_key": "azure_ea_demo",
+  "flagged_count": 40143,
+  "reason_counts": {
+    "NEGATIVE_USAGE_BILLED_COST": 40143
+  },
+  "sample_rows": [
+    {
+      "Id": "az-ea-5",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -1.5e-06,
+      "EffectiveCost": -1.5e-06,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-6",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Virtual Network",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -0.12,
+      "EffectiveCost": -0.12,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-14",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Virtual Machines",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -0.0200016,
+      "EffectiveCost": -0.0200016,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-18",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -7.425e-06,
+      "EffectiveCost": -7.425e-06,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-20",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Virtual Machine Scale Sets",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -2.774,
+      "EffectiveCost": -2.774,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-22",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -4e-06,
+      "EffectiveCost": -4e-06,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-24",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Azure Machine Learning",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -7.495e-05,
+      "EffectiveCost": -7.495e-05,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-25",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -1.2e-05,
+      "EffectiveCost": -1.2e-05,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-31",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -4e-06,
+      "EffectiveCost": -4e-06,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-32",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -2.16e-07,
+      "EffectiveCost": -2.16e-07,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-33",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -9.55e-06,
+      "EffectiveCost": -9.55e-06,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-34",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Azure Monitor",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -2.5884143296,
+      "EffectiveCost": -2.5884143296,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-38",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Virtual Machines",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -0.0066116,
+      "EffectiveCost": -0.0066116,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-39",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Azure Machine Learning",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -0.025,
+      "EffectiveCost": -0.025,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-44",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Virtual Network",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -0.12,
+      "EffectiveCost": -0.12,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-45",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -0.00065,
+      "EffectiveCost": -0.00065,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-49",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -0.3216,
+      "EffectiveCost": -0.3216,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-50",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -4e-06,
+      "EffectiveCost": -4e-06,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-55",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -4e-06,
+      "EffectiveCost": -4e-06,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-57",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -4e-07,
+      "EffectiveCost": -4e-07,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-59",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -4e-07,
+      "EffectiveCost": -4e-07,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-61",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -5.256e-06,
+      "EffectiveCost": -5.256e-06,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-62",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -5.472e-06,
+      "EffectiveCost": -5.472e-06,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-65",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Azure Machine Learning",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -1.31e-08,
+      "EffectiveCost": -1.31e-08,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    },
+    {
+      "Id": "az-ea-66",
+      "ProviderName": "Microsoft",
+      "ServiceName": "Storage Accounts",
+      "ChargeCategory": "Usage",
+      "BillingCurrency": "USD",
+      "BilledCost": -6e-06,
+      "EffectiveCost": -6e-06,
+      "ChargePeriodStart": "2024-06-12",
+      "validation_issue_reason": "NEGATIVE_USAGE_BILLED_COST"
+    }
+  ]
+}

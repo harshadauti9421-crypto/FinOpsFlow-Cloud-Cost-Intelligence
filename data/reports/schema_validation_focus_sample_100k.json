@@ -1,0 +1,25 @@
+{
+  "dataset_key": "focus_sample_100k",
+  "focus_version": "1.0",
+  "row_count": 100000,
+  "column_count": 54,
+  "missing_required_columns": [],
+  "non_null_violations": {
+    "BillingCurrency": 4
+  },
+  "invalid_charge_categories": {},
+  "invalid_pricing_categories": {
+    "standard": 2
+  },
+  "period_order_violations": 0,
+  "zero_effective_nonzero_billed_rows": 61920,
+  "negative_billed_usage_rows": 1509,
+  "flagged_invalid_row_count": 1515,
+  "is_structurally_valid": true,
+  "conformance_notes": [
+    "Validated against FOCUS 1.0 core column and domain constraints.",
+    "Partial conformance check: validates core required columns, timestamps, numeric costs, and enum domains; full FinOps Certified FOCUS conformance requires provider-specific commitment/tax audit.",
+    "61,920 rows have EffectiveCost == 0 while BilledCost != 0; preserved without altering source values.",
+    "1,509 rows have ChargeCategory == 'Usage' with negative BilledCost (billing corrections/re-rating); preserved for financial reconciliation."
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "focus_version": "1.0",
+  "aws_cur_reference_mapping": [
+    {
+      "aws_cur_column": "lineItem/UnblendedCost (CUR 1.0) | line_item_unblended_cost (CUR 2.0)",
+      "focus_column": "BilledCost",
+      "rule": "Maps to BilledCost for Usage/Tax/Fee/Credit line items. NEVER blindly map UnblendedCost to EffectiveCost because RI/Savings Plan upfront amortization and EDP/private discounts alter effective cost."
+    },
+    {
+      "aws_cur_column": "reservation/EffectiveCost | savingsPlan/SavingsPlanEffectiveCost",
+      "focus_column": "EffectiveCost",
+      "rule": "Use reservation/EffectiveCost for RI-covered rows and savingsPlan/SavingsPlanEffectiveCost for Savings Plan rows; fall back to net_unblended_cost or unblended_cost ONLY for pure On-Demand usage without amortization."
+    },
+    {
+      "aws_cur_column": "pricing/publicOnDemandCost",
+      "focus_column": "ListCost",
+      "rule": "Maps public on-demand cost (when populated) to ListCost."
+    },
+    {
+      "aws_cur_column": "lineItem/UsageAmount, pricing/unit",
+      "focus_column": "ConsumedQuantity, ConsumedUnit",
+      "rule": "Maps AWS metered usage quantity and unit."
+    },
+    {
+      "aws_cur_column": "lineItem/UsageStartDate, lineItem/UsageEndDate",
+      "focus_column": "ChargePeriodStart, ChargePeriodEnd",
+      "rule": "Maps inclusive start and exclusive end UTC timestamps."
+    },
+    {
+      "aws_cur_column": "lineItem/LineItemType",
+      "focus_column": "ChargeCategory",
+      "rule": "Usage/DiscountedUsage/SavingsPlanCoveredUsage -> Usage; Fee/RIFee/SavingsPlanUpfrontFee -> Purchase; Credit -> Credit; Tax -> Tax; Refund/EdpDiscount -> Adjustment."
+    },
+    {
+      "aws_cur_column": "lineItem/ProductCode, product/servicecode, lineItem/ResourceId",
+      "focus_column": "ServiceName, ResourceId",
+      "rule": "Preserves AWS product code/service name and ARN ResourceId."
+    }
+  ],
+  "datasets": {
+    "focus_sample_100k": {
+      "parquet_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\normalized\\focus_sample_100k.parquet",
+      "parquet_size_bytes": 6836425,
+      "row_count": 100000,
+      "column_count": 54,
+      "normalization_seconds": 4.0844,
+      "is_structurally_valid": true,
+      "flagged_invalid_rows": 1515,
+      "cost_reconciliation": {
+        "billed_cost_sum": 1426.9224,
+        "effective_cost_sum": 914.6,
+        "list_cost_sum": 1450.7245,
+        "contracted_cost_sum": 880.3822,
+        "note": "61,920 rows have EffectiveCost == 0 while BilledCost != 0 in the upstream FOCUS-Sample-Data release; both columns are preserved without alteration."
+      }
+    },
+    "azure_ea_demo": {
+      "parquet_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\normalized\\azure_ea_focus_1_0.parquet",
+      "parquet_size_bytes": 4921682,
+      "row_count": 135272,
+      "column_count": 60,
+      "normalization_seconds": 16.3776,
+      "is_structurally_valid": true,
+      "flagged_invalid_rows": 40143,
+      "cost_reconciliation": {
+        "mapped_row_count": 135272,
+        "mapped_billed_cost_sum": 35445.859,
+        "mapped_effective_cost_sum": 36040.5961,
+        "mapped_list_cost_sum": 35426.9595,
+        "mapped_contracted_cost_sum": 35426.2031,
+        "official_microsoft_focus_row_count": 135272,
+        "official_billed_cost_sum": 35445.859,
+        "official_effective_cost_sum": 36040.5961,
+        "billed_cost_diff": 0.0,
+        "effective_cost_diff": 0.0
+      }
+    }
+  },
+  "aws_cur_demo_fixture": {
+    "status": "demonstration_normalized",
+    "is_demonstration_fixture": true,
+    "disclosure": "Small clearly labelled demonstration fixture illustrating raw AWS CUR -> FOCUS 1.0 normalization; excluded from primary analytics totals.",
+    "parquet_path": "demo_aws_cur_fixture_focus_1_0.parquet",
+    "row_count": 8,
+    "column_count": 23,
+    "is_structurally_valid": true,
+    "flagged_invalid_rows": 0,
+    "unsupported_source_columns": [
+      "aws_custom_legacy_tag"
+    ],
+    "unmapped_optional_focus_columns_count": 24,
+    "cost_reconciliation": {
+      "source_row_count": 8,
+      "mapped_row_count": 8,
+      "pre_normalization_unblended_cost_sum": 35.1,
+      "billed_cost_sum": 35.1,
+      "billed_cost_diff": 0.0,
+      "effective_cost_sum": 46.95
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "duckdb_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\analytics\\duckdb\\finopsflow.duckdb",
+  "duckdb_size_bytes": 225980416,
+  "dbt": {
+    "dbt_run_seconds": 26.402,
+    "dbt_test_seconds": 11.989
+  },
+  "benchmarks": {
+    "focus_sample_100k": {
+      "overview": {
+        "start_date": "2024-03-21",
+        "end_date": "2024-09-30",
+        "distinct_days": 31,
+        "total_line_items": 100000,
+        "provider_count": 4,
+        "service_count": 97,
+        "total_billed_cost": 1426.9224,
+        "total_effective_cost": 914.6,
+        "total_list_cost": 1450.7245,
+        "total_contracted_cost": 880.3822,
+        "dataset_scope": "focus_sandbox_multi_cloud_anonymized",
+        "distinct_attributed_resources": 44603,
+        "query_time_ms": 207.199
+      },
+      "query_latencies_ms": {
+        "overview": 207.199,
+        "provider": 93.574,
+        "service": 76.193,
+        "resource": 87.331,
+        "daily": 85.273,
+        "weekly": 89.32,
+        "monthly": 77.546,
+        "region": 72.323,
+        "business_unit": 69.02,
+        "environment": 60.898,
+        "charge_category": 61.685
+      },
+      "top_providers": [
+        {
+          "provider_name": "AWS",
+          "line_items": 94351,
+          "service_count": 50,
+          "billed_cost": 833.6123,
+          "effective_cost": 304.32,
+          "list_cost": 874.2606
+        },
+        {
+          "provider_name": "Microsoft",
+          "line_items": 4964,
+          "service_count": 33,
+          "billed_cost": 567.2104,
+          "effective_cost": 587.28,
+          "list_cost": 567.2348
+        },
+        {
+          "provider_name": "Oracle",
+          "line_items": 683,
+          "service_count": 12,
+          "billed_cost": 26.0832,
+          "effective_cost": 23.0,
+          "list_cost": 9.2126
+        },
+        {
+          "provider_name": "Google Cloud",
+          "line_items": 2,
+          "service_count": 2,
+          "billed_cost": 0.0165,
+          "effective_cost": 0.0,
+          "list_cost": 0.0165
+        }
+      ],
+      "top_services": [
+        {
+          "service_name": "Amazon Elastic Compute Cloud",
+          "service_category": "Compute",
+          "provider_name": "AWS",
+          "line_items": 40410,
+          "billed_cost": 499.8811,
+          "effective_cost": 217.0,
+          "list_cost": 540.5636
+        },
+        {
+          "service_name": "Virtual Machines",
+          "service_category": "Compute",
+          "provider_name": "Microsoft",
+          "line_items": 330,
+          "billed_cost": 168.2431,
+          "effective_cost": 188.3027,
+          "list_cost": 168.2453
+        },
+        {
+          "service_name": "Azure SQL Database",
+          "service_category": "Databases",
+          "provider_name": "Microsoft",
+          "line_items": 39,
+          "billed_cost": 149.0382,
+          "effective_cost": 149.0382,
+          "list_cost": 149.0382
+        },
+        {
+          "service_name": "SQL Database",
+          "service_category": "Other",
+          "provider_name": "Microsoft",
+          "line_items": 14,
+          "billed_cost": 108.7274,
+          "effective_cost": 108.7274,
+          "list_cost": 108.7274
+        },
+        {
+          "service_name": "Amazon Elastic Compute Cloud",
+          "service_category": "Storage",
+          "provider_name": "AWS",
+          "line_items": 12615,
+          "billed_cost": 93.5576,
+          "effective_cost": -3.0,
+          "list_cost": 93.5576
+        }
+      ],
+      "monthly_summary": [
+        {
+          "billing_month": "2024-03-01",
+          "line_items": 2,
+          "active_days": 1,
+          "billed_cost": 0.0165,
+          "effective_cost": 0.0,
+          "list_cost": 0.0165
+        },
+        {
+          "billing_month": "2024-09-01",
+          "line_items": 99998,
+          "active_days": 30,
+          "billed_cost": 1426.9059,
+          "effective_cost": 914.6,
+          "list_cost": 1450.708
+        }
+      ],
+      "environments": [
+        {
+          "environment": "dev",
+          "line_items": 40829,
+          "billed_cost": 1669.1691,
+          "effective_cost": 1393.4
+        },
+        {
+          "environment": "prod",
+          "line_items": 26678,
+          "billed_cost": 472.9151,
+          "effective_cost": 311.0109
+        },
+        {
+          "environment": "trey",
+          "line_items": 23,
+          "billed_cost": 5.7381,
+          "effective_cost": 5.7391
+        },
+        {
+          "environment": "Production",
+          "line_items": 3,
+          "billed_cost": 0.0001,
+          "effective_cost": 0.0001
+        },
+        {
+          "environment": "Dev",
+          "line_items": 27,
+          "billed_cost": -0.4956,
+          "effective_cost": -0.4956
+        }
+      ]
+    },
+    "azure_ea_demo": {
+      "overview": {
+        "start_date": "2024-06-01",
+        "end_date": "2024-06-19",
+        "distinct_days": 19,
+        "total_line_items": 135272,
+        "provider_count": 1,
+        "service_count": 32,
+        "total_billed_cost": 35445.859,
+        "total_effective_cost": 36040.5961,
+        "total_list_cost": 35426.9595,
+        "total_contracted_cost": 35426.2031,
+        "dataset_scope": "microsoft_ea_demo_account",
+        "distinct_attributed_resources": 725,
+        "query_time_ms": 119.512
+      },
+      "query_latencies_ms": {
+        "overview": 119.512,
+        "provider": 52.119,
+        "service": 61.845,
+        "resource": 65.586,
+        "daily": 63.359,
+        "weekly": 76.222,
+        "monthly": 64.956,
+        "region": 62.306,
+        "business_unit": 56.05,
+        "environment": 56.593,
+        "charge_category": 59.355
+      },
+      "top_providers": [
+        {
+          "provider_name": "Microsoft",
+          "line_items": 135272,
+          "service_count": 32,
+          "billed_cost": 35445.859,
+          "effective_cost": 36040.5961,
+          "list_cost": 35426.9595
+        }
+      ],
+      "top_services": [
+        {
+          "service_name": "Microsoft.Fabric",
+          "service_category": "Analytics",
+          "provider_name": "Microsoft",
+          "line_items": 114,
+          "billed_cost": 20730.4809,
+          "effective_cost": 20730.4809,
+          "list_cost": 20730.4809
+        },
+        {
+          "service_name": "Azure SQL Database",
+          "service_category": "Databases",
+          "provider_name": "Microsoft",
+          "line_items": 1522,
+          "billed_cost": 4576.3213,
+          "effective_cost": 4576.3213,
+          "list_cost": 4576.3213
+        },
+        {
+          "service_name": "Virtual Machines",
+          "service_category": "Compute",
+          "provider_name": "Microsoft",
+          "line_items": 8795,
+          "billed_cost": 3288.6031,
+          "effective_cost": 3766.7452,
+          "list_cost": 3289.3618
+        },
+        {
+          "service_name": "Azure App Service",
+          "service_category": "Web",
+          "provider_name": "Microsoft",
+          "line_items": 1474,
+          "billed_cost": 1972.1061,
+          "effective_cost": 1972.1161,
+          "list_cost": 1972.1181
+        },
+        {
+          "service_name": "Azure Data Factory",
+          "service_category": "Integration",
+          "provider_name": "Microsoft",
+          "line_items": 1376,
+          "billed_cost": 1034.3925,
+          "effective_cost": 1034.3925,
+          "list_cost": 1034.3925
+        }
+      ],
+      "monthly_summary": [
+        {
+          "billing_month": "2024-06-01",
+          "line_items": 135272,
+          "active_days": 19,
+          "billed_cost": 35445.859,
+          "effective_cost": 36040.5961,
+          "list_cost": 35426.9595
+        }
+      ],
+      "environments": [
+        {
+          "environment": "Untagged",
+          "line_items": 135272,
+          "billed_cost": 35445.859,
+          "effective_cost": 36040.5961
+        }
+      ]
+    }
+  }
+}

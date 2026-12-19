@@ -1,0 +1,98 @@
+{
+  "generated_at_utc": "2026-12-14T17:20:20.616872+00:00",
+  "provenance": {
+    "dataset_key": "ref_resource_types",
+    "display_name": "Microsoft FinOps Toolkit ResourceTypes Reference",
+    "publisher": "Microsoft Corporation (FinOps Toolkit v15)",
+    "source_url": "https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/open-data",
+    "license": "MIT",
+    "classification": "supplementary_reference_data",
+    "input_kind": "reference_lookup",
+    "organization_scope": "reference_metadata",
+    "focus_version": null,
+    "file_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\raw\\microsoft_toolkit\\reference\\ResourceTypes.csv",
+    "file_size_bytes": 734930,
+    "sha256": "5512e8fdc75cd4ef4a38c62d843bfbc5873813daf08544f7cac6fc01ecfefe01",
+    "compression": null,
+    "notes": "Maps Azure ResourceType codes to human-readable Singular/PluralDisplayName."
+  },
+  "performance": {
+    "ingestion_seconds": 0.0232,
+    "dataframe_memory_mb": 1.347
+  },
+  "shape": {
+    "row_count": 2013,
+    "column_count": 9,
+    "columns": [
+      "ResourceType",
+      "SingularDisplayName",
+      "PluralDisplayName",
+      "LowerSingularDisplayName",
+      "LowerPluralDisplayName",
+      "IsPreview",
+      "Description",
+      "Icon",
+      "Links"
+    ],
+    "dtypes": {
+      "ResourceType": "object",
+      "SingularDisplayName": "object",
+      "PluralDisplayName": "object",
+      "LowerSingularDisplayName": "object",
+      "LowerPluralDisplayName": "object",
+      "IsPreview": "bool",
+      "Description": "object",
+      "Icon": "object",
+      "Links": "object"
+    }
+  },
+  "integrity": {
+    "validation_passed": true,
+    "missing_required_columns": [],
+    "validation_issues": [],
+    "full_row_duplicates": 0,
+    "primary_key_columns": [
+      "ResourceType"
+    ],
+    "primary_key_duplicates": 0,
+    "null_counts": {
+      "ResourceType": 0,
+      "SingularDisplayName": 0,
+      "PluralDisplayName": 0,
+      "LowerSingularDisplayName": 0,
+      "LowerPluralDisplayName": 0,
+      "IsPreview": 0,
+      "Description": 1425,
+      "Icon": 0,
+      "Links": 1782
+    },
+    "null_percentages": {
+      "ResourceType": 0.0,
+      "SingularDisplayName": 0.0,
+      "PluralDisplayName": 0.0,
+      "LowerSingularDisplayName": 0.0,
+      "LowerPluralDisplayName": 0.0,
+      "IsPreview": 0.0,
+      "Description": 70.79,
+      "Icon": 0.0,
+      "Links": 88.52
+    }
+  },
+  "coverage": {
+    "dates": {},
+    "providers": {},
+    "currencies": {},
+    "charge_categories": {},
+    "top_units": {},
+    "top_services": {},
+    "resource_id_coverage": null,
+    "tag_keys_top": {}
+  },
+  "numeric_summary": {
+    "costs": {},
+    "usage": {}
+  },
+  "limitations": [
+    "2 columns have >=50% missing values: Description, Links"
+  ]
+}

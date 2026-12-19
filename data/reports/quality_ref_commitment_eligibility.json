@@ -1,0 +1,72 @@
+{
+  "generated_at_utc": "2026-12-14T17:20:20.851803+00:00",
+  "provenance": {
+    "dataset_key": "ref_commitment_eligibility",
+    "display_name": "Microsoft FinOps Toolkit CommitmentDiscountEligibility Reference",
+    "publisher": "Microsoft Corporation (FinOps Toolkit v15)",
+    "source_url": "https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/open-data",
+    "license": "MIT",
+    "classification": "supplementary_reference_data",
+    "input_kind": "reference_lookup",
+    "organization_scope": "reference_metadata",
+    "focus_version": null,
+    "file_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\raw\\microsoft_toolkit\\reference\\CommitmentDiscountEligibility.csv",
+    "file_size_bytes": 6300889,
+    "sha256": "cf92d5ca8d56736a48ac6fa733024f49076c75bab4fbd25632b956f1eae2fa47",
+    "compression": null,
+    "notes": "Maps Azure MeterId values to Reservation/Savings Plan spend and usage eligibility."
+  },
+  "performance": {
+    "ingestion_seconds": 0.0837,
+    "dataframe_memory_mb": 18.973
+  },
+  "shape": {
+    "row_count": 99224,
+    "column_count": 3,
+    "columns": [
+      "MeterId",
+      "x_CommitmentDiscountSpendEligibility",
+      "x_CommitmentDiscountUsageEligibility"
+    ],
+    "dtypes": {
+      "MeterId": "object",
+      "x_CommitmentDiscountSpendEligibility": "object",
+      "x_CommitmentDiscountUsageEligibility": "object"
+    }
+  },
+  "integrity": {
+    "validation_passed": true,
+    "missing_required_columns": [],
+    "validation_issues": [],
+    "full_row_duplicates": 0,
+    "primary_key_columns": [
+      "MeterId"
+    ],
+    "primary_key_duplicates": 0,
+    "null_counts": {
+      "MeterId": 0,
+      "x_CommitmentDiscountSpendEligibility": 0,
+      "x_CommitmentDiscountUsageEligibility": 0
+    },
+    "null_percentages": {
+      "MeterId": 0.0,
+      "x_CommitmentDiscountSpendEligibility": 0.0,
+      "x_CommitmentDiscountUsageEligibility": 0.0
+    }
+  },
+  "coverage": {
+    "dates": {},
+    "providers": {},
+    "currencies": {},
+    "charge_categories": {},
+    "top_units": {},
+    "top_services": {},
+    "resource_id_coverage": null,
+    "tag_keys_top": {}
+  },
+  "numeric_summary": {
+    "costs": {},
+    "usage": {}
+  },
+  "limitations": []
+}

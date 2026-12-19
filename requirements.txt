@@ -1,0 +1,28 @@
+# FinOpsFlow Core Dependencies (Python 3.12)
+# Data Engineering & Analytics
+pandas>=2.2,<2.4
+numpy>=2.0,<2.3
+pyarrow>=18.0,<20.0
+duckdb>=1.1,<1.4
+dbt-duckdb>=1.9,<1.10
+
+# Machine Learning & Statistics
+scikit-learn>=1.5,<1.7
+scipy>=1.14,<1.19
+joblib>=1.4,<1.5
+
+# Interactive Dashboard & Exports
+streamlit>=1.40,<1.70
+plotly>=5.24,<7.5
+openpyxl>=3.1,<3.2
+
+# Backend API
+fastapi>=0.115,<0.116
+pydantic>=2.10,<2.11
+uvicorn[standard]>=0.32,<0.35
+python-multipart>=0.0.18
+python-dotenv>=1.0,<1.1
+
+# Testing & HTTP Client
+pytest>=8.3,<9.0
+httpx>=0.28,<0.29

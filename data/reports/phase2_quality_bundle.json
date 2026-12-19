@@ -1,0 +1,2897 @@
+{
+  "datasets": {
+    "focus_sample_100k": {
+      "generated_at_utc": "2026-12-14T17:19:52.560410+00:00",
+      "provenance": {
+        "dataset_key": "focus_sample_100k",
+        "display_name": "FinOps Foundation FOCUS 1.0 Sample (100,000 rows)",
+        "publisher": "FinOps Foundation (FOCUS Working Group)",
+        "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS-Sample-Data",
+        "license": "CC BY 4.0",
+        "classification": "anonymized_real_world_sample",
+        "input_kind": "standardized_focus_1_0",
+        "organization_scope": "focus_sandbox_multi_cloud_anonymized",
+        "focus_version": "1.0",
+        "file_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\raw\\focus_sample\\focus_sample_100000.csv.gz",
+        "file_size_bytes": 9173495,
+        "sha256": "76e9158659d40cdef0fecfe6fbc8b874a438ef9fb440205b9190ed1600bf6f8a",
+        "compression": "gzip",
+        "notes": "Anonymized multi-cloud FOCUS 1.0 sample covering AWS, Microsoft, Oracle, and Google Cloud (sparse: 2 rows). Already standardized to FOCUS 1.0."
+      },
+      "performance": {
+        "ingestion_seconds": 2.0244,
+        "dataframe_memory_mb": 209.374
+      },
+      "shape": {
+        "row_count": 100000,
+        "column_count": 44,
+        "columns": [
+          "AvailabilityZone",
+          "BilledCost",
+          "BillingAccountId",
+          "BillingAccountName",
+          "BillingCurrency",
+          "BillingPeriodEnd",
+          "BillingPeriodStart",
+          "ChargeCategory",
+          "ChargeClass",
+          "ChargeDescription",
+          "ChargeFrequency",
+          "ChargePeriodEnd",
+          "ChargePeriodStart",
+          "CommitmentDiscountCategory",
+          "CommitmentDiscountId",
+          "CommitmentDiscountName",
+          "CommitmentDiscountStatus",
+          "CommitmentDiscountType",
+          "ConsumedQuantity",
+          "ConsumedUnit",
+          "ContractedCost",
+          "ContractedUnitPrice",
+          "EffectiveCost",
+          "InvoiceIssuerName",
+          "ListCost",
+          "ListUnitPrice",
+          "PricingCategory",
+          "PricingQuantity",
+          "PricingUnit",
+          "ProviderName",
+          "PublisherName",
+          "RegionId",
+          "RegionName",
+          "ResourceId",
+          "ResourceName",
+          "ResourceType",
+          "ServiceCategory",
+          "Id",
+          "ServiceName",
+          "SkuId",
+          "SkuPriceId",
+          "SubAccountId",
+          "SubAccountName",
+          "Tags"
+        ],
+        "dtypes": {
+          "AvailabilityZone": "object",
+          "BilledCost": "float64",
+          "BillingAccountId": "string",
+          "BillingAccountName": "string",
+          "BillingCurrency": "string",
+          "BillingPeriodEnd": "object",
+          "BillingPeriodStart": "object",
+          "ChargeCategory": "object",
+          "ChargeClass": "float64",
+          "ChargeDescription": "object",
+          "ChargeFrequency": "object",
+          "ChargePeriodEnd": "object",
+          "ChargePeriodStart": "object",
+          "CommitmentDiscountCategory": "object",
+          "CommitmentDiscountId": "string",
+          "CommitmentDiscountName": "object",
+          "CommitmentDiscountStatus": "object",
+          "CommitmentDiscountType": "object",
+          "ConsumedQuantity": "float64",
+          "ConsumedUnit": "object",
+          "ContractedCost": "float64",
+          "ContractedUnitPrice": "float64",
+          "EffectiveCost": "float64",
+          "InvoiceIssuerName": "object",
+          "ListCost": "float64",
+          "ListUnitPrice": "float64",
+          "PricingCategory": "object",
+          "PricingQuantity": "float64",
+          "PricingUnit": "object",
+          "ProviderName": "string",
+          "PublisherName": "string",
+          "RegionId": "string",
+          "RegionName": "object",
+          "ResourceId": "string",
+          "ResourceName": "object",
+          "ResourceType": "object",
+          "ServiceCategory": "string",
+          "Id": "string",
+          "ServiceName": "string",
+          "SkuId": "string",
+          "SkuPriceId": "string",
+          "SubAccountId": "string",
+          "SubAccountName": "object",
+          "Tags": "string"
+        }
+      },
+      "integrity": {
+        "validation_passed": true,
+        "missing_required_columns": [],
+        "validation_issues": [
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "BilledCost",
+            "message": "Column 'BilledCost' has 1925 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 1925
+          },
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "EffectiveCost",
+            "message": "Column 'EffectiveCost' has 1614 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 1614
+          },
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "ListCost",
+            "message": "Column 'ListCost' has 1789 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 1789
+          },
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "ContractedCost",
+            "message": "Column 'ContractedCost' has 1596 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 1596
+          },
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "ConsumedQuantity",
+            "message": "Column 'ConsumedQuantity' has 1679 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 1679
+          },
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "PricingQuantity",
+            "message": "Column 'PricingQuantity' has 1677 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 1677
+          }
+        ],
+        "full_row_duplicates": 0,
+        "primary_key_columns": [
+          "Id"
+        ],
+        "primary_key_duplicates": 0,
+        "null_counts": {
+          "AvailabilityZone": 89370,
+          "BilledCost": 0,
+          "BillingAccountId": 0,
+          "BillingAccountName": 685,
+          "BillingCurrency": 4,
+          "BillingPeriodEnd": 0,
+          "BillingPeriodStart": 0,
+          "ChargeCategory": 0,
+          "ChargeClass": 100000,
+          "ChargeDescription": 1,
+          "ChargeFrequency": 2,
+          "ChargePeriodEnd": 0,
+          "ChargePeriodStart": 0,
+          "CommitmentDiscountCategory": 99757,
+          "CommitmentDiscountId": 99757,
+          "CommitmentDiscountName": 99985,
+          "CommitmentDiscountStatus": 99757,
+          "CommitmentDiscountType": 99757,
+          "ConsumedQuantity": 291,
+          "ConsumedUnit": 291,
+          "ContractedCost": 683,
+          "ContractedUnitPrice": 689,
+          "EffectiveCost": 0,
+          "InvoiceIssuerName": 2,
+          "ListCost": 6,
+          "ListUnitPrice": 108,
+          "PricingCategory": 683,
+          "PricingQuantity": 6,
+          "PricingUnit": 6,
+          "ProviderName": 0,
+          "PublisherName": 12,
+          "RegionId": 689,
+          "RegionName": 400,
+          "ResourceId": 8455,
+          "ResourceName": 95036,
+          "ResourceType": 79858,
+          "ServiceCategory": 27,
+          "Id": 0,
+          "ServiceName": 0,
+          "SkuId": 7,
+          "SkuPriceId": 971,
+          "SubAccountId": 1,
+          "SubAccountName": 2,
+          "Tags": 31342
+        },
+        "null_percentages": {
+          "AvailabilityZone": 89.37,
+          "BilledCost": 0.0,
+          "BillingAccountId": 0.0,
+          "BillingAccountName": 0.69,
+          "BillingCurrency": 0.0,
+          "BillingPeriodEnd": 0.0,
+          "BillingPeriodStart": 0.0,
+          "ChargeCategory": 0.0,
+          "ChargeClass": 100.0,
+          "ChargeDescription": 0.0,
+          "ChargeFrequency": 0.0,
+          "ChargePeriodEnd": 0.0,
+          "ChargePeriodStart": 0.0,
+          "CommitmentDiscountCategory": 99.76,
+          "CommitmentDiscountId": 99.76,
+          "CommitmentDiscountName": 99.98,
+          "CommitmentDiscountStatus": 99.76,
+          "CommitmentDiscountType": 99.76,
+          "ConsumedQuantity": 0.29,
+          "ConsumedUnit": 0.29,
+          "ContractedCost": 0.68,
+          "ContractedUnitPrice": 0.69,
+          "EffectiveCost": 0.0,
+          "InvoiceIssuerName": 0.0,
+          "ListCost": 0.01,
+          "ListUnitPrice": 0.11,
+          "PricingCategory": 0.68,
+          "PricingQuantity": 0.01,
+          "PricingUnit": 0.01,
+          "ProviderName": 0.0,
+          "PublisherName": 0.01,
+          "RegionId": 0.69,
+          "RegionName": 0.4,
+          "ResourceId": 8.46,
+          "ResourceName": 95.04,
+          "ResourceType": 79.86,
+          "ServiceCategory": 0.03,
+          "Id": 0.0,
+          "ServiceName": 0.0,
+          "SkuId": 0.01,
+          "SkuPriceId": 0.97,
+          "SubAccountId": 0.0,
+          "SubAccountName": 0.0,
+          "Tags": 31.34
+        }
+      },
+      "coverage": {
+        "dates": {
+          "BillingPeriodStart": {
+            "min": "2024-03-01 08:00:00",
+            "max": "2024-10-01 00:00:00",
+            "distinct_dates": 3,
+            "expected_calendar_span_days": 215,
+            "missing_calendar_days_in_span": 212
+          },
+          "BillingPeriodEnd": {
+            "min": "2024-03-31 07:00:00",
+            "max": "2024-11-01 00:00:00",
+            "distinct_dates": 3,
+            "expected_calendar_span_days": 216,
+            "missing_calendar_days_in_span": 213
+          },
+          "ChargePeriodStart": {
+            "min": "2024-03-21 03:00:00",
+            "max": "2024-09-30 23:00:00",
+            "distinct_dates": 31,
+            "expected_calendar_span_days": 194,
+            "missing_calendar_days_in_span": 163
+          },
+          "ChargePeriodEnd": {
+            "min": "2024-03-21 04:00:00",
+            "max": "2024-10-01 00:00:00",
+            "distinct_dates": 32,
+            "expected_calendar_span_days": 195,
+            "missing_calendar_days_in_span": 163
+          }
+        },
+        "providers": {
+          "AWS": 94351,
+          "Microsoft": 4964,
+          "Oracle": 683,
+          "Google Cloud": 2
+        },
+        "currencies": {
+          "USD": 99996,
+          "MISSING": 4
+        },
+        "charge_categories": {
+          "Usage": 99451,
+          "Credit": 282,
+          "Adjustment": 256,
+          "Tax": 6,
+          "Purchase": 3,
+          "usage": 2
+        },
+        "top_units": {
+          "GB": 55267,
+          "GB-Months": 16759,
+          "Hours": 11038,
+          "Requests": 5297,
+          "Units": 2862,
+          "API Requests": 1200,
+          "Events": 1052,
+          "GiB/Second-Months": 777,
+          "IOPS-Months": 662,
+          "Metrics": 494,
+          "GB/Month": 448,
+          "Keys": 378,
+          "Queries": 377,
+          "Units/Month": 355,
+          "LCU-Hours": 310
+        },
+        "top_services": {
+          "Amazon Elastic Compute Cloud": 53025,
+          "Elastic Load Balancing": 9690,
+          "AmazonCloudWatch": 7055,
+          "Amazon Virtual Private Cloud": 5959,
+          "Amazon Elastic Container Service": 4480,
+          "Storage Accounts": 3159,
+          "Amazon Simple Storage Service": 2894,
+          "Amazon Relational Database Service": 1563,
+          "Amazon Simple Queue Service": 1551,
+          "AWS Systems Manager": 1144,
+          "Amazon CloudFront": 1036,
+          "AWS Lambda": 1034,
+          "AWS CloudTrail": 952,
+          "Azure Machine Learning": 855,
+          "Amazon EC2 Container Registry (ECR)": 789
+        },
+        "resource_id_coverage": {
+          "non_null_rows": 91545,
+          "coverage_pct": 91.55,
+          "unique_resources": 44603
+        },
+        "tag_keys_top": {
+          "application": 63767,
+          "environment": 63764,
+          "business_unit": 63764,
+          "org": 3871,
+          "env": 3796,
+          "CostAllocationTest": 3764,
+          "CostCenter": 3518,
+          "Project": 2489,
+          " org": 1294,
+          "ComputeType": 855,
+          "Cost department": 777,
+          "aks-managed-cluster-rg": 377,
+          "aks-managed-cluster-name": 377,
+          "cm-resource-parent": 343,
+          "aks-managed-poolName": 169,
+          "aks-managed-ssh-access": 169,
+          "aks-managed-operationID": 169,
+          "aks-managed-orchestrator": 169,
+          "aks-managed-creationSource": 169,
+          "aks-managed-createOperationID": 169
+        }
+      },
+      "numeric_summary": {
+        "costs": {
+          "BilledCost": {
+            "non_null_count": 100000,
+            "sum": 1426.9224,
+            "min": -112.534329,
+            "median": 0.0,
+            "mean": 0.014269,
+            "max": 36.0,
+            "zero_count": 32317,
+            "negative_count": 1925
+          },
+          "EffectiveCost": {
+            "non_null_count": 100000,
+            "sum": 914.6,
+            "min": -113.0,
+            "median": 0.0,
+            "mean": 0.009146,
+            "max": 36.0,
+            "zero_count": 94221,
+            "negative_count": 1614
+          },
+          "ListCost": {
+            "non_null_count": 99994,
+            "sum": 1450.7245,
+            "min": -112.534329,
+            "median": 0.0,
+            "mean": 0.014508,
+            "max": 36.0,
+            "zero_count": 32413,
+            "negative_count": 1789
+          },
+          "ContractedCost": {
+            "non_null_count": 99317,
+            "sum": 880.3822,
+            "min": -113.0,
+            "median": 0.0,
+            "mean": 0.008864,
+            "max": 36.0,
+            "zero_count": 93592,
+            "negative_count": 1596
+          }
+        },
+        "usage": {
+          "ConsumedQuantity": {
+            "non_null_count": 99709,
+            "sum": 6075928963816.597,
+            "min": -1024.0,
+            "median": 0.000432,
+            "mean": 60936615.188364,
+            "max": 6075910000000.0,
+            "zero_count": 1486,
+            "negative_count": 1679
+          },
+          "PricingQuantity": {
+            "non_null_count": 99994,
+            "sum": 18961385.5138,
+            "min": -1024.0,
+            "median": 0.000259,
+            "mean": 189.625233,
+            "max": 9638853.0,
+            "zero_count": 1772,
+            "negative_count": 1677
+          }
+        }
+      },
+      "limitations": [
+        "Dataset is an anonymized public FOCUS 1.0 sample; it is already standardized and does not preserve native raw AWS/GCP/OCI billing schemas.",
+        "Short temporal coverage: only 31 distinct daily dates in 'ChargePeriodStart'. Sufficient for short-term statistical/ML evaluation, NOT sufficient for multi-month seasonality or 30-day forward reliability.",
+        "Non-contiguous calendar dates detected in 'ChargePeriodStart': 163 calendar days absent between min and max date.",
+        "Highly skewed provider representation; sparse providers: Oracle (683 rows), Google Cloud (2 rows).",
+        "9 columns have >=50% missing values: AvailabilityZone, ChargeClass, CommitmentDiscountCategory, CommitmentDiscountId, CommitmentDiscountName, CommitmentDiscountStatus, CommitmentDiscountType, ResourceName, ResourceType",
+        "No matching application user activity (DAU/Premium Users), deployment events, or runtime CPU/memory utilization telemetry is present in this dataset."
+      ]
+    },
+    "azure_ea_actual": {
+      "generated_at_utc": "2026-12-14T17:20:01.362291+00:00",
+      "provenance": {
+        "dataset_key": "azure_ea_actual",
+        "display_name": "Microsoft FinOps Toolkit EA Cost Actual (Demo Account)",
+        "publisher": "Microsoft Corporation (FinOps Toolkit v15)",
+        "source_url": "https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/open-data",
+        "license": "MIT",
+        "classification": "ea_demo_account_sample",
+        "input_kind": "native_azure_ea_actual",
+        "organization_scope": "microsoft_ea_demo_account",
+        "focus_version": null,
+        "file_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\raw\\microsoft_toolkit\\examples\\EA-Cost-Actual.csv",
+        "file_size_bytes": 141330529,
+        "sha256": "a160e290eac2774a8332c1ff1f81d4ff1a796bf4e308d9b97a179d06bcc5332e",
+        "compression": null,
+        "notes": "Native Microsoft Cost Management Enterprise Agreement (EA) actual cost export from an EA demo account. Not production customer billing."
+      },
+      "performance": {
+        "ingestion_seconds": 2.9876,
+        "dataframe_memory_mb": 405.909
+      },
+      "shape": {
+        "row_count": 135253,
+        "column_count": 55,
+        "columns": [
+          "InvoiceSectionName",
+          "AccountName",
+          "AccountOwnerId",
+          "SubscriptionId",
+          "SubscriptionName",
+          "ResourceGroup",
+          "ResourceLocation",
+          "Date",
+          "ProductName",
+          "MeterCategory",
+          "MeterSubCategory",
+          "MeterId",
+          "MeterName",
+          "MeterRegion",
+          "UnitOfMeasure",
+          "Quantity",
+          "EffectivePrice",
+          "CostInBillingCurrency",
+          "CostCenter",
+          "ConsumedService",
+          "ResourceId",
+          "Tags",
+          "OfferId",
+          "AdditionalInfo",
+          "ServiceInfo1",
+          "ServiceInfo2",
+          "ResourceName",
+          "ReservationId",
+          "ReservationName",
+          "UnitPrice",
+          "ProductOrderId",
+          "ProductOrderName",
+          "Term",
+          "PublisherType",
+          "PublisherName",
+          "ChargeType",
+          "Frequency",
+          "PricingModel",
+          "AvailabilityZone",
+          "BillingAccountId",
+          "BillingAccountName",
+          "BillingCurrencyCode",
+          "BillingPeriodStartDate",
+          "BillingPeriodEndDate",
+          "BillingProfileId",
+          "BillingProfileName",
+          "InvoiceSectionId",
+          "IsAzureCreditEligible",
+          "PartNumber",
+          "PayGPrice",
+          "PlanName",
+          "ServiceFamily",
+          "CostAllocationRuleName",
+          "benefitId",
+          "benefitName"
+        ],
+        "dtypes": {
+          "InvoiceSectionName": "object",
+          "AccountName": "object",
+          "AccountOwnerId": "object",
+          "SubscriptionId": "string",
+          "SubscriptionName": "object",
+          "ResourceGroup": "object",
+          "ResourceLocation": "object",
+          "Date": "object",
+          "ProductName": "object",
+          "MeterCategory": "object",
+          "MeterSubCategory": "object",
+          "MeterId": "string",
+          "MeterName": "object",
+          "MeterRegion": "object",
+          "UnitOfMeasure": "object",
+          "Quantity": "float64",
+          "EffectivePrice": "float64",
+          "CostInBillingCurrency": "float64",
+          "CostCenter": "object",
+          "ConsumedService": "object",
+          "ResourceId": "string",
+          "Tags": "string",
+          "OfferId": "object",
+          "AdditionalInfo": "object",
+          "ServiceInfo1": "float64",
+          "ServiceInfo2": "object",
+          "ResourceName": "object",
+          "ReservationId": "string",
+          "ReservationName": "object",
+          "UnitPrice": "float64",
+          "ProductOrderId": "object",
+          "ProductOrderName": "object",
+          "Term": "float64",
+          "PublisherType": "object",
+          "PublisherName": "object",
+          "ChargeType": "object",
+          "Frequency": "object",
+          "PricingModel": "object",
+          "AvailabilityZone": "float64",
+          "BillingAccountId": "string",
+          "BillingAccountName": "object",
+          "BillingCurrencyCode": "object",
+          "BillingPeriodStartDate": "object",
+          "BillingPeriodEndDate": "object",
+          "BillingProfileId": "string",
+          "BillingProfileName": "object",
+          "InvoiceSectionId": "string",
+          "IsAzureCreditEligible": "bool",
+          "PartNumber": "string",
+          "PayGPrice": "float64",
+          "PlanName": "object",
+          "ServiceFamily": "object",
+          "CostAllocationRuleName": "object",
+          "benefitId": "string",
+          "benefitName": "object"
+        }
+      },
+      "integrity": {
+        "validation_passed": true,
+        "missing_required_columns": [],
+        "validation_issues": [
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "CostInBillingCurrency",
+            "message": "Column 'CostInBillingCurrency' has 40143 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 40143
+          },
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "Quantity",
+            "message": "Column 'Quantity' has 41172 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 41172
+          }
+        ],
+        "full_row_duplicates": 0,
+        "primary_key_columns": [],
+        "primary_key_duplicates": null,
+        "null_counts": {
+          "InvoiceSectionName": 0,
+          "AccountName": 0,
+          "AccountOwnerId": 0,
+          "SubscriptionId": 0,
+          "SubscriptionName": 0,
+          "ResourceGroup": 248,
+          "ResourceLocation": 0,
+          "Date": 0,
+          "ProductName": 0,
+          "MeterCategory": 0,
+          "MeterSubCategory": 7311,
+          "MeterId": 0,
+          "MeterName": 0,
+          "MeterRegion": 79140,
+          "UnitOfMeasure": 22,
+          "Quantity": 0,
+          "EffectivePrice": 0,
+          "CostInBillingCurrency": 0,
+          "CostCenter": 0,
+          "ConsumedService": 0,
+          "ResourceId": 0,
+          "Tags": 1937,
+          "OfferId": 1,
+          "AdditionalInfo": 76904,
+          "ServiceInfo1": 135253,
+          "ServiceInfo2": 131877,
+          "ResourceName": 248,
+          "ReservationId": 134635,
+          "ReservationName": 134635,
+          "UnitPrice": 0,
+          "ProductOrderId": 134569,
+          "ProductOrderName": 134569,
+          "Term": 134611,
+          "PublisherType": 0,
+          "PublisherName": 618,
+          "ChargeType": 0,
+          "Frequency": 0,
+          "PricingModel": 0,
+          "AvailabilityZone": 135253,
+          "BillingAccountId": 0,
+          "BillingAccountName": 0,
+          "BillingCurrencyCode": 0,
+          "BillingPeriodStartDate": 0,
+          "BillingPeriodEndDate": 0,
+          "BillingProfileId": 0,
+          "BillingProfileName": 0,
+          "InvoiceSectionId": 135253,
+          "IsAzureCreditEligible": 0,
+          "PartNumber": 0,
+          "PayGPrice": 0,
+          "PlanName": 618,
+          "ServiceFamily": 0,
+          "CostAllocationRuleName": 52909,
+          "benefitId": 134569,
+          "benefitName": 134569
+        },
+        "null_percentages": {
+          "InvoiceSectionName": 0.0,
+          "AccountName": 0.0,
+          "AccountOwnerId": 0.0,
+          "SubscriptionId": 0.0,
+          "SubscriptionName": 0.0,
+          "ResourceGroup": 0.18,
+          "ResourceLocation": 0.0,
+          "Date": 0.0,
+          "ProductName": 0.0,
+          "MeterCategory": 0.0,
+          "MeterSubCategory": 5.41,
+          "MeterId": 0.0,
+          "MeterName": 0.0,
+          "MeterRegion": 58.51,
+          "UnitOfMeasure": 0.02,
+          "Quantity": 0.0,
+          "EffectivePrice": 0.0,
+          "CostInBillingCurrency": 0.0,
+          "CostCenter": 0.0,
+          "ConsumedService": 0.0,
+          "ResourceId": 0.0,
+          "Tags": 1.43,
+          "OfferId": 0.0,
+          "AdditionalInfo": 56.86,
+          "ServiceInfo1": 100.0,
+          "ServiceInfo2": 97.5,
+          "ResourceName": 0.18,
+          "ReservationId": 99.54,
+          "ReservationName": 99.54,
+          "UnitPrice": 0.0,
+          "ProductOrderId": 99.49,
+          "ProductOrderName": 99.49,
+          "Term": 99.53,
+          "PublisherType": 0.0,
+          "PublisherName": 0.46,
+          "ChargeType": 0.0,
+          "Frequency": 0.0,
+          "PricingModel": 0.0,
+          "AvailabilityZone": 100.0,
+          "BillingAccountId": 0.0,
+          "BillingAccountName": 0.0,
+          "BillingCurrencyCode": 0.0,
+          "BillingPeriodStartDate": 0.0,
+          "BillingPeriodEndDate": 0.0,
+          "BillingProfileId": 0.0,
+          "BillingProfileName": 0.0,
+          "InvoiceSectionId": 100.0,
+          "IsAzureCreditEligible": 0.0,
+          "PartNumber": 0.0,
+          "PayGPrice": 0.0,
+          "PlanName": 0.46,
+          "ServiceFamily": 0.0,
+          "CostAllocationRuleName": 39.12,
+          "benefitId": 99.49,
+          "benefitName": 99.49
+        }
+      },
+      "coverage": {
+        "dates": {
+          "Date": {
+            "min": "2024-06-01 00:00:00",
+            "max": "2024-06-19 00:00:00",
+            "distinct_dates": 19,
+            "expected_calendar_span_days": 19,
+            "missing_calendar_days_in_span": 0
+          },
+          "BillingPeriodStartDate": {
+            "min": "2024-06-01 00:00:00",
+            "max": "2024-06-01 00:00:00",
+            "distinct_dates": 1,
+            "expected_calendar_span_days": 1,
+            "missing_calendar_days_in_span": 0
+          },
+          "BillingPeriodEndDate": {
+            "min": "2024-06-30 00:00:00",
+            "max": "2024-06-30 00:00:00",
+            "distinct_dates": 1,
+            "expected_calendar_span_days": 1,
+            "missing_calendar_days_in_span": 0
+          }
+        },
+        "providers": {},
+        "currencies": {
+          "USD": 135253
+        },
+        "charge_categories": {
+          "Usage": 135252,
+          "Purchase": 1
+        },
+        "top_units": {
+          "10K": 73712,
+          "1 Hour": 17708,
+          "1 GB": 14976,
+          "1 GB/Month": 12738,
+          "1/Month": 9488,
+          "1/Hour": 2609,
+          "1M": 1631,
+          "50K": 892,
+          "1K": 348,
+          "1/Day": 304,
+          "1": 281,
+          "100K": 258,
+          "10K/Month": 171,
+          "1 GiB Hour": 58,
+          "1 GB Hour": 57
+        },
+        "top_services": {
+          "Storage": 76944,
+          "Microsoft Defender for Cloud": 22890,
+          "Bandwidth": 11778,
+          "Virtual Network": 6785,
+          "Load Balancer": 6685,
+          "Virtual Machines": 3429,
+          "Azure Data Factory v2": 1376,
+          "Azure App Service": 988,
+          "SQL Database": 899,
+          "Azure Synapse Analytics": 381,
+          "Azure DNS": 312,
+          "SQL Managed Instance": 300,
+          "Insight and Analytics": 270,
+          "Event Grid": 258,
+          "Azure Database for MySQL": 249
+        },
+        "resource_id_coverage": {
+          "non_null_rows": 135253,
+          "coverage_pct": 100.0,
+          "unique_resources": 724
+        },
+        "tag_keys_top": {}
+      },
+      "numeric_summary": {
+        "costs": {
+          "CostInBillingCurrency": {
+            "non_null_count": 135253,
+            "sum": 35445.859,
+            "min": -34.296,
+            "median": 4e-06,
+            "mean": 0.262071,
+            "max": 1105.8972,
+            "zero_count": 4270,
+            "negative_count": 40143
+          },
+          "EffectivePrice": {
+            "non_null_count": 135253,
+            "sum": 146185.4578,
+            "min": 0.0,
+            "median": 0.02,
+            "mean": 1.08083,
+            "max": 157.67,
+            "zero_count": 4270,
+            "negative_count": 0
+          },
+          "UnitPrice": {
+            "non_null_count": 135253,
+            "sum": 146185.0115,
+            "min": 0.0,
+            "median": 0.02,
+            "mean": 1.080826,
+            "max": 157.67,
+            "zero_count": 4205,
+            "negative_count": 0
+          },
+          "PayGPrice": {
+            "non_null_count": 135253,
+            "sum": 146185.0489,
+            "min": 0.0,
+            "median": 0.02,
+            "mean": 1.080827,
+            "max": 157.67,
+            "zero_count": 4205,
+            "negative_count": 0
+          }
+        },
+        "usage": {
+          "Quantity": {
+            "non_null_count": 135253,
+            "sum": 270122.4205,
+            "min": -480.0,
+            "median": 0.0005,
+            "mean": 1.997164,
+            "max": 6143.8732,
+            "zero_count": 0,
+            "negative_count": 41172
+          }
+        }
+      },
+      "limitations": [
+        "Dataset originates from a Microsoft Enterprise Agreement (EA) demo account, not production enterprise billing.",
+        "Short temporal coverage: only 19 distinct daily dates in 'Date'. Sufficient for short-term statistical/ML evaluation, NOT sufficient for multi-month seasonality or 30-day forward reliability.",
+        "13 columns have >=50% missing values: MeterRegion, AdditionalInfo, ServiceInfo1, ServiceInfo2, ReservationId, ReservationName, ProductOrderId, ProductOrderName, Term, AvailabilityZone...",
+        "No matching application user activity (DAU/Premium Users), deployment events, or runtime CPU/memory utilization telemetry is present in this dataset."
+      ]
+    },
+    "azure_ea_amortized": {
+      "generated_at_utc": "2026-12-14T17:20:09.285544+00:00",
+      "provenance": {
+        "dataset_key": "azure_ea_amortized",
+        "display_name": "Microsoft FinOps Toolkit EA Cost Amortized (Demo Account)",
+        "publisher": "Microsoft Corporation (FinOps Toolkit v15)",
+        "source_url": "https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/open-data",
+        "license": "MIT",
+        "classification": "ea_demo_account_sample",
+        "input_kind": "native_azure_ea_amortized",
+        "organization_scope": "microsoft_ea_demo_account",
+        "focus_version": null,
+        "file_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\raw\\microsoft_toolkit\\examples\\EA-Cost-Amortized.csv",
+        "file_size_bytes": 141354091,
+        "sha256": "b5ea66ea220a5eba75dc9340430d5c90c02a9d5239fac1cab71da4165c45a583",
+        "compression": null,
+        "notes": "Native Microsoft Cost Management EA amortized cost export from an EA demo account. Includes amortized reservation/commitment costs."
+      },
+      "performance": {
+        "ingestion_seconds": 2.8172,
+        "dataframe_memory_mb": 405.959
+      },
+      "shape": {
+        "row_count": 135271,
+        "column_count": 55,
+        "columns": [
+          "InvoiceSectionName",
+          "AccountName",
+          "AccountOwnerId",
+          "SubscriptionId",
+          "SubscriptionName",
+          "ResourceGroup",
+          "ResourceLocation",
+          "Date",
+          "ProductName",
+          "MeterCategory",
+          "MeterSubCategory",
+          "MeterId",
+          "MeterName",
+          "MeterRegion",
+          "UnitOfMeasure",
+          "Quantity",
+          "EffectivePrice",
+          "CostInBillingCurrency",
+          "CostCenter",
+          "ConsumedService",
+          "ResourceId",
+          "Tags",
+          "OfferId",
+          "AdditionalInfo",
+          "ServiceInfo1",
+          "ServiceInfo2",
+          "ResourceName",
+          "ReservationId",
+          "ReservationName",
+          "UnitPrice",
+          "ProductOrderId",
+          "ProductOrderName",
+          "Term",
+          "PublisherType",
+          "PublisherName",
+          "ChargeType",
+          "Frequency",
+          "PricingModel",
+          "AvailabilityZone",
+          "BillingAccountId",
+          "BillingAccountName",
+          "BillingCurrencyCode",
+          "BillingPeriodStartDate",
+          "BillingPeriodEndDate",
+          "BillingProfileId",
+          "BillingProfileName",
+          "InvoiceSectionId",
+          "IsAzureCreditEligible",
+          "PartNumber",
+          "PayGPrice",
+          "PlanName",
+          "ServiceFamily",
+          "CostAllocationRuleName",
+          "benefitId",
+          "benefitName"
+        ],
+        "dtypes": {
+          "InvoiceSectionName": "object",
+          "AccountName": "object",
+          "AccountOwnerId": "object",
+          "SubscriptionId": "string",
+          "SubscriptionName": "object",
+          "ResourceGroup": "object",
+          "ResourceLocation": "object",
+          "Date": "object",
+          "ProductName": "object",
+          "MeterCategory": "object",
+          "MeterSubCategory": "object",
+          "MeterId": "string",
+          "MeterName": "object",
+          "MeterRegion": "object",
+          "UnitOfMeasure": "object",
+          "Quantity": "float64",
+          "EffectivePrice": "float64",
+          "CostInBillingCurrency": "float64",
+          "CostCenter": "object",
+          "ConsumedService": "object",
+          "ResourceId": "string",
+          "Tags": "string",
+          "OfferId": "object",
+          "AdditionalInfo": "object",
+          "ServiceInfo1": "float64",
+          "ServiceInfo2": "object",
+          "ResourceName": "object",
+          "ReservationId": "string",
+          "ReservationName": "object",
+          "UnitPrice": "float64",
+          "ProductOrderId": "object",
+          "ProductOrderName": "object",
+          "Term": "float64",
+          "PublisherType": "object",
+          "PublisherName": "object",
+          "ChargeType": "object",
+          "Frequency": "object",
+          "PricingModel": "object",
+          "AvailabilityZone": "float64",
+          "BillingAccountId": "string",
+          "BillingAccountName": "object",
+          "BillingCurrencyCode": "object",
+          "BillingPeriodStartDate": "object",
+          "BillingPeriodEndDate": "object",
+          "BillingProfileId": "string",
+          "BillingProfileName": "object",
+          "InvoiceSectionId": "string",
+          "IsAzureCreditEligible": "bool",
+          "PartNumber": "string",
+          "PayGPrice": "float64",
+          "PlanName": "object",
+          "ServiceFamily": "object",
+          "CostAllocationRuleName": "object",
+          "benefitId": "string",
+          "benefitName": "object"
+        }
+      },
+      "integrity": {
+        "validation_passed": true,
+        "missing_required_columns": [],
+        "validation_issues": [
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "CostInBillingCurrency",
+            "message": "Column 'CostInBillingCurrency' has 40143 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 40143
+          },
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "Quantity",
+            "message": "Column 'Quantity' has 41172 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 41172
+          }
+        ],
+        "full_row_duplicates": 0,
+        "primary_key_columns": [],
+        "primary_key_duplicates": null,
+        "null_counts": {
+          "InvoiceSectionName": 0,
+          "AccountName": 0,
+          "AccountOwnerId": 0,
+          "SubscriptionId": 19,
+          "SubscriptionName": 0,
+          "ResourceGroup": 266,
+          "ResourceLocation": 0,
+          "Date": 0,
+          "ProductName": 0,
+          "MeterCategory": 0,
+          "MeterSubCategory": 7311,
+          "MeterId": 19,
+          "MeterName": 0,
+          "MeterRegion": 79140,
+          "UnitOfMeasure": 22,
+          "Quantity": 0,
+          "EffectivePrice": 0,
+          "CostInBillingCurrency": 0,
+          "CostCenter": 19,
+          "ConsumedService": 0,
+          "ResourceId": 0,
+          "Tags": 1955,
+          "OfferId": 19,
+          "AdditionalInfo": 76922,
+          "ServiceInfo1": 135271,
+          "ServiceInfo2": 131895,
+          "ResourceName": 247,
+          "ReservationId": 134654,
+          "ReservationName": 134654,
+          "UnitPrice": 0,
+          "ProductOrderId": 134569,
+          "ProductOrderName": 134569,
+          "Term": 134611,
+          "PublisherType": 0,
+          "PublisherName": 636,
+          "ChargeType": 0,
+          "Frequency": 0,
+          "PricingModel": 0,
+          "AvailabilityZone": 135271,
+          "BillingAccountId": 0,
+          "BillingAccountName": 0,
+          "BillingCurrencyCode": 0,
+          "BillingPeriodStartDate": 0,
+          "BillingPeriodEndDate": 0,
+          "BillingProfileId": 0,
+          "BillingProfileName": 0,
+          "InvoiceSectionId": 135271,
+          "IsAzureCreditEligible": 0,
+          "PartNumber": 19,
+          "PayGPrice": 0,
+          "PlanName": 636,
+          "ServiceFamily": 0,
+          "CostAllocationRuleName": 52927,
+          "benefitId": 134569,
+          "benefitName": 134569
+        },
+        "null_percentages": {
+          "InvoiceSectionName": 0.0,
+          "AccountName": 0.0,
+          "AccountOwnerId": 0.0,
+          "SubscriptionId": 0.01,
+          "SubscriptionName": 0.0,
+          "ResourceGroup": 0.2,
+          "ResourceLocation": 0.0,
+          "Date": 0.0,
+          "ProductName": 0.0,
+          "MeterCategory": 0.0,
+          "MeterSubCategory": 5.4,
+          "MeterId": 0.01,
+          "MeterName": 0.0,
+          "MeterRegion": 58.5,
+          "UnitOfMeasure": 0.02,
+          "Quantity": 0.0,
+          "EffectivePrice": 0.0,
+          "CostInBillingCurrency": 0.0,
+          "CostCenter": 0.01,
+          "ConsumedService": 0.0,
+          "ResourceId": 0.0,
+          "Tags": 1.45,
+          "OfferId": 0.01,
+          "AdditionalInfo": 56.87,
+          "ServiceInfo1": 100.0,
+          "ServiceInfo2": 97.5,
+          "ResourceName": 0.18,
+          "ReservationId": 99.54,
+          "ReservationName": 99.54,
+          "UnitPrice": 0.0,
+          "ProductOrderId": 99.48,
+          "ProductOrderName": 99.48,
+          "Term": 99.51,
+          "PublisherType": 0.0,
+          "PublisherName": 0.47,
+          "ChargeType": 0.0,
+          "Frequency": 0.0,
+          "PricingModel": 0.0,
+          "AvailabilityZone": 100.0,
+          "BillingAccountId": 0.0,
+          "BillingAccountName": 0.0,
+          "BillingCurrencyCode": 0.0,
+          "BillingPeriodStartDate": 0.0,
+          "BillingPeriodEndDate": 0.0,
+          "BillingProfileId": 0.0,
+          "BillingProfileName": 0.0,
+          "InvoiceSectionId": 100.0,
+          "IsAzureCreditEligible": 0.0,
+          "PartNumber": 0.01,
+          "PayGPrice": 0.0,
+          "PlanName": 0.47,
+          "ServiceFamily": 0.0,
+          "CostAllocationRuleName": 39.13,
+          "benefitId": 99.48,
+          "benefitName": 99.48
+        }
+      },
+      "coverage": {
+        "dates": {
+          "Date": {
+            "min": "2024-06-01 00:00:00",
+            "max": "2024-06-19 00:00:00",
+            "distinct_dates": 19,
+            "expected_calendar_span_days": 19,
+            "missing_calendar_days_in_span": 0
+          },
+          "BillingPeriodStartDate": {
+            "min": "2024-06-01 00:00:00",
+            "max": "2024-06-01 00:00:00",
+            "distinct_dates": 1,
+            "expected_calendar_span_days": 1,
+            "missing_calendar_days_in_span": 0
+          },
+          "BillingPeriodEndDate": {
+            "min": "2024-06-30 00:00:00",
+            "max": "2024-06-30 00:00:00",
+            "distinct_dates": 1,
+            "expected_calendar_span_days": 1,
+            "missing_calendar_days_in_span": 0
+          }
+        },
+        "providers": {},
+        "currencies": {
+          "USD": 135271
+        },
+        "charge_categories": {
+          "Usage": 135252,
+          "UnusedSavingsPlan": 19
+        },
+        "top_units": {
+          "10K": 73712,
+          "1 Hour": 17707,
+          "1 GB": 14976,
+          "1 GB/Month": 12738,
+          "1/Month": 9488,
+          "1/Hour": 2609,
+          "1M": 1631,
+          "50K": 892,
+          "1K": 348,
+          "1/Day": 304,
+          "1": 281,
+          "100K": 258,
+          "10K/Month": 171,
+          "1 GiB Hour": 58,
+          "1 GB Hour": 57
+        },
+        "top_services": {
+          "Storage": 76944,
+          "Microsoft Defender for Cloud": 22890,
+          "Bandwidth": 11778,
+          "Virtual Network": 6785,
+          "Load Balancer": 6685,
+          "Virtual Machines": 3428,
+          "Azure Data Factory v2": 1376,
+          "Azure App Service": 988,
+          "SQL Database": 899,
+          "Azure Synapse Analytics": 381,
+          "Azure DNS": 312,
+          "SQL Managed Instance": 300,
+          "Insight and Analytics": 270,
+          "Event Grid": 258,
+          "Azure Database for MySQL": 249
+        },
+        "resource_id_coverage": {
+          "non_null_rows": 135271,
+          "coverage_pct": 100.0,
+          "unique_resources": 724
+        },
+        "tag_keys_top": {}
+      },
+      "numeric_summary": {
+        "costs": {
+          "CostInBillingCurrency": {
+            "non_null_count": 135271,
+            "sum": 36040.5961,
+            "min": -34.296,
+            "median": 4e-06,
+            "mean": 0.266433,
+            "max": 1105.8972,
+            "zero_count": 3647,
+            "negative_count": 40143
+          },
+          "EffectivePrice": {
+            "non_null_count": 135271,
+            "sum": 146229.2309,
+            "min": 0.0,
+            "median": 0.02,
+            "mean": 1.081009,
+            "max": 157.67,
+            "zero_count": 3629,
+            "negative_count": 0
+          },
+          "UnitPrice": {
+            "non_null_count": 135271,
+            "sum": 146185.0115,
+            "min": 0.0,
+            "median": 0.02,
+            "mean": 1.080683,
+            "max": 157.67,
+            "zero_count": 4223,
+            "negative_count": 0
+          },
+          "PayGPrice": {
+            "non_null_count": 135271,
+            "sum": 146185.0489,
+            "min": 0.0,
+            "median": 0.02,
+            "mean": 1.080683,
+            "max": 157.67,
+            "zero_count": 4223,
+            "negative_count": 0
+          }
+        },
+        "usage": {
+          "Quantity": {
+            "non_null_count": 135271,
+            "sum": 270117.4205,
+            "min": -480.0,
+            "median": 0.0005,
+            "mean": 1.996861,
+            "max": 6143.8732,
+            "zero_count": 18,
+            "negative_count": 41172
+          }
+        }
+      },
+      "limitations": [
+        "Dataset originates from a Microsoft Enterprise Agreement (EA) demo account, not production enterprise billing.",
+        "Short temporal coverage: only 19 distinct daily dates in 'Date'. Sufficient for short-term statistical/ML evaluation, NOT sufficient for multi-month seasonality or 30-day forward reliability.",
+        "13 columns have >=50% missing values: MeterRegion, AdditionalInfo, ServiceInfo1, ServiceInfo2, ReservationId, ReservationName, ProductOrderId, ProductOrderName, Term, AvailabilityZone...",
+        "No matching application user activity (DAU/Premium Users), deployment events, or runtime CPU/memory utilization telemetry is present in this dataset."
+      ]
+    },
+    "azure_ea_focus_1_0": {
+      "generated_at_utc": "2026-12-14T17:20:20.469457+00:00",
+      "provenance": {
+        "dataset_key": "azure_ea_focus_1_0",
+        "display_name": "Microsoft FinOps Toolkit EA Cost FOCUS 1.0 (Demo Account)",
+        "publisher": "Microsoft Corporation (FinOps Toolkit v15)",
+        "source_url": "https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/open-data",
+        "license": "MIT",
+        "classification": "ea_demo_account_sample",
+        "input_kind": "standardized_focus_1_0",
+        "organization_scope": "microsoft_ea_demo_account",
+        "focus_version": "1.0",
+        "file_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\raw\\microsoft_toolkit\\examples\\EA-Cost-FOCUS_1.0.csv",
+        "file_size_bytes": 204354862,
+        "sha256": "9b192e205da384caecb627e8a4281a0229195d96a8be24bce66057b25c6a8603",
+        "compression": null,
+        "notes": "Pre-standardized Azure FOCUS 1.0 demo export with 52 x_* Azure extensions. Used to benchmark native Azure EA -> FOCUS 1.0 mappings."
+      },
+      "performance": {
+        "ingestion_seconds": 4.6318,
+        "dataframe_memory_mb": 568.208
+      },
+      "shape": {
+        "row_count": 135272,
+        "column_count": 96,
+        "columns": [
+          "BilledCost",
+          "BillingAccountId",
+          "BillingAccountName",
+          "BillingAccountType",
+          "BillingCurrency",
+          "BillingPeriodEnd",
+          "BillingPeriodStart",
+          "ChargeCategory",
+          "ChargeClass",
+          "ChargeDescription",
+          "ChargeFrequency",
+          "ChargePeriodEnd",
+          "ChargePeriodStart",
+          "CommitmentDiscountCategory",
+          "CommitmentDiscountId",
+          "CommitmentDiscountName",
+          "CommitmentDiscountStatus",
+          "CommitmentDiscountType",
+          "ConsumedQuantity",
+          "ConsumedUnit",
+          "ContractedCost",
+          "ContractedUnitPrice",
+          "EffectiveCost",
+          "InvoiceIssuerName",
+          "ListCost",
+          "ListUnitPrice",
+          "PricingCategory",
+          "PricingQuantity",
+          "PricingUnit",
+          "ProviderName",
+          "PublisherName",
+          "RegionId",
+          "RegionName",
+          "ResourceId",
+          "ResourceName",
+          "ResourceType",
+          "ServiceCategory",
+          "ServiceName",
+          "SkuId",
+          "SkuPriceId",
+          "SubAccountId",
+          "SubAccountName",
+          "SubAccountType",
+          "Tags",
+          "x_AccountId",
+          "x_AccountName",
+          "x_AccountOwnerId",
+          "x_BilledCostInUsd",
+          "x_BilledUnitPrice",
+          "x_BillingAccountId",
+          "x_BillingAccountName",
+          "x_BillingExchangeRate",
+          "x_BillingExchangeRateDate",
+          "x_BillingProfileId",
+          "x_BillingProfileName",
+          "x_ContractedCostInUsd",
+          "x_CostAllocationRuleName",
+          "x_CostCenter",
+          "x_CustomerId",
+          "x_CustomerName",
+          "x_EffectiveCostInUsd",
+          "x_EffectiveUnitPrice",
+          "x_InvoiceId",
+          "x_InvoiceIssuerId",
+          "x_InvoiceSectionId",
+          "x_InvoiceSectionName",
+          "x_ListCostInUsd",
+          "x_PartnerCreditApplied",
+          "x_PartnerCreditRate",
+          "x_PricingBlockSize",
+          "x_PricingCurrency",
+          "x_PricingSubcategory",
+          "x_PricingUnitDescription",
+          "x_PublisherCategory",
+          "x_PublisherId",
+          "x_ResellerId",
+          "x_ResellerName",
+          "x_ResourceGroupName",
+          "x_ResourceType",
+          "x_ServicePeriodEnd",
+          "x_ServicePeriodStart",
+          "x_SkuDescription",
+          "x_SkuDetails",
+          "x_SkuIsCreditEligible",
+          "x_SkuMeterCategory",
+          "x_SkuMeterId",
+          "x_SkuMeterName",
+          "x_SkuMeterSubcategory",
+          "x_SkuOfferId",
+          "x_SkuOrderId",
+          "x_SkuOrderName",
+          "x_SkuPartNumber",
+          "x_SkuRegion",
+          "x_SkuServiceFamily",
+          "x_SkuTerm",
+          "x_SkuTier"
+        ],
+        "dtypes": {
+          "BilledCost": "float64",
+          "BillingAccountId": "string",
+          "BillingAccountName": "string",
+          "BillingAccountType": "object",
+          "BillingCurrency": "string",
+          "BillingPeriodEnd": "object",
+          "BillingPeriodStart": "object",
+          "ChargeCategory": "object",
+          "ChargeClass": "float64",
+          "ChargeDescription": "object",
+          "ChargeFrequency": "object",
+          "ChargePeriodEnd": "object",
+          "ChargePeriodStart": "object",
+          "CommitmentDiscountCategory": "object",
+          "CommitmentDiscountId": "string",
+          "CommitmentDiscountName": "object",
+          "CommitmentDiscountStatus": "object",
+          "CommitmentDiscountType": "object",
+          "ConsumedQuantity": "float64",
+          "ConsumedUnit": "object",
+          "ContractedCost": "float64",
+          "ContractedUnitPrice": "float64",
+          "EffectiveCost": "float64",
+          "InvoiceIssuerName": "object",
+          "ListCost": "float64",
+          "ListUnitPrice": "float64",
+          "PricingCategory": "object",
+          "PricingQuantity": "float64",
+          "PricingUnit": "object",
+          "ProviderName": "string",
+          "PublisherName": "string",
+          "RegionId": "string",
+          "RegionName": "object",
+          "ResourceId": "string",
+          "ResourceName": "object",
+          "ResourceType": "object",
+          "ServiceCategory": "string",
+          "ServiceName": "string",
+          "SkuId": "string",
+          "SkuPriceId": "string",
+          "SubAccountId": "string",
+          "SubAccountName": "object",
+          "SubAccountType": "object",
+          "Tags": "string",
+          "x_AccountId": "int64",
+          "x_AccountName": "object",
+          "x_AccountOwnerId": "object",
+          "x_BilledCostInUsd": "float64",
+          "x_BilledUnitPrice": "float64",
+          "x_BillingAccountId": "int64",
+          "x_BillingAccountName": "object",
+          "x_BillingExchangeRate": "int64",
+          "x_BillingExchangeRateDate": "object",
+          "x_BillingProfileId": "int64",
+          "x_BillingProfileName": "object",
+          "x_ContractedCostInUsd": "float64",
+          "x_CostAllocationRuleName": "object",
+          "x_CostCenter": "object",
+          "x_CustomerId": "float64",
+          "x_CustomerName": "float64",
+          "x_EffectiveCostInUsd": "float64",
+          "x_EffectiveUnitPrice": "float64",
+          "x_InvoiceId": "float64",
+          "x_InvoiceIssuerId": "float64",
+          "x_InvoiceSectionId": "int64",
+          "x_InvoiceSectionName": "object",
+          "x_ListCostInUsd": "float64",
+          "x_PartnerCreditApplied": "float64",
+          "x_PartnerCreditRate": "float64",
+          "x_PricingBlockSize": "int64",
+          "x_PricingCurrency": "object",
+          "x_PricingSubcategory": "object",
+          "x_PricingUnitDescription": "object",
+          "x_PublisherCategory": "object",
+          "x_PublisherId": "object",
+          "x_ResellerId": "float64",
+          "x_ResellerName": "float64",
+          "x_ResourceGroupName": "object",
+          "x_ResourceType": "object",
+          "x_ServicePeriodEnd": "float64",
+          "x_ServicePeriodStart": "float64",
+          "x_SkuDescription": "object",
+          "x_SkuDetails": "object",
+          "x_SkuIsCreditEligible": "bool",
+          "x_SkuMeterCategory": "object",
+          "x_SkuMeterId": "object",
+          "x_SkuMeterName": "object",
+          "x_SkuMeterSubcategory": "object",
+          "x_SkuOfferId": "object",
+          "x_SkuOrderId": "object",
+          "x_SkuOrderName": "object",
+          "x_SkuPartNumber": "object",
+          "x_SkuRegion": "object",
+          "x_SkuServiceFamily": "float64",
+          "x_SkuTerm": "float64",
+          "x_SkuTier": "float64"
+        }
+      },
+      "integrity": {
+        "validation_passed": true,
+        "missing_required_columns": [],
+        "validation_issues": [
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "BilledCost",
+            "message": "Column 'BilledCost' has 40143 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 40143
+          },
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "EffectiveCost",
+            "message": "Column 'EffectiveCost' has 40143 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 40143
+          },
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "ListCost",
+            "message": "Column 'ListCost' has 40143 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 40143
+          },
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "ContractedCost",
+            "message": "Column 'ContractedCost' has 40143 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 40143
+          },
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "ConsumedQuantity",
+            "message": "Column 'ConsumedQuantity' has 41172 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 41172
+          },
+          {
+            "severity": "warning",
+            "code": "NEGATIVE_VALUES_PRESENT",
+            "column": "PricingQuantity",
+            "message": "Column 'PricingQuantity' has 41172 negative rows (expected only for credits/adjustments/refunds; inspect ChargeCategory).",
+            "affected_rows": 41172
+          }
+        ],
+        "full_row_duplicates": 0,
+        "primary_key_columns": [],
+        "primary_key_duplicates": null,
+        "null_counts": {
+          "BilledCost": 0,
+          "BillingAccountId": 0,
+          "BillingAccountName": 0,
+          "BillingAccountType": 0,
+          "BillingCurrency": 0,
+          "BillingPeriodEnd": 0,
+          "BillingPeriodStart": 0,
+          "ChargeCategory": 0,
+          "ChargeClass": 135272,
+          "ChargeDescription": 19,
+          "ChargeFrequency": 0,
+          "ChargePeriodEnd": 0,
+          "ChargePeriodStart": 0,
+          "CommitmentDiscountCategory": 134569,
+          "CommitmentDiscountId": 134569,
+          "CommitmentDiscountName": 134569,
+          "CommitmentDiscountStatus": 134570,
+          "CommitmentDiscountType": 134569,
+          "ConsumedQuantity": 1,
+          "ConsumedUnit": 1,
+          "ContractedCost": 0,
+          "ContractedUnitPrice": 0,
+          "EffectiveCost": 0,
+          "InvoiceIssuerName": 0,
+          "ListCost": 0,
+          "ListUnitPrice": 0,
+          "PricingCategory": 0,
+          "PricingQuantity": 0,
+          "PricingUnit": 0,
+          "ProviderName": 0,
+          "PublisherName": 637,
+          "RegionId": 0,
+          "RegionName": 0,
+          "ResourceId": 0,
+          "ResourceName": 0,
+          "ResourceType": 0,
+          "ServiceCategory": 0,
+          "ServiceName": 0,
+          "SkuId": 19,
+          "SkuPriceId": 0,
+          "SubAccountId": 19,
+          "SubAccountName": 0,
+          "SubAccountType": 19,
+          "Tags": 1956,
+          "x_AccountId": 0,
+          "x_AccountName": 0,
+          "x_AccountOwnerId": 0,
+          "x_BilledCostInUsd": 135272,
+          "x_BilledUnitPrice": 0,
+          "x_BillingAccountId": 0,
+          "x_BillingAccountName": 0,
+          "x_BillingExchangeRate": 0,
+          "x_BillingExchangeRateDate": 0,
+          "x_BillingProfileId": 0,
+          "x_BillingProfileName": 0,
+          "x_ContractedCostInUsd": 135272,
+          "x_CostAllocationRuleName": 52928,
+          "x_CostCenter": 19,
+          "x_CustomerId": 135272,
+          "x_CustomerName": 135272,
+          "x_EffectiveCostInUsd": 135272,
+          "x_EffectiveUnitPrice": 0,
+          "x_InvoiceId": 135272,
+          "x_InvoiceIssuerId": 135272,
+          "x_InvoiceSectionId": 0,
+          "x_InvoiceSectionName": 0,
+          "x_ListCostInUsd": 135272,
+          "x_PartnerCreditApplied": 135272,
+          "x_PartnerCreditRate": 135272,
+          "x_PricingBlockSize": 0,
+          "x_PricingCurrency": 0,
+          "x_PricingSubcategory": 0,
+          "x_PricingUnitDescription": 22,
+          "x_PublisherCategory": 0,
+          "x_PublisherId": 0,
+          "x_ResellerId": 135272,
+          "x_ResellerName": 135272,
+          "x_ResourceGroupName": 267,
+          "x_ResourceType": 0,
+          "x_ServicePeriodEnd": 135272,
+          "x_ServicePeriodStart": 135272,
+          "x_SkuDescription": 19,
+          "x_SkuDetails": 76923,
+          "x_SkuIsCreditEligible": 0,
+          "x_SkuMeterCategory": 19,
+          "x_SkuMeterId": 19,
+          "x_SkuMeterName": 19,
+          "x_SkuMeterSubcategory": 7330,
+          "x_SkuOfferId": 20,
+          "x_SkuOrderId": 134569,
+          "x_SkuOrderName": 134569,
+          "x_SkuPartNumber": 19,
+          "x_SkuRegion": 79159,
+          "x_SkuServiceFamily": 135272,
+          "x_SkuTerm": 134611,
+          "x_SkuTier": 135272
+        },
+        "null_percentages": {
+          "BilledCost": 0.0,
+          "BillingAccountId": 0.0,
+          "BillingAccountName": 0.0,
+          "BillingAccountType": 0.0,
+          "BillingCurrency": 0.0,
+          "BillingPeriodEnd": 0.0,
+          "BillingPeriodStart": 0.0,
+          "ChargeCategory": 0.0,
+          "ChargeClass": 100.0,
+          "ChargeDescription": 0.01,
+          "ChargeFrequency": 0.0,
+          "ChargePeriodEnd": 0.0,
+          "ChargePeriodStart": 0.0,
+          "CommitmentDiscountCategory": 99.48,
+          "CommitmentDiscountId": 99.48,
+          "CommitmentDiscountName": 99.48,
+          "CommitmentDiscountStatus": 99.48,
+          "CommitmentDiscountType": 99.48,
+          "ConsumedQuantity": 0.0,
+          "ConsumedUnit": 0.0,
+          "ContractedCost": 0.0,
+          "ContractedUnitPrice": 0.0,
+          "EffectiveCost": 0.0,
+          "InvoiceIssuerName": 0.0,
+          "ListCost": 0.0,
+          "ListUnitPrice": 0.0,
+          "PricingCategory": 0.0,
+          "PricingQuantity": 0.0,
+          "PricingUnit": 0.0,
+          "ProviderName": 0.0,
+          "PublisherName": 0.47,
+          "RegionId": 0.0,
+          "RegionName": 0.0,
+          "ResourceId": 0.0,
+          "ResourceName": 0.0,
+          "ResourceType": 0.0,
+          "ServiceCategory": 0.0,
+          "ServiceName": 0.0,
+          "SkuId": 0.01,
+          "SkuPriceId": 0.0,
+          "SubAccountId": 0.01,
+          "SubAccountName": 0.0,
+          "SubAccountType": 0.01,
+          "Tags": 1.45,
+          "x_AccountId": 0.0,
+          "x_AccountName": 0.0,
+          "x_AccountOwnerId": 0.0,
+          "x_BilledCostInUsd": 100.0,
+          "x_BilledUnitPrice": 0.0,
+          "x_BillingAccountId": 0.0,
+          "x_BillingAccountName": 0.0,
+          "x_BillingExchangeRate": 0.0,
+          "x_BillingExchangeRateDate": 0.0,
+          "x_BillingProfileId": 0.0,
+          "x_BillingProfileName": 0.0,
+          "x_ContractedCostInUsd": 100.0,
+          "x_CostAllocationRuleName": 39.13,
+          "x_CostCenter": 0.01,
+          "x_CustomerId": 100.0,
+          "x_CustomerName": 100.0,
+          "x_EffectiveCostInUsd": 100.0,
+          "x_EffectiveUnitPrice": 0.0,
+          "x_InvoiceId": 100.0,
+          "x_InvoiceIssuerId": 100.0,
+          "x_InvoiceSectionId": 0.0,
+          "x_InvoiceSectionName": 0.0,
+          "x_ListCostInUsd": 100.0,
+          "x_PartnerCreditApplied": 100.0,
+          "x_PartnerCreditRate": 100.0,
+          "x_PricingBlockSize": 0.0,
+          "x_PricingCurrency": 0.0,
+          "x_PricingSubcategory": 0.0,
+          "x_PricingUnitDescription": 0.02,
+          "x_PublisherCategory": 0.0,
+          "x_PublisherId": 0.0,
+          "x_ResellerId": 100.0,
+          "x_ResellerName": 100.0,
+          "x_ResourceGroupName": 0.2,
+          "x_ResourceType": 0.0,
+          "x_ServicePeriodEnd": 100.0,
+          "x_ServicePeriodStart": 100.0,
+          "x_SkuDescription": 0.01,
+          "x_SkuDetails": 56.87,
+          "x_SkuIsCreditEligible": 0.0,
+          "x_SkuMeterCategory": 0.01,
+          "x_SkuMeterId": 0.01,
+          "x_SkuMeterName": 0.01,
+          "x_SkuMeterSubcategory": 5.42,
+          "x_SkuOfferId": 0.01,
+          "x_SkuOrderId": 99.48,
+          "x_SkuOrderName": 99.48,
+          "x_SkuPartNumber": 0.01,
+          "x_SkuRegion": 58.52,
+          "x_SkuServiceFamily": 100.0,
+          "x_SkuTerm": 99.51,
+          "x_SkuTier": 100.0
+        }
+      },
+      "coverage": {
+        "dates": {
+          "BillingPeriodStart": {
+            "min": "2024-06-01 00:00:00+00:00",
+            "max": "2024-06-01 00:00:00+00:00",
+            "distinct_dates": 1,
+            "expected_calendar_span_days": 1,
+            "missing_calendar_days_in_span": 0
+          },
+          "BillingPeriodEnd": {
+            "min": "2024-07-01 00:00:00+00:00",
+            "max": "2024-07-01 00:00:00+00:00",
+            "distinct_dates": 1,
+            "expected_calendar_span_days": 1,
+            "missing_calendar_days_in_span": 0
+          },
+          "ChargePeriodStart": {
+            "min": "2024-06-01 00:00:00+00:00",
+            "max": "2024-06-19 00:00:00+00:00",
+            "distinct_dates": 19,
+            "expected_calendar_span_days": 19,
+            "missing_calendar_days_in_span": 0
+          },
+          "ChargePeriodEnd": {
+            "min": "2024-06-02 00:00:00+00:00",
+            "max": "2024-06-20 00:00:00+00:00",
+            "distinct_dates": 19,
+            "expected_calendar_span_days": 19,
+            "missing_calendar_days_in_span": 0
+          }
+        },
+        "providers": {
+          "Microsoft": 135272
+        },
+        "currencies": {
+          "USD": 135272
+        },
+        "charge_categories": {
+          "Usage": 135271,
+          "Purchase": 1
+        },
+        "top_units": {
+          "Units": 77163,
+          "Hours": 17707,
+          "GB": 14976,
+          "GB/Month": 12738,
+          "Units/Month": 9659,
+          "Units/Hour": 2609,
+          "Units/Day": 304,
+          "GiB Hours": 58,
+          "GB Hours": 57,
+          "MISSING": 1
+        },
+        "top_services": {
+          "Storage Accounts": 86157,
+          "Azure Machine Learning": 22788,
+          "Virtual Machines": 8795,
+          "Virtual Machine Scale Sets": 3993,
+          "Virtual Network": 2679,
+          "Azure App Service": 1474,
+          "Key Vault": 1386,
+          "Load Balancer": 1273,
+          "Azure SQL Database": 1207,
+          "Azure Data Factory": 914,
+          "Azure Kubernetes Service": 570,
+          "Azure Monitor": 469,
+          "Azure Data Factory v2": 462,
+          "Azure Synapse Analytics": 381,
+          "Azure DB for MySQL": 366
+        },
+        "resource_id_coverage": {
+          "non_null_rows": 135272,
+          "coverage_pct": 100.0,
+          "unique_resources": 642
+        },
+        "tag_keys_top": {
+          "org": 79195,
+          "env": 77902,
+          "CostAllocationTest": 76685,
+          "CostCenter": 72115,
+          "Project": 50637,
+          " org": 26495,
+          "ComputeType": 16890,
+          "Cost department": 16299,
+          "aks-managed-cluster-name": 8214,
+          "aks-managed-cluster-rg": 8214,
+          "cm-resource-parent": 7101,
+          "ClancyTag": 3908,
+          "aks-managed-consolidated-additional-properties": 3720,
+          "aks-managed-createOperationID": 3720,
+          "aks-managed-creationSource": 3720,
+          "aks-managed-kubeletIdentityClientID": 3720,
+          "aks-managed-operationID": 3720,
+          "aks-managed-orchestrator": 3720,
+          "aks-managed-poolName": 3720,
+          "aks-managed-resourceNameSuffix": 3720
+        }
+      },
+      "numeric_summary": {
+        "costs": {
+          "BilledCost": {
+            "non_null_count": 135272,
+            "sum": 35445.859,
+            "min": -34.296,
+            "median": 4e-06,
+            "mean": 0.262034,
+            "max": 1105.8972,
+            "zero_count": 4289,
+            "negative_count": 40143
+          },
+          "EffectiveCost": {
+            "non_null_count": 135272,
+            "sum": 36040.5961,
+            "min": -34.296,
+            "median": 4e-06,
+            "mean": 0.266431,
+            "max": 1105.8972,
+            "zero_count": 3648,
+            "negative_count": 40143
+          },
+          "ListCost": {
+            "non_null_count": 135272,
+            "sum": 35426.9595,
+            "min": -34.296,
+            "median": 4e-06,
+            "mean": 0.261894,
+            "max": 1105.8972,
+            "zero_count": 4224,
+            "negative_count": 40143
+          },
+          "ContractedCost": {
+            "non_null_count": 135272,
+            "sum": 35418.4058,
+            "min": -34.296,
+            "median": 0.0,
+            "mean": 0.261831,
+            "max": 1105.8972,
+            "zero_count": 4224,
+            "negative_count": 40143
+          },
+          "x_BilledCostInUsd": {
+            "non_null_count": 0
+          },
+          "x_EffectiveCostInUsd": {
+            "non_null_count": 0
+          }
+        },
+        "usage": {
+          "ConsumedQuantity": {
+            "non_null_count": 135271,
+            "sum": 270117.4205,
+            "min": -480.0,
+            "median": 0.0005,
+            "mean": 1.996861,
+            "max": 6143.8732,
+            "zero_count": 18,
+            "negative_count": 41172
+          },
+          "PricingQuantity": {
+            "non_null_count": 135272,
+            "sum": 268328.925,
+            "min": -480.0,
+            "median": 0.0,
+            "mean": 1.983625,
+            "max": 6143.8732,
+            "zero_count": 18,
+            "negative_count": 41172
+          }
+        }
+      },
+      "limitations": [
+        "Dataset originates from a Microsoft Enterprise Agreement (EA) demo account, not production enterprise billing.",
+        "Short temporal coverage: only 19 distinct daily dates in 'ChargePeriodStart'. Sufficient for short-term statistical/ML evaluation, NOT sufficient for multi-month seasonality or 30-day forward reliability.",
+        "27 columns have >=50% missing values: ChargeClass, CommitmentDiscountCategory, CommitmentDiscountId, CommitmentDiscountName, CommitmentDiscountStatus, CommitmentDiscountType, x_BilledCostInUsd, x_ContractedCostInUsd, x_CustomerId, x_CustomerName...",
+        "No matching application user activity (DAU/Premium Users), deployment events, or runtime CPU/memory utilization telemetry is present in this dataset."
+      ]
+    },
+    "ref_pricing_units": {
+      "generated_at_utc": "2026-12-14T17:20:20.529700+00:00",
+      "provenance": {
+        "dataset_key": "ref_pricing_units",
+        "display_name": "Microsoft FinOps Toolkit PricingUnits Reference",
+        "publisher": "Microsoft Corporation (FinOps Toolkit v15)",
+        "source_url": "https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/open-data",
+        "license": "MIT",
+        "classification": "supplementary_reference_data",
+        "input_kind": "reference_lookup",
+        "organization_scope": "reference_metadata",
+        "focus_version": null,
+        "file_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\raw\\microsoft_toolkit\\reference\\PricingUnits.csv",
+        "file_size_bytes": 11922,
+        "sha256": "3d4993bcf88478e995b1159c5a642567d26b9f8bd1d7c200b16567584022fe27",
+        "compression": null,
+        "notes": "Maps Azure UnitOfMeasure strings to PricingBlockSize and DistinctUnits."
+      },
+      "performance": {
+        "ingestion_seconds": 0.0024,
+        "dataframe_memory_mb": 0.064
+      },
+      "shape": {
+        "row_count": 383,
+        "column_count": 4,
+        "columns": [
+          "UnitOfMeasure",
+          "AccountTypes",
+          "PricingBlockSize",
+          "DistinctUnits"
+        ],
+        "dtypes": {
+          "UnitOfMeasure": "object",
+          "AccountTypes": "object",
+          "PricingBlockSize": "int64",
+          "DistinctUnits": "object"
+        }
+      },
+      "integrity": {
+        "validation_passed": true,
+        "missing_required_columns": [],
+        "validation_issues": [],
+        "full_row_duplicates": 0,
+        "primary_key_columns": [
+          "UnitOfMeasure",
+          "AccountTypes"
+        ],
+        "primary_key_duplicates": 0,
+        "null_counts": {
+          "UnitOfMeasure": 0,
+          "AccountTypes": 0,
+          "PricingBlockSize": 0,
+          "DistinctUnits": 0
+        },
+        "null_percentages": {
+          "UnitOfMeasure": 0.0,
+          "AccountTypes": 0.0,
+          "PricingBlockSize": 0.0,
+          "DistinctUnits": 0.0
+        }
+      },
+      "coverage": {
+        "dates": {},
+        "providers": {},
+        "currencies": {},
+        "charge_categories": {},
+        "top_units": {
+          "print job": 1,
+          "1": 1,
+          "1 ": 1,
+          "1 /Day": 1,
+          "1 /Hour": 1,
+          "1 /Minute": 1,
+          "1 /Month": 1,
+          "1 /Year": 1,
+          "1 1 Hour": 1,
+          "1 API Calls": 1,
+          "1 Agents": 1,
+          "1 Annual Domain": 1,
+          "1 Annual Domains": 1,
+          "1 Annual Subscriptions": 1,
+          "1 Border Routers": 1
+        },
+        "top_services": {},
+        "resource_id_coverage": null,
+        "tag_keys_top": {}
+      },
+      "numeric_summary": {
+        "costs": {},
+        "usage": {
+          "PricingBlockSize": {
+            "non_null_count": 383,
+            "sum": 229049166894.0,
+            "min": 1.0,
+            "median": 50.0,
+            "mean": 598039600.245431,
+            "max": 100000000000.0,
+            "zero_count": 0,
+            "negative_count": 0
+          }
+        }
+      },
+      "limitations": []
+    },
+    "ref_regions": {
+      "generated_at_utc": "2026-12-14T17:20:20.545933+00:00",
+      "provenance": {
+        "dataset_key": "ref_regions",
+        "display_name": "Microsoft FinOps Toolkit Regions Reference",
+        "publisher": "Microsoft Corporation (FinOps Toolkit v15)",
+        "source_url": "https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/open-data",
+        "license": "MIT",
+        "classification": "supplementary_reference_data",
+        "input_kind": "reference_lookup",
+        "organization_scope": "reference_metadata",
+        "focus_version": null,
+        "file_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\raw\\microsoft_toolkit\\reference\\Regions.csv",
+        "file_size_bytes": 18189,
+        "sha256": "2360a41289f3ddfc8c6ad32125ca17cb5dcf0db66ede561a902bb70b25eb94f4",
+        "compression": null,
+        "notes": "Maps raw Azure ResourceLocation variants to canonical RegionId and RegionName."
+      },
+      "performance": {
+        "ingestion_seconds": 0.0041,
+        "dataframe_memory_mb": 0.086
+      },
+      "shape": {
+        "row_count": 500,
+        "column_count": 3,
+        "columns": [
+          "OriginalValue",
+          "RegionId",
+          "RegionName"
+        ],
+        "dtypes": {
+          "OriginalValue": "object",
+          "RegionId": "object",
+          "RegionName": "object"
+        }
+      },
+      "integrity": {
+        "validation_passed": true,
+        "missing_required_columns": [],
+        "validation_issues": [],
+        "full_row_duplicates": 0,
+        "primary_key_columns": [
+          "OriginalValue"
+        ],
+        "primary_key_duplicates": 0,
+        "null_counts": {
+          "OriginalValue": 0,
+          "RegionId": 0,
+          "RegionName": 0
+        },
+        "null_percentages": {
+          "OriginalValue": 0.0,
+          "RegionId": 0.0,
+          "RegionName": 0.0
+        }
+      },
+      "coverage": {
+        "dates": {},
+        "providers": {},
+        "currencies": {},
+        "charge_categories": {},
+        "top_units": {},
+        "top_services": {},
+        "resource_id_coverage": null,
+        "tag_keys_top": {}
+      },
+      "numeric_summary": {
+        "costs": {},
+        "usage": {}
+      },
+      "limitations": []
+    },
+    "ref_services": {
+      "generated_at_utc": "2026-12-14T17:20:20.571255+00:00",
+      "provenance": {
+        "dataset_key": "ref_services",
+        "display_name": "Microsoft FinOps Toolkit Services Reference",
+        "publisher": "Microsoft Corporation (FinOps Toolkit v15)",
+        "source_url": "https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/open-data",
+        "license": "MIT",
+        "classification": "supplementary_reference_data",
+        "input_kind": "reference_lookup",
+        "organization_scope": "reference_metadata",
+        "focus_version": null,
+        "file_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\raw\\microsoft_toolkit\\reference\\Services.csv",
+        "file_size_bytes": 55292,
+        "sha256": "80235d624655498839e181e17dc939390dbc2265daac1c5529cfbc1fa9fe3ad5",
+        "compression": null,
+        "notes": "Maps Azure ConsumedService and ResourceType to FOCUS ServiceName and ServiceCategory."
+      },
+      "performance": {
+        "ingestion_seconds": 0.0056,
+        "dataframe_memory_mb": 0.216
+      },
+      "shape": {
+        "row_count": 397,
+        "column_count": 9,
+        "columns": [
+          "ConsumedService",
+          "ResourceType",
+          "ServiceName",
+          "ServiceCategory",
+          "ServiceSubcategory",
+          "PublisherName",
+          "PublisherType",
+          "Environment",
+          "ServiceModel"
+        ],
+        "dtypes": {
+          "ConsumedService": "object",
+          "ResourceType": "object",
+          "ServiceName": "object",
+          "ServiceCategory": "object",
+          "ServiceSubcategory": "object",
+          "PublisherName": "object",
+          "PublisherType": "object",
+          "Environment": "object",
+          "ServiceModel": "object"
+        }
+      },
+      "integrity": {
+        "validation_passed": true,
+        "missing_required_columns": [],
+        "validation_issues": [],
+        "full_row_duplicates": 0,
+        "primary_key_columns": [
+          "ConsumedService",
+          "ResourceType"
+        ],
+        "primary_key_duplicates": 0,
+        "null_counts": {
+          "ConsumedService": 2,
+          "ResourceType": 0,
+          "ServiceName": 0,
+          "ServiceCategory": 0,
+          "ServiceSubcategory": 0,
+          "PublisherName": 0,
+          "PublisherType": 0,
+          "Environment": 0,
+          "ServiceModel": 0
+        },
+        "null_percentages": {
+          "ConsumedService": 0.5,
+          "ResourceType": 0.0,
+          "ServiceName": 0.0,
+          "ServiceCategory": 0.0,
+          "ServiceSubcategory": 0.0,
+          "PublisherName": 0.0,
+          "PublisherType": 0.0,
+          "Environment": 0.0,
+          "ServiceModel": 0.0
+        }
+      },
+      "coverage": {
+        "dates": {},
+        "providers": {},
+        "currencies": {},
+        "charge_categories": {},
+        "top_units": {},
+        "top_services": {
+          "Azure SQL Database": 39,
+          "Azure PlayFab": 23,
+          "Azure Monitor": 15,
+          "Azure App Service": 14,
+          "Virtual Machines": 14,
+          "Virtual Network": 14,
+          "Azure Arc": 10,
+          "Storage Accounts": 7,
+          "Event Grid": 6,
+          "Azure IoT Hub": 5,
+          "Azure Machine Learning": 5,
+          "API Management": 5,
+          "Azure Container Apps": 4,
+          "Azure Kubernetes Service": 4,
+          "Azure Health Data Services": 4
+        },
+        "resource_id_coverage": null,
+        "tag_keys_top": {}
+      },
+      "numeric_summary": {
+        "costs": {},
+        "usage": {}
+      },
+      "limitations": []
+    },
+    "ref_resource_types": {
+      "generated_at_utc": "2026-12-14T17:20:20.616872+00:00",
+      "provenance": {
+        "dataset_key": "ref_resource_types",
+        "display_name": "Microsoft FinOps Toolkit ResourceTypes Reference",
+        "publisher": "Microsoft Corporation (FinOps Toolkit v15)",
+        "source_url": "https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/open-data",
+        "license": "MIT",
+        "classification": "supplementary_reference_data",
+        "input_kind": "reference_lookup",
+        "organization_scope": "reference_metadata",
+        "focus_version": null,
+        "file_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\raw\\microsoft_toolkit\\reference\\ResourceTypes.csv",
+        "file_size_bytes": 734930,
+        "sha256": "5512e8fdc75cd4ef4a38c62d843bfbc5873813daf08544f7cac6fc01ecfefe01",
+        "compression": null,
+        "notes": "Maps Azure ResourceType codes to human-readable Singular/PluralDisplayName."
+      },
+      "performance": {
+        "ingestion_seconds": 0.0232,
+        "dataframe_memory_mb": 1.347
+      },
+      "shape": {
+        "row_count": 2013,
+        "column_count": 9,
+        "columns": [
+          "ResourceType",
+          "SingularDisplayName",
+          "PluralDisplayName",
+          "LowerSingularDisplayName",
+          "LowerPluralDisplayName",
+          "IsPreview",
+          "Description",
+          "Icon",
+          "Links"
+        ],
+        "dtypes": {
+          "ResourceType": "object",
+          "SingularDisplayName": "object",
+          "PluralDisplayName": "object",
+          "LowerSingularDisplayName": "object",
+          "LowerPluralDisplayName": "object",
+          "IsPreview": "bool",
+          "Description": "object",
+          "Icon": "object",
+          "Links": "object"
+        }
+      },
+      "integrity": {
+        "validation_passed": true,
+        "missing_required_columns": [],
+        "validation_issues": [],
+        "full_row_duplicates": 0,
+        "primary_key_columns": [
+          "ResourceType"
+        ],
+        "primary_key_duplicates": 0,
+        "null_counts": {
+          "ResourceType": 0,
+          "SingularDisplayName": 0,
+          "PluralDisplayName": 0,
+          "LowerSingularDisplayName": 0,
+          "LowerPluralDisplayName": 0,
+          "IsPreview": 0,
+          "Description": 1425,
+          "Icon": 0,
+          "Links": 1782
+        },
+        "null_percentages": {
+          "ResourceType": 0.0,
+          "SingularDisplayName": 0.0,
+          "PluralDisplayName": 0.0,
+          "LowerSingularDisplayName": 0.0,
+          "LowerPluralDisplayName": 0.0,
+          "IsPreview": 0.0,
+          "Description": 70.79,
+          "Icon": 0.0,
+          "Links": 88.52
+        }
+      },
+      "coverage": {
+        "dates": {},
+        "providers": {},
+        "currencies": {},
+        "charge_categories": {},
+        "top_units": {},
+        "top_services": {},
+        "resource_id_coverage": null,
+        "tag_keys_top": {}
+      },
+      "numeric_summary": {
+        "costs": {},
+        "usage": {}
+      },
+      "limitations": [
+        "2 columns have >=50% missing values: Description, Links"
+      ]
+    },
+    "ref_commitment_eligibility": {
+      "generated_at_utc": "2026-12-14T17:20:20.851803+00:00",
+      "provenance": {
+        "dataset_key": "ref_commitment_eligibility",
+        "display_name": "Microsoft FinOps Toolkit CommitmentDiscountEligibility Reference",
+        "publisher": "Microsoft Corporation (FinOps Toolkit v15)",
+        "source_url": "https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/open-data",
+        "license": "MIT",
+        "classification": "supplementary_reference_data",
+        "input_kind": "reference_lookup",
+        "organization_scope": "reference_metadata",
+        "focus_version": null,
+        "file_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\raw\\microsoft_toolkit\\reference\\CommitmentDiscountEligibility.csv",
+        "file_size_bytes": 6300889,
+        "sha256": "cf92d5ca8d56736a48ac6fa733024f49076c75bab4fbd25632b956f1eae2fa47",
+        "compression": null,
+        "notes": "Maps Azure MeterId values to Reservation/Savings Plan spend and usage eligibility."
+      },
+      "performance": {
+        "ingestion_seconds": 0.0837,
+        "dataframe_memory_mb": 18.973
+      },
+      "shape": {
+        "row_count": 99224,
+        "column_count": 3,
+        "columns": [
+          "MeterId",
+          "x_CommitmentDiscountSpendEligibility",
+          "x_CommitmentDiscountUsageEligibility"
+        ],
+        "dtypes": {
+          "MeterId": "object",
+          "x_CommitmentDiscountSpendEligibility": "object",
+          "x_CommitmentDiscountUsageEligibility": "object"
+        }
+      },
+      "integrity": {
+        "validation_passed": true,
+        "missing_required_columns": [],
+        "validation_issues": [],
+        "full_row_duplicates": 0,
+        "primary_key_columns": [
+          "MeterId"
+        ],
+        "primary_key_duplicates": 0,
+        "null_counts": {
+          "MeterId": 0,
+          "x_CommitmentDiscountSpendEligibility": 0,
+          "x_CommitmentDiscountUsageEligibility": 0
+        },
+        "null_percentages": {
+          "MeterId": 0.0,
+          "x_CommitmentDiscountSpendEligibility": 0.0,
+          "x_CommitmentDiscountUsageEligibility": 0.0
+        }
+      },
+      "coverage": {
+        "dates": {},
+        "providers": {},
+        "currencies": {},
+        "charge_categories": {},
+        "top_units": {},
+        "top_services": {},
+        "resource_id_coverage": null,
+        "tag_keys_top": {}
+      },
+      "numeric_summary": {
+        "costs": {},
+        "usage": {}
+      },
+      "limitations": []
+    },
+    "ref_instance_size_flexibility": {
+      "generated_at_utc": "2026-12-14T17:20:20.889018+00:00",
+      "provenance": {
+        "dataset_key": "ref_instance_size_flexibility",
+        "display_name": "Microsoft FinOps Toolkit InstanceSizeFlexibility Reference",
+        "publisher": "Microsoft Corporation (FinOps Toolkit v15)",
+        "source_url": "https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/open-data",
+        "license": "MIT",
+        "classification": "supplementary_reference_data",
+        "input_kind": "reference_lookup",
+        "organization_scope": "reference_metadata",
+        "focus_version": null,
+        "file_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\raw\\microsoft_toolkit\\reference\\InstanceSizeFlexibility.csv",
+        "file_size_bytes": 79150,
+        "sha256": "d2aed3f0e3851cccc353d7a5af097fd7a07b0079c47c021f440e1c59c7449738",
+        "compression": null,
+        "notes": "Maps Azure ARM SKU names to InstanceSizeFlexibilityGroup and normalization Ratio."
+      },
+      "performance": {
+        "ingestion_seconds": 0.0093,
+        "dataframe_memory_mb": 0.2
+      },
+      "shape": {
+        "row_count": 1386,
+        "column_count": 3,
+        "columns": [
+          "InstanceSizeFlexibilityGroup",
+          "ArmSkuName",
+          "Ratio"
+        ],
+        "dtypes": {
+          "InstanceSizeFlexibilityGroup": "object",
+          "ArmSkuName": "object",
+          "Ratio": "float64"
+        }
+      },
+      "integrity": {
+        "validation_passed": true,
+        "missing_required_columns": [],
+        "validation_issues": [],
+        "full_row_duplicates": 0,
+        "primary_key_columns": [
+          "ArmSkuName"
+        ],
+        "primary_key_duplicates": 0,
+        "null_counts": {
+          "InstanceSizeFlexibilityGroup": 0,
+          "ArmSkuName": 0,
+          "Ratio": 0
+        },
+        "null_percentages": {
+          "InstanceSizeFlexibilityGroup": 0.0,
+          "ArmSkuName": 0.0,
+          "Ratio": 0.0
+        }
+      },
+      "coverage": {
+        "dates": {},
+        "providers": {},
+        "currencies": {},
+        "charge_categories": {},
+        "top_units": {},
+        "top_services": {},
+        "resource_id_coverage": null,
+        "tag_keys_top": {}
+      },
+      "numeric_summary": {
+        "costs": {},
+        "usage": {}
+      },
+      "limitations": []
+    }
+  },
+  "compatibility_matrix": [
+    {
+      "feature": "Daily cloud cost",
+      "required_columns": "Date, Cost",
+      "available_columns": "FOCUS: ChargePeriodStart, EffectiveCost, BilledCost (31 distinct days); Azure EA: Date, CostInBillingCurrency (19 distinct days)",
+      "feasibility": "Feasible"
+    },
+    {
+      "feature": "Service-wise cost",
+      "required_columns": "Service, Cost",
+      "available_columns": "FOCUS: ServiceName, ServiceCategory, EffectiveCost; Azure EA: MeterCategory, ConsumedService, CostInBillingCurrency",
+      "feasibility": "Feasible"
+    },
+    {
+      "feature": "Resource-wise cost",
+      "required_columns": "Resource ID, Cost",
+      "available_columns": "FOCUS: ResourceId (91.55% non-null), EffectiveCost; Azure EA: ResourceId, ResourceName, CostInBillingCurrency",
+      "feasibility": "Feasible (report unattributed rows explicitly)"
+    },
+    {
+      "feature": "Cost allocation (Environment / Business Unit)",
+      "required_columns": "Allocation Tags / CostCenter, Cost",
+      "available_columns": "FOCUS: Tags JSON keys ['application', 'environment', 'business_unit', 'org', 'env']; Azure EA: Tags, CostCenter, ResourceGroup",
+      "feasibility": "Partially Feasible (untagged rows tracked separately)"
+    },
+    {
+      "feature": "Cost anomaly detection (Isolation Forest)",
+      "required_columns": "Historical daily cost observations, service/provider",
+      "available_columns": "FOCUS: 31 distinct daily dates (30 contiguous in Sept 2024), ProviderName, ServiceCategory, EffectiveCost",
+      "feasibility": "Feasible (short 30-day window documented)"
+    },
+    {
+      "feature": "Cost forecasting (Linear Regression vs baseline)",
+      "required_columns": "Sufficient historical cost observations",
+      "available_columns": "FOCUS: 31 distinct dates (30 contiguous Sept 2024 days); Azure EA: 19 contiguous June 2024 days",
+      "feasibility": "Partially Feasible (short-horizon 1-7d evaluation only; 30d/multi-month unsupported)"
+    },
+    {
+      "feature": "Cost per usage unit & Cost per GB-Month",
+      "required_columns": "Cost, Usage Quantity, Unit",
+      "available_columns": "FOCUS: EffectiveCost, ConsumedQuantity, ConsumedUnit (GB-Months, Hours, Requests, GB); Azure EA: CostInBillingCurrency, Quantity, UnitOfMeasure + PricingUnits.csv",
+      "feasibility": "Feasible (grouped strictly by matching unit)"
+    },
+    {
+      "feature": "Cost per 1,000 API Calls",
+      "required_columns": "Allocated cloud cost, Genuine API call count",
+      "available_columns": "FOCUS: ConsumedUnit='Requests' / 'API Requests' (cloud-metered only); No application gateway telemetry",
+      "feasibility": "Partially Feasible (cloud-metered request units only)"
+    },
+    {
+      "feature": "Cost per Active User / Premium User",
+      "required_columns": "Cost, Genuine matching user activity",
+      "available_columns": "None (no user telemetry in billing datasets)",
+      "feasibility": "Unavailable (requires matching org telemetry)"
+    }
+  ],
+  "cleaning_summaries": {
+    "focus_sample_100k": {
+      "dataset_key": "focus_sample_100k",
+      "input_rows": 100000,
+      "output_rows": 100000,
+      "exact_duplicate_rows_detected": 0,
+      "exact_duplicate_rows_removed": 0,
+      "invalid_rows_flagged": 4,
+      "rejected_rows_count": 0,
+      "preserved_negative_cost_rows": 1925,
+      "currencies_detected": {
+        "USD": 99996,
+        "MISSING": 4
+      },
+      "resource_id_valid_rows": 91545,
+      "resource_id_missing_rows": 8455,
+      "outlier_line_item_count": 23176,
+      "missing_values_summary": {
+        "AvailabilityZone": 89370,
+        "BillingAccountName": 685,
+        "BillingCurrency": 4,
+        "ChargeClass": 100000,
+        "ChargeDescription": 1,
+        "ChargeFrequency": 2,
+        "CommitmentDiscountCategory": 99757,
+        "CommitmentDiscountId": 99757,
+        "CommitmentDiscountName": 99985,
+        "CommitmentDiscountStatus": 99757,
+        "CommitmentDiscountType": 99757,
+        "ConsumedQuantity": 291,
+        "ConsumedUnit": 291,
+        "ContractedCost": 683,
+        "ContractedUnitPrice": 689,
+        "InvoiceIssuerName": 2,
+        "ListCost": 6,
+        "ListUnitPrice": 108,
+        "PricingCategory": 683,
+        "PricingQuantity": 6,
+        "PricingUnit": 6,
+        "PublisherName": 12,
+        "RegionId": 689,
+        "RegionName": 400,
+        "ResourceId": 8455,
+        "ResourceName": 95036,
+        "ResourceType": 79858,
+        "ServiceCategory": 27,
+        "SkuId": 7,
+        "SkuPriceId": 971,
+        "SubAccountId": 1,
+        "SubAccountName": 2,
+        "Tags": 31342
+      },
+      "cleaning_seconds": 1.6887,
+      "cleaned_parquet_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\processed\\cleaned_focus_sample_100k.parquet",
+      "rejected_log_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\reports\\cleaning_report_focus_sample_100k.json",
+      "steps": [
+        {
+          "step_name": "missing_value_analysis",
+          "description": "Analyzed per-column missing counts without fabricating missing values.",
+          "affected_rows": 908640,
+          "details": {
+            "columns_with_nulls": 33
+          }
+        },
+        {
+          "step_name": "duplicate_detection",
+          "description": "Checked full-row exact duplicates across all columns.",
+          "affected_rows": 0,
+          "details": {
+            "removed": 0
+          }
+        },
+        {
+          "step_name": "date_standardization",
+          "description": "Standardized 4 date/timestamp columns.",
+          "affected_rows": 0,
+          "details": {
+            "columns": [
+              "BillingPeriodStart",
+              "BillingPeriodEnd",
+              "ChargePeriodStart",
+              "ChargePeriodEnd"
+            ]
+          }
+        },
+        {
+          "step_name": "numerical_validation_and_negative_preservation",
+          "description": "Validated numeric cost/usage columns; preserved negative credits/adjustments.",
+          "affected_rows": 0,
+          "details": {
+            "cost_columns": [
+              "BilledCost",
+              "EffectiveCost",
+              "ListCost",
+              "ContractedCost"
+            ],
+            "preserved_negative_cost_rows": 1925
+          }
+        },
+        {
+          "step_name": "currency_validation",
+          "description": "Normalized ISO currency codes and verified currency homogeneity.",
+          "affected_rows": 4,
+          "details": {
+            "currency_column": "BillingCurrency",
+            "currencies": {
+              "USD": 99996,
+              "MISSING": 4
+            }
+          }
+        },
+        {
+          "step_name": "resource_id_validation",
+          "description": "Verified non-empty ResourceId coverage without inventing missing IDs.",
+          "affected_rows": 8455,
+          "details": {
+            "valid_rows": 91545,
+            "missing_rows": 8455
+          }
+        },
+        {
+          "step_name": "line_item_outlier_investigation",
+          "description": "Flagged line-item cost IQR outliers for audit without deleting records.",
+          "affected_rows": 23176,
+          "details": {
+            "cost_column": "BilledCost"
+          }
+        }
+      ]
+    },
+    "azure_ea_actual": {
+      "dataset_key": "azure_ea_actual",
+      "input_rows": 135253,
+      "output_rows": 135253,
+      "exact_duplicate_rows_detected": 0,
+      "exact_duplicate_rows_removed": 0,
+      "invalid_rows_flagged": 0,
+      "rejected_rows_count": 0,
+      "preserved_negative_cost_rows": 40143,
+      "currencies_detected": {
+        "USD": 135253
+      },
+      "resource_id_valid_rows": 135253,
+      "resource_id_missing_rows": 0,
+      "outlier_line_item_count": 39831,
+      "missing_values_summary": {
+        "ResourceGroup": 248,
+        "MeterSubCategory": 7311,
+        "MeterRegion": 79140,
+        "UnitOfMeasure": 22,
+        "Tags": 1937,
+        "OfferId": 1,
+        "AdditionalInfo": 76904,
+        "ServiceInfo1": 135253,
+        "ServiceInfo2": 131877,
+        "ResourceName": 248,
+        "ReservationId": 134635,
+        "ReservationName": 134635,
+        "ProductOrderId": 134569,
+        "ProductOrderName": 134569,
+        "Term": 134611,
+        "PublisherName": 618,
+        "AvailabilityZone": 135253,
+        "InvoiceSectionId": 135253,
+        "PlanName": 618,
+        "CostAllocationRuleName": 52909,
+        "benefitId": 134569,
+        "benefitName": 134569
+      },
+      "cleaning_seconds": 2.1136,
+      "cleaned_parquet_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\processed\\azure\\cleaned_azure_ea_actual.parquet",
+      "rejected_log_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\reports\\cleaning_report_azure_ea_actual.json",
+      "steps": [
+        {
+          "step_name": "missing_value_analysis",
+          "description": "Analyzed per-column missing counts without fabricating missing values.",
+          "affected_rows": 1699749,
+          "details": {
+            "columns_with_nulls": 22
+          }
+        },
+        {
+          "step_name": "duplicate_detection",
+          "description": "Checked full-row exact duplicates across all columns.",
+          "affected_rows": 0,
+          "details": {
+            "removed": 0
+          }
+        },
+        {
+          "step_name": "date_standardization",
+          "description": "Standardized 3 date/timestamp columns.",
+          "affected_rows": 0,
+          "details": {
+            "columns": [
+              "Date",
+              "BillingPeriodStartDate",
+              "BillingPeriodEndDate"
+            ]
+          }
+        },
+        {
+          "step_name": "numerical_validation_and_negative_preservation",
+          "description": "Validated numeric cost/usage columns; preserved negative credits/adjustments.",
+          "affected_rows": 0,
+          "details": {
+            "cost_columns": [
+              "CostInBillingCurrency"
+            ],
+            "preserved_negative_cost_rows": 40143
+          }
+        },
+        {
+          "step_name": "currency_validation",
+          "description": "Normalized ISO currency codes and verified currency homogeneity.",
+          "affected_rows": 0,
+          "details": {
+            "currency_column": "BillingCurrencyCode",
+            "currencies": {
+              "USD": 135253
+            }
+          }
+        },
+        {
+          "step_name": "resource_id_validation",
+          "description": "Verified non-empty ResourceId coverage without inventing missing IDs.",
+          "affected_rows": 0,
+          "details": {
+            "valid_rows": 135253,
+            "missing_rows": 0
+          }
+        },
+        {
+          "step_name": "line_item_outlier_investigation",
+          "description": "Flagged line-item cost IQR outliers for audit without deleting records.",
+          "affected_rows": 39831,
+          "details": {
+            "cost_column": "CostInBillingCurrency"
+          }
+        }
+      ]
+    },
+    "azure_ea_amortized": {
+      "dataset_key": "azure_ea_amortized",
+      "input_rows": 135271,
+      "output_rows": 135271,
+      "exact_duplicate_rows_detected": 0,
+      "exact_duplicate_rows_removed": 0,
+      "invalid_rows_flagged": 0,
+      "rejected_rows_count": 0,
+      "preserved_negative_cost_rows": 40143,
+      "currencies_detected": {
+        "USD": 135271
+      },
+      "resource_id_valid_rows": 135271,
+      "resource_id_missing_rows": 0,
+      "outlier_line_item_count": 39947,
+      "missing_values_summary": {
+        "SubscriptionId": 19,
+        "ResourceGroup": 266,
+        "MeterSubCategory": 7311,
+        "MeterId": 19,
+        "MeterRegion": 79140,
+        "UnitOfMeasure": 22,
+        "CostCenter": 19,
+        "Tags": 1955,
+        "OfferId": 19,
+        "AdditionalInfo": 76922,
+        "ServiceInfo1": 135271,
+        "ServiceInfo2": 131895,
+        "ResourceName": 247,
+        "ReservationId": 134654,
+        "ReservationName": 134654,
+        "ProductOrderId": 134569,
+        "ProductOrderName": 134569,
+        "Term": 134611,
+        "PublisherName": 636,
+        "AvailabilityZone": 135271,
+        "InvoiceSectionId": 135271,
+        "PartNumber": 19,
+        "PlanName": 636,
+        "CostAllocationRuleName": 52927,
+        "benefitId": 134569,
+        "benefitName": 134569
+      },
+      "cleaning_seconds": 2.0207,
+      "cleaned_parquet_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\processed\\azure\\cleaned_azure_ea_amortized.parquet",
+      "rejected_log_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\reports\\cleaning_report_azure_ea_amortized.json",
+      "steps": [
+        {
+          "step_name": "missing_value_analysis",
+          "description": "Analyzed per-column missing counts without fabricating missing values.",
+          "affected_rows": 1700060,
+          "details": {
+            "columns_with_nulls": 26
+          }
+        },
+        {
+          "step_name": "duplicate_detection",
+          "description": "Checked full-row exact duplicates across all columns.",
+          "affected_rows": 0,
+          "details": {
+            "removed": 0
+          }
+        },
+        {
+          "step_name": "date_standardization",
+          "description": "Standardized 3 date/timestamp columns.",
+          "affected_rows": 0,
+          "details": {
+            "columns": [
+              "Date",
+              "BillingPeriodStartDate",
+              "BillingPeriodEndDate"
+            ]
+          }
+        },
+        {
+          "step_name": "numerical_validation_and_negative_preservation",
+          "description": "Validated numeric cost/usage columns; preserved negative credits/adjustments.",
+          "affected_rows": 0,
+          "details": {
+            "cost_columns": [
+              "CostInBillingCurrency"
+            ],
+            "preserved_negative_cost_rows": 40143
+          }
+        },
+        {
+          "step_name": "currency_validation",
+          "description": "Normalized ISO currency codes and verified currency homogeneity.",
+          "affected_rows": 0,
+          "details": {
+            "currency_column": "BillingCurrencyCode",
+            "currencies": {
+              "USD": 135271
+            }
+          }
+        },
+        {
+          "step_name": "resource_id_validation",
+          "description": "Verified non-empty ResourceId coverage without inventing missing IDs.",
+          "affected_rows": 0,
+          "details": {
+            "valid_rows": 135271,
+            "missing_rows": 0
+          }
+        },
+        {
+          "step_name": "line_item_outlier_investigation",
+          "description": "Flagged line-item cost IQR outliers for audit without deleting records.",
+          "affected_rows": 39947,
+          "details": {
+            "cost_column": "CostInBillingCurrency"
+          }
+        }
+      ]
+    }
+  },
+  "provider_filter_audit": {
+    "source_dataset": "focus_sample_100k",
+    "source_file": "focus_sample_100000.csv.gz",
+    "total_rows_before_filter": 100000,
+    "provider_counts_before_filter": {
+      "AWS": 94351,
+      "Microsoft": 4964,
+      "Oracle": 683,
+      "Google Cloud": 2
+    },
+    "mvp_included_providers": [
+      "AWS",
+      "Microsoft"
+    ],
+    "aws_rows": 94351,
+    "azure_rows": 4964,
+    "mvp_filtered_rows_total": 99315,
+    "excluded_providers": {
+      "Oracle": 683,
+      "Google Cloud": 2
+    },
+    "excluded_rows_total": 685,
+    "aws_parquet_path": "aws_focus_cleaned.parquet",
+    "azure_parquet_path": "azure_focus_cleaned.parquet",
+    "note": "MVP focuses on AWS and Microsoft Azure. Oracle (683 rows) and Google Cloud (2 rows) are preserved in raw/full audit scope and excluded from the AWS+Azure MVP subset."
+  }
+}

@@ -1,0 +1,7 @@
+finopsflow_duckdb:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "../duckdb/finopsflow.duckdb"
+      threads: 4

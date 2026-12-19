@@ -1,0 +1,94 @@
+{
+  "dataset_key": "demo_aws_cur_fixture",
+  "input_rows": 8,
+  "output_rows": 8,
+  "exact_duplicate_rows_detected": 0,
+  "exact_duplicate_rows_removed": 0,
+  "invalid_rows_flagged": 0,
+  "rejected_rows_count": 0,
+  "preserved_negative_cost_rows": 2,
+  "currencies_detected": {
+    "USD": 8
+  },
+  "resource_id_valid_rows": 4,
+  "resource_id_missing_rows": 4,
+  "outlier_line_item_count": 0,
+  "missing_values_summary": {
+    "reservation/EffectiveCost": 7,
+    "savingsPlan/SavingsPlanEffectiveCost": 7,
+    "pricing/unit": 4,
+    "lineItem/ResourceId": 4
+  },
+  "cleaning_seconds": 0.0232,
+  "cleaned_parquet_path": null,
+  "rejected_log_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\reports\\cleaning_report_demo_aws_cur_fixture.json",
+  "steps": [
+    {
+      "step_name": "missing_value_analysis",
+      "description": "Analyzed per-column missing counts without fabricating missing values.",
+      "affected_rows": 22,
+      "details": {
+        "columns_with_nulls": 4
+      }
+    },
+    {
+      "step_name": "duplicate_detection",
+      "description": "Checked full-row exact duplicates across all columns.",
+      "affected_rows": 0,
+      "details": {
+        "removed": 0
+      }
+    },
+    {
+      "step_name": "date_standardization",
+      "description": "Standardized 2 date/timestamp columns.",
+      "affected_rows": 0,
+      "details": {
+        "columns": [
+          "lineItem/UsageStartDate",
+          "lineItem/UsageEndDate"
+        ]
+      }
+    },
+    {
+      "step_name": "numerical_validation_and_negative_preservation",
+      "description": "Validated numeric cost/usage columns; preserved negative credits/adjustments.",
+      "affected_rows": 0,
+      "details": {
+        "cost_columns": [
+          "lineItem/UnblendedCost"
+        ],
+        "preserved_negative_cost_rows": 2
+      }
+    },
+    {
+      "step_name": "currency_validation",
+      "description": "Normalized ISO currency codes and verified currency homogeneity.",
+      "affected_rows": 0,
+      "details": {
+        "currency_column": "lineItem/CurrencyCode",
+        "currencies": {
+          "USD": 8
+        }
+      }
+    },
+    {
+      "step_name": "resource_id_validation",
+      "description": "Verified non-empty ResourceId coverage without inventing missing IDs.",
+      "affected_rows": 4,
+      "details": {
+        "valid_rows": 4,
+        "missing_rows": 4
+      }
+    },
+    {
+      "step_name": "line_item_outlier_investigation",
+      "description": "Flagged line-item cost IQR outliers for audit without deleting records.",
+      "affected_rows": 0,
+      "details": {
+        "cost_column": "lineItem/UnblendedCost"
+      }
+    }
+  ],
+  "flagged_sample_rows": []
+}

@@ -1,0 +1,2699 @@
+{
+  "focus_sample_100k": {
+    "anomaly_detection": {
+      "dataset_scope": "focus_sandbox_multi_cloud_anonymized",
+      "status": "completed",
+      "model_algorithm": "IsolationForest (scikit-learn) + StandardScaler",
+      "model_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\models\\saved_models\\isolation_forest_focus_sample_100k.joblib",
+      "feature_columns": [
+        "total_billed_cost",
+        "gross_usage_billed_cost",
+        "credits_and_adjustments_billed_cost",
+        "rolling_7d_avg_billed_cost",
+        "pct_change_vs_prev_day",
+        "distinct_resources",
+        "distinct_services"
+      ],
+      "observation_count": 30,
+      "anomaly_count": 4,
+      "statistical_baselines": {
+        "historical_mean": 47.5635,
+        "historical_std": 45.4097,
+        "median": 54.0028,
+        "q1": 27.1613,
+        "q3": 77.4519,
+        "iqr": 50.2907,
+        "iqr_lower_bound": -48.2747,
+        "iqr_upper_bound": 152.8879,
+        "iqr_outlier_count": 1,
+        "z_score_outlier_count": 1
+      },
+      "limitations": [
+        "Evaluated on 30 contiguous daily observations; short history limits long-term seasonal baseline calibration.",
+        "No deployment event logs exist in the secondary dataset; anomalies cannot be attributed to code deployments."
+      ],
+      "records": [
+        {
+          "charge_date": "2024-09-01",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0115,
+          "anomaly_score": 0.4885,
+          "anomaly_severity": 0.4885,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 14.8942,
+          "gross_usage_expenditure": 28.4432,
+          "expected_baseline": 47.5635,
+          "historical_average": 47.5635,
+          "rolling_7d_average": null,
+          "pct_cost_change": null,
+          "z_score": -0.719,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/analyticsengine/providers/microsoft.sql/servers/treyanalyticsengine/databases/coreanalytics",
+          "affected_resource_cost": -7.296,
+          "distinct_resources": 1845,
+          "distinct_services": 50,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-02",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0277,
+          "anomaly_score": 0.4723,
+          "anomaly_severity": 0.4723,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 55.9556,
+          "gross_usage_expenditure": 70.8535,
+          "expected_baseline": 14.8942,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 14.8942,
+          "pct_cost_change": 275.69,
+          "z_score": 0.185,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Azure Synapse Analytics",
+          "affected_service_category": "Other",
+          "affected_resource": "/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/finopshubshack/providers/microsoft.synapse/workspaces/finopshubs-synpase/kustopools/finopshack22",
+          "affected_resource_cost": 21.024,
+          "distinct_resources": 1802,
+          "distinct_services": 50,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-03",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1054,
+          "anomaly_score": 0.3946,
+          "anomaly_severity": 0.3946,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 51.1662,
+          "gross_usage_expenditure": 73.5482,
+          "expected_baseline": 35.4249,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 35.4249,
+          "pct_cost_change": -8.56,
+          "z_score": 0.079,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Azure Synapse Analytics",
+          "affected_service_category": "Other",
+          "affected_resource": "/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/finopshubshack/providers/microsoft.synapse/workspaces/finopshubs-synpase/kustopools/finopshack22",
+          "affected_resource_cost": -10.032,
+          "distinct_resources": 1784,
+          "distinct_services": 50,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-04",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0719,
+          "anomaly_score": 0.4281,
+          "anomaly_severity": 0.4281,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 93.5573,
+          "gross_usage_expenditure": 106.3658,
+          "expected_baseline": 40.672,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 40.672,
+          "pct_cost_change": 82.85,
+          "z_score": 1.013,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Azure SQL Database",
+          "affected_service_category": "Databases",
+          "affected_resource": "/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.sql/servers/ahbtest2/databases/ahbtestfoo",
+          "affected_resource_cost": 33.0,
+          "distinct_resources": 1743,
+          "distinct_services": 51,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-05",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0911,
+          "anomaly_score": 0.4089,
+          "anomaly_severity": 0.4089,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 48.9567,
+          "gross_usage_expenditure": 54.8876,
+          "expected_baseline": 53.8933,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 53.8933,
+          "pct_cost_change": -47.67,
+          "z_score": 0.031,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Azure SQL Database",
+          "affected_service_category": "Databases",
+          "affected_resource": "/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.sql/servers/ahbtest2/databases/ssisdb",
+          "affected_resource_cost": 8.5016,
+          "distinct_resources": 1998,
+          "distinct_services": 57,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-06",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0871,
+          "anomaly_score": 0.4129,
+          "anomaly_severity": 0.4129,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 35.62,
+          "gross_usage_expenditure": 40.1062,
+          "expected_baseline": 52.906,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 52.906,
+          "pct_cost_change": -27.24,
+          "z_score": -0.263,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "i-0l2f0872lll133960",
+          "affected_resource_cost": 4.704,
+          "distinct_resources": 1944,
+          "distinct_services": 55,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-07",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0989,
+          "anomaly_score": 0.4011,
+          "anomaly_severity": 0.4011,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 29.5699,
+          "gross_usage_expenditure": 44.7361,
+          "expected_baseline": 50.025,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 50.025,
+          "pct_cost_change": -16.99,
+          "z_score": -0.396,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Azure SQL Database",
+          "affected_service_category": "Databases",
+          "affected_resource": "/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/analyticsengine/providers/microsoft.sql/servers/treyanalyticsengine/databases/coreanalytics",
+          "affected_resource_cost": 14.592,
+          "distinct_resources": 1786,
+          "distinct_services": 53,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-08",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1152,
+          "anomaly_score": 0.3848,
+          "anomaly_severity": 0.3848,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 30.2018,
+          "gross_usage_expenditure": 48.0451,
+          "expected_baseline": 47.1028,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 47.1028,
+          "pct_cost_change": 2.14,
+          "z_score": -0.382,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Virtual Machines",
+          "affected_service_category": "Compute",
+          "affected_resource": "/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/finopshubshack/providers/microsoft.synapse/workspaces/finopshubs-synpase/kustopools/finopshack22",
+          "affected_resource_cost": 10.0333,
+          "distinct_resources": 1870,
+          "distinct_services": 47,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-09",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1033,
+          "anomaly_score": 0.3967,
+          "anomaly_severity": 0.3967,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 80.5017,
+          "gross_usage_expenditure": 99.7605,
+          "expected_baseline": 49.2896,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 49.2896,
+          "pct_cost_change": 166.55,
+          "z_score": 0.725,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Virtual Machines",
+          "affected_service_category": "Compute",
+          "affected_resource": "/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.compute/virtualmachines/sqlahbonvm",
+          "affected_resource_cost": 36.0005,
+          "distinct_resources": 2007,
+          "distinct_services": 47,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-10",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1246,
+          "anomaly_score": 0.3754,
+          "anomaly_severity": 0.3754,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 54.6992,
+          "gross_usage_expenditure": 62.283,
+          "expected_baseline": 52.7962,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 52.7962,
+          "pct_cost_change": -32.05,
+          "z_score": 0.157,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Azure Load Testing",
+          "affected_service_category": "Developer Tools",
+          "affected_resource": "/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/loadtests/providers/microsoft.loadtestservice/loadtests/treyloadtester",
+          "affected_resource_cost": 10.0,
+          "distinct_resources": 1923,
+          "distinct_services": 51,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-11",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1156,
+          "anomaly_score": 0.3844,
+          "anomaly_severity": 0.3844,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 69.4194,
+          "gross_usage_expenditure": 73.2751,
+          "expected_baseline": 53.3009,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 53.3009,
+          "pct_cost_change": 26.91,
+          "z_score": 0.481,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.sql/servers/ahbtest1/databases/foo",
+          "affected_resource_cost": 7.5,
+          "distinct_resources": 2252,
+          "distinct_services": 47,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-12",
+          "classification": "Unusual Spending",
+          "is_anomaly": true,
+          "decision_score": -0.0162,
+          "anomaly_score": 0.5162,
+          "anomaly_severity": 0.5162,
+          "detection_method": "IsolationForest + Statistical_IQR + Statistical_ZScore",
+          "actual_expenditure": -52.9145,
+          "gross_usage_expenditure": 136.8786,
+          "expected_baseline": 49.8527,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 49.8527,
+          "pct_cost_change": -176.22,
+          "z_score": -2.213,
+          "iqr_outlier": true,
+          "z_score_outlier": true,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.sql/servers/ahbtest2/databases/ahbtestfoo",
+          "affected_resource_cost": 28.5,
+          "distinct_resources": 2378,
+          "distinct_services": 49,
+          "explanation": "Net daily billed cost ($-52.91) was negative due to credits/adjustments exceeding gross usage ($136.88). Day-over-day change: -176.2%. Also outside 1.5x IQR statistical bounds. Z-score = -2.21. Largest magnitude contributor: AWS / Amazon Elastic Compute Cloud ($-111.91). Note: Unusual spending indicates statistical deviation, not confirmed fraud or error.",
+          "suggested_investigation": [
+            "Inspect Credit and Adjustment line items for Amazon Elastic Compute Cloud (AWS) on 2024-09-12.",
+            "Verify whether billing credits, commitment true-ups, or usage re-rating offset gross usage.",
+            "Confirm net credit posting matches expected billing cycle invoice adjustments."
+          ]
+        },
+        {
+          "charge_date": "2024-09-13",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.071,
+          "anomaly_score": 0.429,
+          "anomaly_severity": 0.429,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 79.7541,
+          "gross_usage_expenditure": 98.7719,
+          "expected_baseline": 35.2996,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 35.2996,
+          "pct_cost_change": 250.72,
+          "z_score": 0.709,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/analyticsengine/providers/microsoft.sql/servers/treyanalyticsengine/elasticpools/aepool",
+          "affected_resource_cost": 7.296,
+          "distinct_resources": 2495,
+          "distinct_services": 56,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-14",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0707,
+          "anomaly_score": 0.4293,
+          "anomaly_severity": 0.4293,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 100.6586,
+          "gross_usage_expenditure": 134.6195,
+          "expected_baseline": 41.6045,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 41.6045,
+          "pct_cost_change": 26.21,
+          "z_score": 1.169,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/finopshubshack/providers/microsoft.synapse/workspaces/finopshubs-synpase/kustopools/finopshack22",
+          "affected_resource_cost": 21.024,
+          "distinct_resources": 2412,
+          "distinct_services": 51,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-15",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0907,
+          "anomaly_score": 0.4093,
+          "anomaly_severity": 0.4093,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 26.3584,
+          "gross_usage_expenditure": 94.7293,
+          "expected_baseline": 51.76,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 51.76,
+          "pct_cost_change": -73.81,
+          "z_score": -0.467,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.sql/servers/ahbtest1/elasticpools/ahbep",
+          "affected_resource_cost": 8.4375,
+          "distinct_resources": 2264,
+          "distinct_services": 50,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-16",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.064,
+          "anomaly_score": 0.436,
+          "anomaly_severity": 0.436,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 97.836,
+          "gross_usage_expenditure": 119.1829,
+          "expected_baseline": 51.211,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 51.211,
+          "pct_cost_change": 271.18,
+          "z_score": 1.107,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.sql/servers/ahbtest1/elasticpools/ahbep",
+          "affected_resource_cost": 29.184,
+          "distinct_resources": 2574,
+          "distinct_services": 54,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-17",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0461,
+          "anomaly_score": 0.4539,
+          "anomaly_severity": 0.4539,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": -43.1039,
+          "gross_usage_expenditure": 81.7147,
+          "expected_baseline": 53.6873,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 53.6873,
+          "pct_cost_change": -144.06,
+          "z_score": -1.997,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "/subscriptions/9ec51cfd-5ca7-4d76-8101-dd0a4abc5674/resourcegroups/analyticsengine/providers/microsoft.sql/servers/treyanalyticsengine/elasticpools/aepool",
+          "affected_resource_cost": -7.296,
+          "distinct_resources": 2490,
+          "distinct_services": 43,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-18",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0048,
+          "anomaly_score": 0.4952,
+          "anomaly_severity": 0.4952,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 83.4083,
+          "gross_usage_expenditure": 201.9562,
+          "expected_baseline": 39.7154,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 39.7154,
+          "pct_cost_change": 293.51,
+          "z_score": 0.789,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "SQL Database",
+          "affected_service_category": "Other",
+          "affected_resource": "/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.sql/servers/ahbtest2/databases/ahbtestfoo",
+          "affected_resource_cost": 31.5,
+          "distinct_resources": 2665,
+          "distinct_services": 45,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-19",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1302,
+          "anomaly_score": 0.3698,
+          "anomaly_severity": 0.3698,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 70.5453,
+          "gross_usage_expenditure": 88.4708,
+          "expected_baseline": 41.7139,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 41.7139,
+          "pct_cost_change": -15.42,
+          "z_score": 0.506,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "/subscriptions/64e355d7-997c-491d-b0c1-8414dccfcf42/resourcegroups/finopshubshack/providers/microsoft.synapse/workspaces/finopshubs-synpase/kustopools/finopshack22",
+          "affected_resource_cost": -5.6831,
+          "distinct_resources": 2561,
+          "distinct_services": 48,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-20",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.09,
+          "anomaly_score": 0.41,
+          "anomaly_severity": 0.41,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 56.7365,
+          "gross_usage_expenditure": 85.294,
+          "expected_baseline": 59.351,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 59.351,
+          "pct_cost_change": -19.57,
+          "z_score": 0.202,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "i-095l588ba968l0fbe",
+          "affected_resource_cost": 2.856,
+          "distinct_resources": 2379,
+          "distinct_services": 34,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-21",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0574,
+          "anomaly_score": 0.4426,
+          "anomaly_severity": 0.4426,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": -13.8438,
+          "gross_usage_expenditure": 57.8144,
+          "expected_baseline": 56.0628,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 56.0628,
+          "pct_cost_change": -124.4,
+          "z_score": -1.352,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "i-08eea340e94l08952",
+          "affected_resource_cost": 4.284,
+          "distinct_resources": 2130,
+          "distinct_services": 44,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-22",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0523,
+          "anomaly_score": 0.4477,
+          "anomaly_severity": 0.4477,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 26.1499,
+          "gross_usage_expenditure": 41.7011,
+          "expected_baseline": 39.7053,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 39.7053,
+          "pct_cost_change": 288.89,
+          "z_score": -0.472,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "i-01419429l1le64a16",
+          "affected_resource_cost": 4.284,
+          "distinct_resources": 1782,
+          "distinct_services": 38,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-23",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0496,
+          "anomaly_score": 0.4504,
+          "anomaly_severity": 0.4504,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": -1.3548,
+          "gross_usage_expenditure": 94.0627,
+          "expected_baseline": 39.6755,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 39.6755,
+          "pct_cost_change": -105.18,
+          "z_score": -1.077,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "i-0a24l365455227a8a",
+          "affected_resource_cost": 4.284,
+          "distinct_resources": 2994,
+          "distinct_services": 38,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-24",
+          "classification": "Unusual Spending",
+          "is_anomaly": true,
+          "decision_score": -0.1296,
+          "anomaly_score": 0.6296,
+          "anomaly_severity": 0.6296,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 62.2461,
+          "gross_usage_expenditure": 169.2572,
+          "expected_baseline": 25.5054,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 25.5054,
+          "pct_cost_change": 4694.65,
+          "z_score": 0.323,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "i-0afll772b67863l31",
+          "affected_resource_cost": 5.672,
+          "distinct_resources": 3475,
+          "distinct_services": 38,
+          "explanation": "Daily spend ($62.25) was significantly above the prior 7-day rolling average ($25.51). Day-over-day change: +4694.6%. Largest magnitude contributor: AWS / Amazon Elastic Compute Cloud ($51.20). Note: Unusual spending indicates statistical deviation, not confirmed fraud or error.",
+          "suggested_investigation": [
+            "Filter Cost Explorer to 2024-09-24 and inspect Amazon Elastic Compute Cloud (AWS) SKU quantities and pricing tiers.",
+            "Check resource 'i-0afll772b67863l31' ($5.67) for scaling or configuration changes.",
+            "Verify whether the spike correlates with planned batch workloads or requires budget alert tuning."
+          ]
+        },
+        {
+          "charge_date": "2024-09-25",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0152,
+          "anomaly_score": 0.4848,
+          "anomaly_severity": 0.4848,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 50.974,
+          "gross_usage_expenditure": 164.5638,
+          "expected_baseline": 40.5554,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 40.5554,
+          "pct_cost_change": -18.11,
+          "z_score": 0.075,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "i-086f66509f978l7f1",
+          "affected_resource_cost": 5.6724,
+          "distinct_resources": 3531,
+          "distinct_services": 37,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-26",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0147,
+          "anomaly_score": 0.4853,
+          "anomaly_severity": 0.4853,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 121.7078,
+          "gross_usage_expenditure": 127.6759,
+          "expected_baseline": 35.9219,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 35.9219,
+          "pct_cost_change": 138.76,
+          "z_score": 1.633,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "arn:ats:mogs:us-east-1:391835788720:mog-group:/ats/macfla/geli-mb-slame-up",
+          "affected_resource_cost": 20.508,
+          "distinct_resources": 3075,
+          "distinct_services": 37,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-27",
+          "classification": "Unusual Spending",
+          "is_anomaly": true,
+          "decision_score": -0.0242,
+          "anomaly_score": 0.5242,
+          "anomaly_severity": 0.5242,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 129.415,
+          "gross_usage_expenditure": 141.129,
+          "expected_baseline": 43.2308,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 43.2308,
+          "pct_cost_change": 6.33,
+          "z_score": 1.803,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "i-0aa773a6fb30f3b32",
+          "affected_resource_cost": 4.284,
+          "distinct_resources": 3233,
+          "distinct_services": 31,
+          "explanation": "Daily spend ($129.42) was significantly above the prior 7-day rolling average ($43.23). Day-over-day change: +6.3%. Largest magnitude contributor: AWS / Amazon Elastic Compute Cloud ($121.43). Note: Unusual spending indicates statistical deviation, not confirmed fraud or error.",
+          "suggested_investigation": [
+            "Filter Cost Explorer to 2024-09-27 and inspect Amazon Elastic Compute Cloud (AWS) SKU quantities and pricing tiers.",
+            "Check resource 'i-0aa773a6fb30f3b32' ($4.28) for scaling or configuration changes.",
+            "Verify whether the spike correlates with planned batch workloads or requires budget alert tuning."
+          ]
+        },
+        {
+          "charge_date": "2024-09-28",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1063,
+          "anomaly_score": 0.3937,
+          "anomaly_severity": 0.3937,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 53.3064,
+          "gross_usage_expenditure": 73.7005,
+          "expected_baseline": 53.6135,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 53.6135,
+          "pct_cost_change": -58.81,
+          "z_score": 0.126,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "i-02959el900ll86314",
+          "affected_resource_cost": 5.672,
+          "distinct_resources": 2234,
+          "distinct_services": 35,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-29",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0946,
+          "anomaly_score": 0.4054,
+          "anomaly_severity": 0.4054,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 56.0917,
+          "gross_usage_expenditure": 79.3395,
+          "expected_baseline": 63.2063,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 63.2063,
+          "pct_cost_change": 5.23,
+          "z_score": 0.188,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "i-00ellf1054e9ella8",
+          "affected_resource_cost": 5.672,
+          "distinct_resources": 2316,
+          "distinct_services": 39,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-09-30",
+          "classification": "Unusual Spending",
+          "is_anomaly": true,
+          "decision_score": -0.0509,
+          "anomaly_score": 0.5509,
+          "anomaly_severity": 0.5509,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": -41.6073,
+          "gross_usage_expenditure": 136.8288,
+          "expected_baseline": 67.4837,
+          "historical_average": 47.5635,
+          "rolling_7d_average": 67.4837,
+          "pct_cost_change": -174.18,
+          "z_score": -1.964,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "AWS",
+          "affected_service": "Amazon Elastic Compute Cloud",
+          "affected_service_category": "Compute",
+          "affected_resource": "i-02b47la8913924b2f",
+          "affected_resource_cost": 5.672,
+          "distinct_resources": 3180,
+          "distinct_services": 41,
+          "explanation": "Net daily billed cost ($-41.61) was negative due to credits/adjustments exceeding gross usage ($136.83). Day-over-day change: -174.2%. Largest magnitude contributor: AWS / Amazon Elastic Compute Cloud ($-61.60). Note: Unusual spending indicates statistical deviation, not confirmed fraud or error.",
+          "suggested_investigation": [
+            "Inspect Credit and Adjustment line items for Amazon Elastic Compute Cloud (AWS) on 2024-09-30.",
+            "Verify whether billing credits, commitment true-ups, or usage re-rating offset gross usage.",
+            "Confirm net credit posting matches expected billing cycle invoice adjustments."
+          ]
+        }
+      ]
+    },
+    "service_anomalies_count": 18,
+    "resource_anomalies_count": 29,
+    "provider_anomalies_count": 9,
+    "cost_forecasting": {
+      "dataset_scope": "focus_sandbox_multi_cloud_anonymized",
+      "status": "completed",
+      "model_algorithm": "LinearRegression (OLS, scikit-learn) vs Historical Average Baseline",
+      "model_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\models\\saved_models\\linear_regression_focus_sample_100k.joblib",
+      "feature_columns": [
+        "day_index",
+        "day_of_week",
+        "lag_1_cost",
+        "rolling_7d_avg_cost"
+      ],
+      "contiguous_days_available": 30,
+      "test_horizon_days": 7,
+      "primary_net_billed": {
+        "status": "completed",
+        "target_column": "total_billed_cost",
+        "usable_observations": 29,
+        "train_window": "2024-09-02 to 2024-09-23 (22 days)",
+        "test_window": "2024-09-24 to 2024-09-30 (7 days)",
+        "coefficients": {
+          "intercept": 85.912146,
+          "day_index": -1.628461,
+          "day_of_week": 1.909012,
+          "lag_1_cost": -0.287632,
+          "rolling_7d_avg_cost": -0.330561
+        },
+        "evaluation": {
+          "linear_regression": {
+            "mae": 59.9088,
+            "rmse": 69.3988,
+            "mape_pct": null
+          },
+          "historical_average_baseline": {
+            "train_mean": 44.5399,
+            "mae": 41.807,
+            "rmse": 54.9613,
+            "mape_pct": null
+          },
+          "lr_outperforms_baseline_mae": false,
+          "lr_outperforms_baseline_rmse": false,
+          "evaluation_summary": "Historical Average baseline matched or outperformed Linear Regression on this short test window."
+        },
+        "actual_vs_predicted": [
+          {
+            "charge_date": "2024-09-02",
+            "split": "train",
+            "actual": 55.9556,
+            "predicted_lr": 76.9852,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-03",
+            "split": "train",
+            "actual": 51.1662,
+            "predicted_lr": 58.6686,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-04",
+            "split": "train",
+            "actual": 93.5573,
+            "predicted_lr": 58.5922,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-05",
+            "split": "train",
+            "actual": 48.9567,
+            "predicted_lr": 42.3093,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-06",
+            "split": "train",
+            "actual": 35.62,
+            "predicted_lr": 55.7448,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-07",
+            "split": "train",
+            "actual": 29.5699,
+            "predicted_lr": 60.8137,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-08",
+            "split": "train",
+            "actual": 30.2018,
+            "predicted_lr": 50.4373,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-09",
+            "split": "train",
+            "actual": 80.5017,
+            "predicted_lr": 49.8133,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-10",
+            "split": "train",
+            "actual": 54.6992,
+            "predicted_lr": 34.4668,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-11",
+            "split": "train",
+            "actual": 69.4194,
+            "predicted_lr": 42.0022,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-12",
+            "split": "train",
+            "actual": -52.9145,
+            "predicted_lr": 39.1886,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-13",
+            "split": "train",
+            "actual": 79.7541,
+            "predicted_lr": 79.4669,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-14",
+            "split": "train",
+            "actual": 100.6586,
+            "predicted_lr": 39.5036,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-15",
+            "split": "train",
+            "actual": 26.3584,
+            "predicted_lr": 17.0513,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-16",
+            "split": "train",
+            "actual": 97.836,
+            "predicted_lr": 38.8844,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-17",
+            "split": "train",
+            "actual": -43.1039,
+            "predicted_lr": 17.7871,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-18",
+            "split": "train",
+            "actual": 83.4083,
+            "predicted_lr": 63.225,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-19",
+            "split": "train",
+            "actual": 70.5453,
+            "predicted_lr": 26.4561,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-20",
+            "split": "train",
+            "actual": 56.7365,
+            "predicted_lr": 24.6063,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-21",
+            "split": "train",
+            "actual": -13.8438,
+            "predicted_lr": 29.9457,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-22",
+            "split": "train",
+            "actual": 26.1499,
+            "predicted_lr": 42.5714,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-23",
+            "split": "train",
+            "actual": -1.3548,
+            "predicted_lr": 31.3583,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-24",
+            "split": "test",
+            "actual": 62.2461,
+            "predicted_lr": 44.2342,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-25",
+            "split": "test",
+            "actual": 50.974,
+            "predicted_lr": 21.2462,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-26",
+            "split": "test",
+            "actual": 121.7078,
+            "predicted_lr": 26.3006,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-27",
+            "split": "test",
+            "actual": 129.415,
+            "predicted_lr": 3.8198,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-28",
+            "split": "test",
+            "actual": 53.3064,
+            "predicted_lr": -1.5486,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-29",
+            "split": "test",
+            "actual": 56.0917,
+            "predicted_lr": 4.0891,
+            "predicted_baseline": 44.5399
+          },
+          {
+            "charge_date": "2024-09-30",
+            "split": "test",
+            "actual": -41.6073,
+            "predicted_lr": 2.1546,
+            "predicted_baseline": 44.5399
+          }
+        ],
+        "forward_7d_projection": [
+          {
+            "charge_date": "2024-10-01",
+            "predicted_cost": 18.8861,
+            "lower_bound_rmse": -50.5127,
+            "upper_bound_rmse": 88.2849
+          },
+          {
+            "charge_date": "2024-10-02",
+            "predicted_cost": 36.4795,
+            "lower_bound_rmse": -32.9193,
+            "upper_bound_rmse": 105.8783
+          },
+          {
+            "charge_date": "2024-10-03",
+            "predicted_cost": 45.4784,
+            "lower_bound_rmse": -23.9204,
+            "upper_bound_rmse": 114.8772
+          },
+          {
+            "charge_date": "2024-10-04",
+            "predicted_cost": 69.4419,
+            "lower_bound_rmse": 0.0431,
+            "upper_bound_rmse": 138.8407
+          },
+          {
+            "charge_date": "2024-10-05",
+            "predicted_cost": 89.8973,
+            "lower_bound_rmse": 20.4985,
+            "upper_bound_rmse": 159.2961
+          },
+          {
+            "charge_date": "2024-10-06",
+            "predicted_cost": 54.7166,
+            "lower_bound_rmse": -14.6822,
+            "upper_bound_rmse": 124.1154
+          },
+          {
+            "charge_date": "2024-10-07",
+            "predicted_cost": 58.6762,
+            "lower_bound_rmse": -10.7226,
+            "upper_bound_rmse": 128.075
+          }
+        ],
+        "expected_7d_total": 373.576
+      },
+      "companion_gross_usage": {
+        "status": "completed",
+        "target_column": "gross_usage_billed_cost",
+        "usable_observations": 29,
+        "train_window": "2024-09-02 to 2024-09-23 (22 days)",
+        "test_window": "2024-09-24 to 2024-09-30 (7 days)",
+        "coefficients": {
+          "intercept": 81.331214,
+          "day_index": 3.507241,
+          "day_of_week": 1.000212,
+          "lag_1_cost": 0.233439,
+          "rolling_7d_avg_cost": -0.716565
+        },
+        "evaluation": {
+          "linear_regression": {
+            "mae": 31.2785,
+            "rmse": 35.7801,
+            "mape_pct": 29.29
+          },
+          "historical_average_baseline": {
+            "train_mean": 86.7753,
+            "mae": 46.5841,
+            "rmse": 53.7362,
+            "mape_pct": 32.89
+          },
+          "lr_outperforms_baseline_mae": true,
+          "lr_outperforms_baseline_rmse": true,
+          "evaluation_summary": "Linear Regression achieved lower out-of-sample error than the Historical Average baseline."
+        },
+        "actual_vs_predicted": [
+          {
+            "charge_date": "2024-09-02",
+            "split": "train",
+            "actual": 70.8535,
+            "predicted_lr": 72.097,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-03",
+            "split": "train",
+            "actual": 73.5482,
+            "predicted_lr": 71.3098,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-04",
+            "split": "train",
+            "actual": 106.3658,
+            "predicted_lr": 70.7378,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-05",
+            "split": "train",
+            "actual": 54.8876,
+            "predicted_lr": 74.1728,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-06",
+            "split": "train",
+            "actual": 40.1062,
+            "predicted_lr": 68.8008,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-07",
+            "split": "train",
+            "actual": 44.7361,
+            "predicted_lr": 73.048,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-08",
+            "split": "train",
+            "actual": 48.0451,
+            "predicted_lr": 73.4396,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-09",
+            "split": "train",
+            "actual": 99.7605,
+            "predicted_lr": 76.713,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-10",
+            "split": "train",
+            "actual": 62.283,
+            "predicted_lr": 90.3337,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-11",
+            "split": "train",
+            "actual": 73.2751,
+            "predicted_lr": 87.2456,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-12",
+            "split": "train",
+            "actual": 136.8786,
+            "predicted_lr": 97.7064,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-13",
+            "split": "train",
+            "actual": 98.7719,
+            "predicted_lr": 108.6683,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-14",
+            "split": "train",
+            "actual": 134.6195,
+            "predicted_lr": 98.2747,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-15",
+            "split": "train",
+            "actual": 94.7293,
+            "predicted_lr": 94.9479,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-16",
+            "split": "train",
+            "actual": 119.1829,
+            "predicted_lr": 85.3645,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-17",
+            "split": "train",
+            "actual": 81.7147,
+            "predicted_lr": 93.5922,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-18",
+            "split": "train",
+            "actual": 201.9562,
+            "predicted_lr": 87.364,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-19",
+            "split": "train",
+            "actual": 88.4708,
+            "predicted_lr": 106.7679,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-20",
+            "split": "train",
+            "actual": 85.294,
+            "predicted_lr": 89.7387,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-21",
+            "split": "train",
+            "actual": 57.8144,
+            "predicted_lr": 94.8843,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-22",
+            "split": "train",
+            "actual": 41.7011,
+            "predicted_lr": 93.8377,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-23",
+            "split": "train",
+            "actual": 94.0627,
+            "predicted_lr": 100.012,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-24",
+            "split": "test",
+            "actual": 169.2572,
+            "predicted_lr": 119.3141,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-25",
+            "split": "test",
+            "actual": 164.5638,
+            "predicted_lr": 132.4135,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-26",
+            "split": "test",
+            "actual": 127.6759,
+            "predicted_lr": 139.6531,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-27",
+            "split": "test",
+            "actual": 141.129,
+            "predicted_lr": 131.5361,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-28",
+            "split": "test",
+            "actual": 73.7005,
+            "predicted_lr": 133.4685,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-29",
+            "split": "test",
+            "actual": 79.3395,
+            "predicted_lr": 113.6078,
+            "predicted_baseline": 86.7753
+          },
+          {
+            "charge_date": "2024-09-30",
+            "split": "test",
+            "actual": 136.8288,
+            "predicted_lr": 115.5787,
+            "predicted_baseline": 86.7753
+          }
+        ],
+        "forward_7d_projection": [
+          {
+            "charge_date": "2024-10-01",
+            "predicted_cost": 129.6609,
+            "lower_bound_rmse": 93.8808,
+            "upper_bound_rmse": 165.441
+          },
+          {
+            "charge_date": "2024-10-02",
+            "predicted_cost": 135.4975,
+            "lower_bound_rmse": 99.7174,
+            "upper_bound_rmse": 171.2776
+          },
+          {
+            "charge_date": "2024-10-03",
+            "predicted_cost": 143.6046,
+            "lower_bound_rmse": 107.8245,
+            "upper_bound_rmse": 179.3847
+          },
+          {
+            "charge_date": "2024-10-04",
+            "predicted_cost": 147.0194,
+            "lower_bound_rmse": 111.2393,
+            "upper_bound_rmse": 182.7995
+          },
+          {
+            "charge_date": "2024-10-05",
+            "predicted_cost": 150.3506,
+            "lower_bound_rmse": 114.5705,
+            "upper_bound_rmse": 186.1307
+          },
+          {
+            "charge_date": "2024-10-06",
+            "predicted_cost": 148.9359,
+            "lower_bound_rmse": 113.1558,
+            "upper_bound_rmse": 184.716
+          },
+          {
+            "charge_date": "2024-10-07",
+            "predicted_cost": 143.4511,
+            "lower_bound_rmse": 107.671,
+            "upper_bound_rmse": 179.2312
+          }
+        ],
+        "expected_7d_total": 998.52
+      },
+      "thirty_day_forecast": {
+        "status": "unsupported",
+        "reason": "Only 30 contiguous daily observations exist in this dataset. A 30-day forward forecast or monthly seasonality model requires multi-month history (>= 60-90 days)."
+      },
+      "limitations": [
+        "Trained on 30 contiguous daily points; no multi-month seasonal cycle is observable.",
+        "Intermittent credit/adjustment days cause negative net daily totals in FOCUS sample data, making MAPE inapplicable on net billed series.",
+        "Does not use application DAU, Premium Users, or deployment telemetry (none available)."
+      ]
+    },
+    "recommendations": {
+      "dataset_scope": "focus_sandbox_multi_cloud_anonymized",
+      "recommendation_count": 8,
+      "unavailable_rule_categories": [
+        {
+          "category": "CPU/Memory Idle Rightsizing",
+          "reason": "Requires runtime CPU, memory, and disk IOPS utilization metrics not present in cloud billing exports."
+        }
+      ],
+      "recommendations": [
+        {
+          "id": "REC-ANOMALY-SPIKE",
+          "category": "Unusual Spending Spike",
+          "problem_identified": "Unusual daily spend spike detected on 2024-09-27 ($129.41 vs historical mean $47.56).",
+          "affected_resource_or_service": "AWS / Amazon Elastic Compute Cloud",
+          "current_expenditure": 129.415,
+          "supporting_evidence": "Daily spend ($129.42) was significantly above the prior 7-day rolling average ($43.23). Day-over-day change: +6.3%. Largest magnitude contributor: AWS / Amazon Elastic Compute Cloud ($121.43). Note: Unusual spending indicates statistical deviation, not confirmed fraud or error.",
+          "recommended_action": "Review usage logs and billing line items for Amazon Elastic Compute Cloud on 2024-09-27 to confirm whether the increase reflects planned scaling or misconfiguration.",
+          "estimated_savings": null,
+          "calculation_methodology": "Isolation Forest + 7-day rolling mean comparison on mart_anomaly_features.",
+          "confidence_level": "Medium (statistical anomaly; requires owner verification)"
+        },
+        {
+          "id": "REC-SVC-SPIKE-1",
+          "category": "Service Cost Surge",
+          "problem_identified": "Amazon Elastic Compute Cloud (AWS) peaked at $126.30 on 2024-09-27, which is 6.39x its daily average ($19.78).",
+          "affected_resource_or_service": "AWS / Amazon Elastic Compute Cloud",
+          "current_expenditure": 593.4387,
+          "supporting_evidence": "Peak daily billed cost=$126.30 vs service mean=$19.78 across active days.",
+          "recommended_action": "Inspect SKU quantities and commitment coverage for Amazon Elastic Compute Cloud around 2024-09-27.",
+          "estimated_savings": null,
+          "calculation_methodology": "peak_day_cost / mean_day_cost > 2.2x on services with mean_day_cost > $0.50.",
+          "confidence_level": "Medium (billing variance observed; runtime utilization not available)"
+        },
+        {
+          "id": "REC-SVC-SPIKE-2",
+          "category": "Service Cost Surge",
+          "problem_identified": "SQL Database (Microsoft) peaked at $41.59 on 2024-09-18, which is 3.83x its daily average ($10.87).",
+          "affected_resource_or_service": "Microsoft / SQL Database",
+          "current_expenditure": 108.7274,
+          "supporting_evidence": "Peak daily billed cost=$41.59 vs service mean=$10.87 across active days.",
+          "recommended_action": "Inspect SKU quantities and commitment coverage for SQL Database around 2024-09-18.",
+          "estimated_savings": null,
+          "calculation_methodology": "peak_day_cost / mean_day_cost > 2.2x on services with mean_day_cost > $0.50.",
+          "confidence_level": "Medium (billing variance observed; runtime utilization not available)"
+        },
+        {
+          "id": "REC-SVC-SPIKE-3",
+          "category": "Service Cost Surge",
+          "problem_identified": "Virtual Machines (Microsoft) peaked at $39.64 on 2024-09-09, which is 4.48x its daily average ($8.85).",
+          "affected_resource_or_service": "Microsoft / Virtual Machines",
+          "current_expenditure": 168.2431,
+          "supporting_evidence": "Peak daily billed cost=$39.64 vs service mean=$8.85 across active days.",
+          "recommended_action": "Inspect SKU quantities and commitment coverage for Virtual Machines around 2024-09-09.",
+          "estimated_savings": null,
+          "calculation_methodology": "peak_day_cost / mean_day_cost > 2.2x on services with mean_day_cost > $0.50.",
+          "confidence_level": "Medium (billing variance observed; runtime utilization not available)"
+        },
+        {
+          "id": "REC-HIGH-RES-1",
+          "category": "High-Cost Resource Concentration",
+          "problem_identified": "Single resource '/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.sql/servers/ahbtest2/databases/ahbtestfoo' (Azure SQL Database) accounts for $93.34 (3.65% of attributed resource spend).",
+          "affected_resource_or_service": "/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.sql/servers/ahbtest2/databases/ahbtestfoo",
+          "current_expenditure": 93.3355,
+          "supporting_evidence": "Provider=Microsoft, Service=Azure SQL Database, Environment tag=Untagged.",
+          "recommended_action": "Verify reservation/savings-plan coverage and workload sizing with the resource owner (runtime CPU/RAM telemetry not included in billing data).",
+          "estimated_savings": null,
+          "calculation_methodology": "Resource billed_cost / total attributed resource spend.",
+          "confidence_level": "High (direct billing concentration; optimization potential depends on utilization)"
+        },
+        {
+          "id": "REC-HIGH-RES-2",
+          "category": "High-Cost Resource Concentration",
+          "problem_identified": "Single resource '/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.sql/servers/ahbtest1/elasticpools/ahbep' (SQL Database) accounts for $70.15 (2.74% of attributed resource spend).",
+          "affected_resource_or_service": "/subscriptions/1caaa5a3-2b66-438e-8ab4-bce37d518c5d/resourcegroups/ahbtest/providers/microsoft.sql/servers/ahbtest1/elasticpools/ahbep",
+          "current_expenditure": 70.1528,
+          "supporting_evidence": "Provider=Microsoft, Service=SQL Database, Environment tag=Untagged.",
+          "recommended_action": "Verify reservation/savings-plan coverage and workload sizing with the resource owner (runtime CPU/RAM telemetry not included in billing data).",
+          "estimated_savings": null,
+          "calculation_methodology": "Resource billed_cost / total attributed resource spend.",
+          "confidence_level": "High (direct billing concentration; optimization potential depends on utilization)"
+        },
+        {
+          "id": "REC-DEV-ENV",
+          "category": "Non-Production Environment Governance",
+          "problem_identified": "Resources tagged environment='dev' incurred $1,668.67 across 40,856 billing line items (compared to $472.92 tagged 'prod').",
+          "affected_resource_or_service": "Resources tagged environment='dev'",
+          "current_expenditure": 1668.6736,
+          "supporting_evidence": "Observed directly from FOCUS Tags JSON 'environment' key in mart_cloud_spend.",
+          "recommended_action": "Evaluate non-production auto-shutdown schedules (nights/weekends) and idle instance cleanup; savings are not estimated automatically because runtime utilization schedules are not present.",
+          "estimated_savings": null,
+          "calculation_methodology": "SUM(billed_cost) WHERE LOWER(environment) IN ('dev', 'development').",
+          "confidence_level": "Medium (tag-verified spend; utilization telemetry unavailable)"
+        },
+        {
+          "id": "REC-TAGGING-GOV",
+          "category": "Cost Allocation & Tagging Coverage",
+          "problem_identified": "32,440 of 100,000 billing records (32.44%) lack an 'environment' tag (representing $1,697.57 in gross absolute billing volume).",
+          "affected_resource_or_service": "Untagged cloud billing line items",
+          "current_expenditure": 1697.5659,
+          "supporting_evidence": "Computed from mart_cloud_spend WHERE environment = 'Untagged'.",
+          "recommended_action": "Enforce mandatory FinOps tagging policies (environment, business_unit, application) to improve chargeback/showback accuracy.",
+          "estimated_savings": null,
+          "calculation_methodology": "untagged_line_items / total_line_items * 100.",
+          "confidence_level": "High (direct metadata audit)"
+        }
+      ]
+    }
+  },
+  "azure_ea_demo": {
+    "anomaly_detection": {
+      "dataset_scope": "microsoft_ea_demo_account",
+      "status": "completed",
+      "model_algorithm": "IsolationForest (scikit-learn) + StandardScaler",
+      "model_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\models\\saved_models\\isolation_forest_azure_ea_demo.joblib",
+      "feature_columns": [
+        "total_billed_cost",
+        "gross_usage_billed_cost",
+        "credits_and_adjustments_billed_cost",
+        "rolling_7d_avg_billed_cost",
+        "pct_change_vs_prev_day",
+        "distinct_resources",
+        "distinct_services"
+      ],
+      "observation_count": 19,
+      "anomaly_count": 3,
+      "statistical_baselines": {
+        "historical_mean": 1865.5715,
+        "historical_std": 177.8639,
+        "median": 1904.873,
+        "q1": 1904.4978,
+        "q3": 1904.9572,
+        "iqr": 0.4594,
+        "iqr_lower_bound": 1903.8087,
+        "iqr_upper_bound": 1905.6463,
+        "iqr_outlier_count": 4,
+        "z_score_outlier_count": 1
+      },
+      "limitations": [
+        "Evaluated on 19 contiguous daily observations; short history limits long-term seasonal baseline calibration.",
+        "No deployment event logs exist in the secondary dataset; anomalies cannot be attributed to code deployments."
+      ],
+      "records": [
+        {
+          "charge_date": "2024-06-01",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1315,
+          "anomaly_score": 0.3685,
+          "anomaly_severity": 0.3685,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 1904.4048,
+          "gross_usage_expenditure": 2212.7324,
+          "expected_baseline": 1865.5715,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": null,
+          "pct_cost_change": null,
+          "z_score": 0.218,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 697,
+          "distinct_services": 30,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-06-02",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.121,
+          "anomaly_score": 0.379,
+          "anomaly_severity": 0.379,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 1904.4008,
+          "gross_usage_expenditure": 2212.7263,
+          "expected_baseline": 1904.4048,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1904.4048,
+          "pct_cost_change": -0.0,
+          "z_score": 0.218,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 679,
+          "distinct_services": 30,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-06-03",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1163,
+          "anomaly_score": 0.3837,
+          "anomaly_severity": 0.3837,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 1904.873,
+          "gross_usage_expenditure": 2213.6781,
+          "expected_baseline": 1904.4028,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1904.4028,
+          "pct_cost_change": 0.02,
+          "z_score": 0.221,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 674,
+          "distinct_services": 30,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-06-04",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1674,
+          "anomaly_score": 0.3326,
+          "anomaly_severity": 0.3326,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 1904.6739,
+          "gross_usage_expenditure": 2213.248,
+          "expected_baseline": 1904.5596,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1904.5596,
+          "pct_cost_change": -0.01,
+          "z_score": 0.22,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 694,
+          "distinct_services": 30,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-06-05",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1623,
+          "anomaly_score": 0.3377,
+          "anomaly_severity": 0.3377,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 1904.8918,
+          "gross_usage_expenditure": 2213.6617,
+          "expected_baseline": 1904.5881,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1904.5881,
+          "pct_cost_change": 0.01,
+          "z_score": 0.221,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 690,
+          "distinct_services": 30,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-06-06",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1682,
+          "anomaly_score": 0.3318,
+          "anomaly_severity": 0.3318,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 1904.9617,
+          "gross_usage_expenditure": 2213.5645,
+          "expected_baseline": 1904.6489,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1904.6489,
+          "pct_cost_change": 0.0,
+          "z_score": 0.221,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 695,
+          "distinct_services": 30,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-06-07",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1655,
+          "anomaly_score": 0.3345,
+          "anomaly_severity": 0.3345,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 1904.6419,
+          "gross_usage_expenditure": 2213.1965,
+          "expected_baseline": 1904.701,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1904.701,
+          "pct_cost_change": -0.02,
+          "z_score": 0.22,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 692,
+          "distinct_services": 30,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-06-08",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1156,
+          "anomaly_score": 0.3844,
+          "anomaly_severity": 0.3844,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 1904.5909,
+          "gross_usage_expenditure": 2212.9111,
+          "expected_baseline": 1904.6926,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1904.6926,
+          "pct_cost_change": -0.0,
+          "z_score": 0.219,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 671,
+          "distinct_services": 30,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-06-09",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1606,
+          "anomaly_score": 0.3394,
+          "anomaly_severity": 0.3394,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 1904.9202,
+          "gross_usage_expenditure": 2213.753,
+          "expected_baseline": 1904.7191,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1904.7191,
+          "pct_cost_change": 0.02,
+          "z_score": 0.221,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 693,
+          "distinct_services": 30,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-06-10",
+          "classification": "Unusual Spending",
+          "is_anomaly": true,
+          "decision_score": -0.1763,
+          "anomaly_score": 0.6763,
+          "anomaly_severity": 0.6763,
+          "detection_method": "IsolationForest + Statistical_IQR",
+          "actual_expenditure": 1935.657,
+          "gross_usage_expenditure": 2234.0008,
+          "expected_baseline": 1904.7933,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1904.7933,
+          "pct_cost_change": 1.61,
+          "z_score": 0.394,
+          "iqr_outlier": true,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 698,
+          "distinct_services": 32,
+          "explanation": "Daily spend ($1935.66) vs historical mean ($1865.57) showed multivariate deviation across cost/resource counts. Day-over-day change: +1.6%. Also outside 1.5x IQR statistical bounds. Largest magnitude contributor: Microsoft / Microsoft.Fabric ($1115.52). Note: Unusual spending indicates statistical deviation, not confirmed fraud or error.",
+          "suggested_investigation": [
+            "Filter Cost Explorer to 2024-06-10 and inspect Microsoft.Fabric (Microsoft) SKU quantities and pricing tiers.",
+            "Check resource '/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity' ($1105.92) for scaling or configuration changes.",
+            "Verify whether the spike correlates with planned batch workloads or requires budget alert tuning."
+          ]
+        },
+        {
+          "charge_date": "2024-06-11",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0586,
+          "anomaly_score": 0.4414,
+          "anomaly_severity": 0.4414,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 1904.9528,
+          "gross_usage_expenditure": 2213.5375,
+          "expected_baseline": 1909.191,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1909.191,
+          "pct_cost_change": -1.59,
+          "z_score": 0.221,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 696,
+          "distinct_services": 30,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-06-12",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1212,
+          "anomaly_score": 0.3788,
+          "anomaly_severity": 0.3788,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 1904.9186,
+          "gross_usage_expenditure": 2213.4523,
+          "expected_baseline": 1909.2309,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1909.2309,
+          "pct_cost_change": -0.0,
+          "z_score": 0.221,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 676,
+          "distinct_services": 30,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-06-13",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1101,
+          "anomaly_score": 0.3899,
+          "anomaly_severity": 0.3899,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 1904.9862,
+          "gross_usage_expenditure": 2213.7134,
+          "expected_baseline": 1909.2347,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1909.2347,
+          "pct_cost_change": 0.0,
+          "z_score": 0.222,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 673,
+          "distinct_services": 30,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-06-14",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0863,
+          "anomaly_score": 0.4137,
+          "anomaly_severity": 0.4137,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 1904.732,
+          "gross_usage_expenditure": 2212.9376,
+          "expected_baseline": 1909.2382,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1909.2382,
+          "pct_cost_change": -0.01,
+          "z_score": 0.22,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 702,
+          "distinct_services": 30,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-06-15",
+          "classification": "Unusual Spending",
+          "is_anomaly": true,
+          "decision_score": -0.0081,
+          "anomaly_score": 0.5081,
+          "anomaly_severity": 0.5081,
+          "detection_method": "IsolationForest + Statistical_IQR",
+          "actual_expenditure": 1903.5912,
+          "gross_usage_expenditure": 2210.9155,
+          "expected_baseline": 1909.2511,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1909.2511,
+          "pct_cost_change": -0.06,
+          "z_score": 0.214,
+          "iqr_outlier": true,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 692,
+          "distinct_services": 30,
+          "explanation": "Daily spend ($1903.59) vs historical mean ($1865.57) showed multivariate deviation across cost/resource counts. Day-over-day change: -0.1%. Also outside 1.5x IQR statistical bounds. Largest magnitude contributor: Microsoft / Microsoft.Fabric ($1115.52). Note: Unusual spending indicates statistical deviation, not confirmed fraud or error.",
+          "suggested_investigation": [
+            "Filter Cost Explorer to 2024-06-15 and inspect Microsoft.Fabric (Microsoft) SKU quantities and pricing tiers.",
+            "Check resource '/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity' ($1105.92) for scaling or configuration changes.",
+            "Verify whether the spike correlates with planned batch workloads or requires budget alert tuning."
+          ]
+        },
+        {
+          "charge_date": "2024-06-16",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.1091,
+          "anomaly_score": 0.3909,
+          "anomaly_severity": 0.3909,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 1904.9703,
+          "gross_usage_expenditure": 2213.573,
+          "expected_baseline": 1909.1083,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1909.1083,
+          "pct_cost_change": 0.07,
+          "z_score": 0.222,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 700,
+          "distinct_services": 30,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-06-17",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0986,
+          "anomaly_score": 0.4014,
+          "anomaly_severity": 0.4014,
+          "detection_method": "IsolationForest",
+          "actual_expenditure": 1905.0138,
+          "gross_usage_expenditure": 2213.9632,
+          "expected_baseline": 1909.1154,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1909.1154,
+          "pct_cost_change": 0.0,
+          "z_score": 0.222,
+          "iqr_outlier": false,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 684,
+          "distinct_services": 30,
+          "explanation": "Daily expenditure aligns with recent 7-day and historical spending patterns.",
+          "suggested_investigation": [
+            "No investigation required; spending falls within baseline range."
+          ]
+        },
+        {
+          "charge_date": "2024-06-18",
+          "classification": "Normal Spending",
+          "is_anomaly": false,
+          "decision_score": 0.0157,
+          "anomaly_score": 0.4843,
+          "anomaly_severity": 0.4843,
+          "detection_method": "IsolationForest + Statistical_IQR",
+          "actual_expenditure": 1903.0029,
+          "gross_usage_expenditure": 2211.4587,
+          "expected_baseline": 1904.7378,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1904.7378,
+          "pct_cost_change": -0.11,
+          "z_score": 0.21,
+          "iqr_outlier": true,
+          "z_score_outlier": false,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 1105.92,
+          "distinct_resources": 670,
+          "distinct_services": 30,
+          "explanation": "Daily spend ($1903.00) vs historical mean ($1865.57) showed multivariate deviation across cost/resource counts. Day-over-day change: -0.1%. Also outside 1.5x IQR statistical bounds. Largest magnitude contributor: Microsoft / Microsoft.Fabric ($1115.52). Note: Unusual spending indicates statistical deviation, not confirmed fraud or error.",
+          "suggested_investigation": [
+            "Filter Cost Explorer to 2024-06-18 and inspect Microsoft.Fabric (Microsoft) SKU quantities and pricing tiers.",
+            "Check resource '/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity' ($1105.92) for scaling or configuration changes.",
+            "Verify whether the spike correlates with planned batch workloads or requires budget alert tuning."
+          ]
+        },
+        {
+          "charge_date": "2024-06-19",
+          "classification": "Unusual Spending",
+          "is_anomaly": true,
+          "decision_score": -0.2749,
+          "anomaly_score": 0.7749,
+          "anomaly_severity": 0.7749,
+          "detection_method": "IsolationForest + Statistical_IQR + Statistical_ZScore",
+          "actual_expenditure": 1131.6755,
+          "gross_usage_expenditure": 1319.1401,
+          "expected_baseline": 1904.4593,
+          "historical_average": 1865.5715,
+          "rolling_7d_average": 1904.4593,
+          "pct_cost_change": -40.53,
+          "z_score": -4.126,
+          "iqr_outlier": true,
+          "z_score_outlier": true,
+          "affected_provider": "Microsoft",
+          "affected_service": "Microsoft.Fabric",
+          "affected_service_category": "Analytics",
+          "affected_resource": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "affected_resource_cost": 645.12,
+          "distinct_resources": 677,
+          "distinct_services": 29,
+          "explanation": "Daily spend ($1131.68) dropped notably below the prior 7-day rolling average ($1904.46). Day-over-day change: -40.5%. Also outside 1.5x IQR statistical bounds. Z-score = -4.13. Largest magnitude contributor: Microsoft / Microsoft.Fabric ($651.12). Note: Unusual spending indicates statistical deviation, not confirmed fraud or error.",
+          "suggested_investigation": [
+            "Filter Cost Explorer to 2024-06-19 and inspect Microsoft.Fabric (Microsoft) SKU quantities and pricing tiers.",
+            "Check resource '/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity' ($645.12) for scaling or configuration changes.",
+            "Verify whether the spike correlates with planned batch workloads or requires budget alert tuning."
+          ]
+        }
+      ]
+    },
+    "service_anomalies_count": 21,
+    "resource_anomalies_count": 201,
+    "provider_anomalies_count": 1,
+    "cost_forecasting": {
+      "dataset_scope": "microsoft_ea_demo_account",
+      "status": "completed",
+      "model_algorithm": "LinearRegression (OLS, scikit-learn) vs Historical Average Baseline",
+      "model_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\models\\saved_models\\linear_regression_azure_ea_demo.joblib",
+      "feature_columns": [
+        "day_index",
+        "day_of_week",
+        "lag_1_cost",
+        "rolling_7d_avg_cost"
+      ],
+      "contiguous_days_available": 19,
+      "test_horizon_days": 5,
+      "primary_net_billed": {
+        "status": "completed",
+        "target_column": "total_billed_cost",
+        "usable_observations": 18,
+        "train_window": "2024-06-02 to 2024-06-14 (13 days)",
+        "test_window": "2024-06-15 to 2024-06-19 (5 days)",
+        "coefficients": {
+          "intercept": 9416.382507,
+          "day_index": 2.578119,
+          "day_of_week": -1.863433,
+          "lag_1_cost": 0.04827,
+          "rolling_7d_avg_cost": -3.994771
+        },
+        "evaluation": {
+          "linear_regression": {
+            "mae": 176.0645,
+            "rmse": 362.5283,
+            "mape_pct": 15.05
+          },
+          "historical_average_baseline": {
+            "train_mean": 1907.1693,
+            "mae": 157.5186,
+            "rmse": 346.8228,
+            "mape_pct": 13.83
+          },
+          "lr_outperforms_baseline_mae": false,
+          "lr_outperforms_baseline_rmse": false,
+          "evaluation_summary": "Historical Average baseline matched or outperformed Linear Regression on this short test window."
+        },
+        "actual_vs_predicted": [
+          {
+            "charge_date": "2024-06-02",
+            "split": "train",
+            "actual": 1904.4008,
+            "predicted_lr": 1903.2254,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-03",
+            "split": "train",
+            "actual": 1904.873,
+            "predicted_lr": 1903.948,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-04",
+            "split": "train",
+            "actual": 1904.6739,
+            "predicted_lr": 1904.0593,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-05",
+            "split": "train",
+            "actual": 1904.8918,
+            "predicted_lr": 1904.6502,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-06",
+            "split": "train",
+            "actual": 1904.9617,
+            "predicted_lr": 1905.1328,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-07",
+            "split": "train",
+            "actual": 1904.6419,
+            "predicted_lr": 1905.6426,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-08",
+            "split": "train",
+            "actual": 1904.5909,
+            "predicted_lr": 1906.3756,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-09",
+            "split": "train",
+            "actual": 1904.9202,
+            "predicted_lr": 1920.0257,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-10",
+            "split": "train",
+            "actual": 1935.657,
+            "predicted_lr": 1920.4599,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-11",
+            "split": "train",
+            "actual": 1904.9528,
+            "predicted_lr": 1905.0904,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-12",
+            "split": "train",
+            "actual": 1904.9186,
+            "predicted_lr": 1904.1638,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-13",
+            "split": "train",
+            "actual": 1904.9862,
+            "predicted_lr": 1904.8615,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-14",
+            "split": "train",
+            "actual": 1904.732,
+            "predicted_lr": 1905.5655,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-15",
+            "split": "test",
+            "actual": 1903.5912,
+            "predicted_lr": 1906.2165,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-16",
+            "split": "test",
+            "actual": 1904.9703,
+            "predicted_lr": 1920.4906,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-17",
+            "split": "test",
+            "actual": 1905.0138,
+            "predicted_lr": 1921.2433,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-18",
+            "split": "test",
+            "actual": 1903.0029,
+            "predicted_lr": 1939.4476,
+            "predicted_baseline": 1907.1693
+          },
+          {
+            "charge_date": "2024-06-19",
+            "split": "test",
+            "actual": 1131.6755,
+            "predicted_lr": 1941.178,
+            "predicted_baseline": 1907.1693
+          }
+        ],
+        "forward_7d_projection": [
+          {
+            "charge_date": "2024-06-20",
+            "predicted_cost": -2415.1805,
+            "lower_bound_rmse": -2777.7088,
+            "upper_bound_rmse": -2052.6522
+          },
+          {
+            "charge_date": "2024-06-21",
+            "predicted_cost": -26183.7301,
+            "lower_bound_rmse": -26546.2584,
+            "upper_bound_rmse": -25821.2018
+          },
+          {
+            "charge_date": "2024-06-22",
+            "predicted_cost": -178910.4522,
+            "lower_bound_rmse": -179272.9805,
+            "upper_bound_rmse": -178547.9239
+          },
+          {
+            "charge_date": "2024-06-23",
+            "predicted_cost": -1162471.7951,
+            "lower_bound_rmse": -1162834.3234,
+            "upper_bound_rmse": -1162109.2668
+          },
+          {
+            "charge_date": "2024-06-24",
+            "predicted_cost": -7496267.2621,
+            "lower_bound_rmse": -7496629.7904,
+            "upper_bound_rmse": -7495904.7338
+          },
+          {
+            "charge_date": "2024-06-25",
+            "predicted_cost": -48283455.8402,
+            "lower_bound_rmse": -48283818.3685,
+            "upper_bound_rmse": -48283093.3119
+          },
+          {
+            "charge_date": "2024-06-26",
+            "predicted_cost": -310937224.6572,
+            "lower_bound_rmse": -310937587.1855,
+            "upper_bound_rmse": -310936862.1289
+          }
+        ],
+        "expected_7d_total": -368086928.9174
+      },
+      "companion_gross_usage": {
+        "status": "completed",
+        "target_column": "gross_usage_billed_cost",
+        "usable_observations": 18,
+        "train_window": "2024-06-02 to 2024-06-14 (13 days)",
+        "test_window": "2024-06-15 to 2024-06-19 (5 days)",
+        "coefficients": {
+          "intercept": 11480.634906,
+          "day_index": 1.929797,
+          "day_of_week": -1.231317,
+          "lag_1_cost": 0.091718,
+          "rolling_7d_avg_cost": -4.28114
+        },
+        "evaluation": {
+          "linear_regression": {
+            "mae": 195.4595,
+            "rmse": 412.5038,
+            "mape_pct": 14.48
+          },
+          "historical_average_baseline": {
+            "train_mean": 2214.9524,
+            "mae": 181.1423,
+            "rmse": 400.6272,
+            "mape_pct": 13.67
+          },
+          "lr_outperforms_baseline_mae": false,
+          "lr_outperforms_baseline_rmse": false,
+          "evaluation_summary": "Historical Average baseline matched or outperformed Linear Regression on this short test window."
+        },
+        "actual_vs_predicted": [
+          {
+            "charge_date": "2024-06-02",
+            "split": "train",
+            "actual": 2212.7263,
+            "predicted_lr": 2212.4934,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-03",
+            "split": "train",
+            "actual": 2213.6781,
+            "predicted_lr": 2213.2043,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-04",
+            "split": "train",
+            "actual": 2213.248,
+            "predicted_lr": 2212.6362,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-05",
+            "split": "train",
+            "actual": 2213.6617,
+            "predicted_lr": 2213.0786,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-06",
+            "split": "train",
+            "actual": 2213.5645,
+            "predicted_lr": 2213.3309,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-07",
+            "split": "train",
+            "actual": 2213.1965,
+            "predicted_lr": 2213.767,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-08",
+            "split": "train",
+            "actual": 2212.9111,
+            "predicted_lr": 2214.4758,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-09",
+            "split": "train",
+            "actual": 2213.753,
+            "predicted_lr": 2223.658,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-10",
+            "split": "train",
+            "actual": 2234.0008,
+            "predicted_lr": 2223.8058,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-11",
+            "split": "train",
+            "actual": 2213.5375,
+            "predicted_lr": 2213.9321,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-12",
+            "split": "train",
+            "actual": 2213.4523,
+            "predicted_lr": 2212.5767,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-13",
+            "split": "train",
+            "actual": 2213.7134,
+            "predicted_lr": 2213.3954,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-14",
+            "split": "train",
+            "actual": 2212.9376,
+            "predicted_lr": 2214.0267,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-15",
+            "split": "test",
+            "actual": 2210.9155,
+            "predicted_lr": 2214.8124,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-16",
+            "split": "test",
+            "actual": 2213.573,
+            "predicted_lr": 2225.1651,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-17",
+            "split": "test",
+            "actual": 2213.9632,
+            "predicted_lr": 2226.2174,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-18",
+            "split": "test",
+            "actual": 2211.4587,
+            "predicted_lr": 2239.2065,
+            "predicted_baseline": 2214.9524
+          },
+          {
+            "charge_date": "2024-06-19",
+            "split": "test",
+            "actual": 1319.1401,
+            "predicted_lr": 2240.9467,
+            "predicted_baseline": 2214.9524
+          }
+        ],
+        "forward_7d_projection": [
+          {
+            "charge_date": "2024-06-20",
+            "predicted_cost": -6641.222,
+            "lower_bound_rmse": -7053.7258,
+            "upper_bound_rmse": -6228.7182
+          },
+          {
+            "charge_date": "2024-06-21",
+            "predicted_cost": -92720.0842,
+            "lower_bound_rmse": -93132.588,
+            "upper_bound_rmse": -92307.5804
+          },
+          {
+            "charge_date": "2024-06-22",
+            "predicted_cost": -1012635.5232,
+            "lower_bound_rmse": -1013048.027,
+            "upper_bound_rmse": -1012223.0194
+          },
+          {
+            "charge_date": "2024-06-23",
+            "predicted_cost": -10847141.6222,
+            "lower_bound_rmse": -10847554.126,
+            "upper_bound_rmse": -10846729.1184
+          },
+          {
+            "charge_date": "2024-06-24",
+            "predicted_cost": -115984610.5105,
+            "lower_bound_rmse": -115985023.0143,
+            "upper_bound_rmse": -115984198.0067
+          },
+          {
+            "charge_date": "2024-06-25",
+            "predicted_cost": -1239973506.5512,
+            "lower_bound_rmse": -1239973919.055,
+            "upper_bound_rmse": -1239973094.0474
+          },
+          {
+            "charge_date": "2024-06-26",
+            "predicted_cost": -13256156538.8674,
+            "lower_bound_rmse": -13256156951.3712,
+            "upper_bound_rmse": -13256156126.3636
+          }
+        ],
+        "expected_7d_total": -14624073794.3807
+      },
+      "thirty_day_forecast": {
+        "status": "unsupported",
+        "reason": "Only 19 contiguous daily observations exist in this dataset. A 30-day forward forecast or monthly seasonality model requires multi-month history (>= 60-90 days)."
+      },
+      "limitations": [
+        "Trained on 19 contiguous daily points; no multi-month seasonal cycle is observable.",
+        "Intermittent credit/adjustment days cause negative net daily totals in FOCUS sample data, making MAPE inapplicable on net billed series.",
+        "Does not use application DAU, Premium Users, or deployment telemetry (none available)."
+      ]
+    },
+    "recommendations": {
+      "dataset_scope": "microsoft_ea_demo_account",
+      "recommendation_count": 4,
+      "unavailable_rule_categories": [
+        {
+          "category": "CPU/Memory Idle Rightsizing",
+          "reason": "Requires runtime CPU, memory, and disk IOPS utilization metrics not present in cloud billing exports."
+        }
+      ],
+      "recommendations": [
+        {
+          "id": "REC-ANOMALY-SPIKE",
+          "category": "Unusual Spending Spike",
+          "problem_identified": "Unusual daily spend spike detected on 2024-06-10 ($1935.66 vs historical mean $1865.57).",
+          "affected_resource_or_service": "Microsoft / Microsoft.Fabric",
+          "current_expenditure": 1935.657,
+          "supporting_evidence": "Daily spend ($1935.66) vs historical mean ($1865.57) showed multivariate deviation across cost/resource counts. Day-over-day change: +1.6%. Also outside 1.5x IQR statistical bounds. Largest magnitude contributor: Microsoft / Microsoft.Fabric ($1115.52). Note: Unusual spending indicates statistical deviation, not confirmed fraud or error.",
+          "recommended_action": "Review usage logs and billing line items for Microsoft.Fabric on 2024-06-10 to confirm whether the increase reflects planned scaling or misconfiguration.",
+          "estimated_savings": null,
+          "calculation_methodology": "Isolation Forest + 7-day rolling mean comparison on mart_anomaly_features.",
+          "confidence_level": "Medium (statistical anomaly; requires owner verification)"
+        },
+        {
+          "id": "REC-HIGH-RES-1",
+          "category": "High-Cost Resource Concentration",
+          "problem_identified": "Single resource '/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity' (Microsoft.Fabric) accounts for $20,551.68 (57.98% of attributed resource spend).",
+          "affected_resource_or_service": "/subscriptions/c9965926-e1b7-4bb1-87f0-f0f62ccb9ebb/resourceGroups/Haven/providers/Microsoft.Fabric/capacities/havencapacity",
+          "current_expenditure": 20551.6809,
+          "supporting_evidence": "Provider=Microsoft, Service=Microsoft.Fabric, Environment tag=Untagged.",
+          "recommended_action": "Verify reservation/savings-plan coverage and workload sizing with the resource owner (runtime CPU/RAM telemetry not included in billing data).",
+          "estimated_savings": null,
+          "calculation_methodology": "Resource billed_cost / total attributed resource spend.",
+          "confidence_level": "High (direct billing concentration; optimization potential depends on utilization)"
+        },
+        {
+          "id": "REC-HIGH-RES-2",
+          "category": "High-Cost Resource Concentration",
+          "problem_identified": "Single resource '/subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/servers/ahbtest2/databases/ahbtestfoo' (Azure SQL Database) accounts for $1,196.67 (3.38% of attributed resource spend).",
+          "affected_resource_or_service": "/subscriptions/1CAAA5A3-2B66-438E-8AB4-BCE37D518C5D/resourceGroups/AHBTest/providers/Microsoft.Sql/servers/ahbtest2/databases/ahbtestfoo",
+          "current_expenditure": 1196.6669,
+          "supporting_evidence": "Provider=Microsoft, Service=Azure SQL Database, Environment tag=Untagged.",
+          "recommended_action": "Verify reservation/savings-plan coverage and workload sizing with the resource owner (runtime CPU/RAM telemetry not included in billing data).",
+          "estimated_savings": null,
+          "calculation_methodology": "Resource billed_cost / total attributed resource spend.",
+          "confidence_level": "High (direct billing concentration; optimization potential depends on utilization)"
+        },
+        {
+          "id": "REC-TAGGING-GOV",
+          "category": "Cost Allocation & Tagging Coverage",
+          "problem_identified": "135,272 of 135,272 billing records (100.0%) lack an 'environment' tag (representing $35,445.86 in gross absolute billing volume).",
+          "affected_resource_or_service": "Untagged cloud billing line items",
+          "current_expenditure": 35445.859,
+          "supporting_evidence": "Computed from mart_cloud_spend WHERE environment = 'Untagged'.",
+          "recommended_action": "Enforce mandatory FinOps tagging policies (environment, business_unit, application) to improve chargeback/showback accuracy.",
+          "estimated_savings": null,
+          "calculation_methodology": "untagged_line_items / total_line_items * 100.",
+          "confidence_level": "High (direct metadata audit)"
+        }
+      ]
+    }
+  }
+}

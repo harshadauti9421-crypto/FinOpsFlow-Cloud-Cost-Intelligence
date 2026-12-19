@@ -1,0 +1,58 @@
+{
+  "focus_version": "1.0",
+  "primary_dataset_validation": {
+    "dataset_key": "focus_sample_100k",
+    "note": "Already FOCUS 1.0 formatted upstream; validated for schema and domain conformance.",
+    "row_count": 100000,
+    "is_structurally_valid": true,
+    "flagged_invalid_rows": 1515,
+    "cost_reconciliation": {
+      "billed_cost_sum": 1426.9224,
+      "effective_cost_sum": 914.6,
+      "list_cost_sum": 1450.7245,
+      "contracted_cost_sum": 880.3822,
+      "note": "61,920 rows have EffectiveCost == 0 while BilledCost != 0 in the upstream FOCUS-Sample-Data release; both columns are preserved without alteration."
+    }
+  },
+  "raw_format_normalization_demonstrations": {
+    "azure_ea_demo": {
+      "source_type": "Official Microsoft EA Demo Exports (Actual + Amortized + Reference CSVs)",
+      "row_count": 135272,
+      "is_structurally_valid": true,
+      "cost_reconciliation": {
+        "mapped_row_count": 135272,
+        "mapped_billed_cost_sum": 35445.859,
+        "mapped_effective_cost_sum": 36040.5961,
+        "mapped_list_cost_sum": 35426.9595,
+        "mapped_contracted_cost_sum": 35426.2031,
+        "official_microsoft_focus_row_count": 135272,
+        "official_billed_cost_sum": 35445.859,
+        "official_effective_cost_sum": 36040.5961,
+        "billed_cost_diff": 0.0,
+        "effective_cost_diff": 0.0
+      }
+    },
+    "aws_cur_demo_fixture": {
+      "status": "demonstration_normalized",
+      "is_demonstration_fixture": true,
+      "disclosure": "Small clearly labelled demonstration fixture illustrating raw AWS CUR -> FOCUS 1.0 normalization; excluded from primary analytics totals.",
+      "parquet_path": "demo_aws_cur_fixture_focus_1_0.parquet",
+      "row_count": 8,
+      "column_count": 23,
+      "is_structurally_valid": true,
+      "flagged_invalid_rows": 0,
+      "unsupported_source_columns": [
+        "aws_custom_legacy_tag"
+      ],
+      "unmapped_optional_focus_columns_count": 24,
+      "cost_reconciliation": {
+        "source_row_count": 8,
+        "mapped_row_count": 8,
+        "pre_normalization_unblended_cost_sum": 35.1,
+        "billed_cost_sum": 35.1,
+        "billed_cost_diff": 0.0,
+        "effective_cost_sum": 46.95
+      }
+    }
+  }
+}

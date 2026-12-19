@@ -1,0 +1,196 @@
+{
+  "dataset_key": "demo_aws_cur_fixture",
+  "source_classification": "native_aws_cur",
+  "input_kind": "native_aws_cur",
+  "focus_version": "1.0",
+  "rules_applied": [
+    {
+      "aws_cur_column": "lineItem/UnblendedCost (CUR 1.0) | line_item_unblended_cost (CUR 2.0)",
+      "focus_column": "BilledCost",
+      "rule": "Maps to BilledCost for Usage/Tax/Fee/Credit line items. NEVER blindly map UnblendedCost to EffectiveCost because RI/Savings Plan upfront amortization and EDP/private discounts alter effective cost."
+    },
+    {
+      "aws_cur_column": "reservation/EffectiveCost | savingsPlan/SavingsPlanEffectiveCost",
+      "focus_column": "EffectiveCost",
+      "rule": "Use reservation/EffectiveCost for RI-covered rows and savingsPlan/SavingsPlanEffectiveCost for Savings Plan rows; fall back to net_unblended_cost or unblended_cost ONLY for pure On-Demand usage without amortization."
+    },
+    {
+      "aws_cur_column": "pricing/publicOnDemandCost",
+      "focus_column": "ListCost",
+      "rule": "Maps public on-demand cost (when populated) to ListCost."
+    },
+    {
+      "aws_cur_column": "lineItem/UsageAmount, pricing/unit",
+      "focus_column": "ConsumedQuantity, ConsumedUnit",
+      "rule": "Maps AWS metered usage quantity and unit."
+    },
+    {
+      "aws_cur_column": "lineItem/UsageStartDate, lineItem/UsageEndDate",
+      "focus_column": "ChargePeriodStart, ChargePeriodEnd",
+      "rule": "Maps inclusive start and exclusive end UTC timestamps."
+    },
+    {
+      "aws_cur_column": "lineItem/LineItemType",
+      "focus_column": "ChargeCategory",
+      "rule": "Usage/DiscountedUsage/SavingsPlanCoveredUsage -> Usage; Fee/RIFee/SavingsPlanUpfrontFee -> Purchase; Credit -> Credit; Tax -> Tax; Refund/EdpDiscount -> Adjustment."
+    },
+    {
+      "aws_cur_column": "lineItem/ProductCode, product/servicecode, lineItem/ResourceId",
+      "focus_column": "ServiceName, ResourceId",
+      "rule": "Preserves AWS product code/service name and ARN ResourceId."
+    }
+  ],
+  "mapped_focus_columns": [
+    "Id",
+    "BilledCost",
+    "EffectiveCost",
+    "ListCost",
+    "BillingAccountId",
+    "BillingCurrency",
+    "BillingPeriodStart",
+    "BillingPeriodEnd",
+    "ChargeCategory",
+    "ChargePeriodStart",
+    "ChargePeriodEnd",
+    "ConsumedQuantity",
+    "ConsumedUnit",
+    "InvoiceIssuerName",
+    "ProviderName",
+    "PublisherName",
+    "RegionId",
+    "ResourceId",
+    "ServiceCategory",
+    "ServiceName"
+  ],
+  "unmapped_optional_focus_columns": [
+    "AvailabilityZone",
+    "BillingAccountName",
+    "ChargeClass",
+    "ChargeDescription",
+    "ChargeFrequency",
+    "CommitmentDiscountCategory",
+    "CommitmentDiscountId",
+    "CommitmentDiscountName",
+    "CommitmentDiscountStatus",
+    "CommitmentDiscountType",
+    "ContractedCost",
+    "ContractedUnitPrice",
+    "ListUnitPrice",
+    "PricingCategory",
+    "PricingQuantity",
+    "PricingUnit",
+    "RegionName",
+    "ResourceName",
+    "ResourceType",
+    "SkuId",
+    "SkuPriceId",
+    "SubAccountId",
+    "SubAccountName",
+    "Tags"
+  ],
+  "unsupported_source_columns": [
+    "aws_custom_legacy_tag"
+  ],
+  "cleaning_summary": {
+    "dataset_key": "demo_aws_cur_fixture",
+    "input_rows": 8,
+    "output_rows": 8,
+    "exact_duplicate_rows_detected": 0,
+    "exact_duplicate_rows_removed": 0,
+    "invalid_rows_flagged": 0,
+    "rejected_rows_count": 0,
+    "preserved_negative_cost_rows": 2,
+    "currencies_detected": {
+      "USD": 8
+    },
+    "resource_id_valid_rows": 4,
+    "resource_id_missing_rows": 4,
+    "outlier_line_item_count": 0,
+    "missing_values_summary": {
+      "reservation/EffectiveCost": 7,
+      "savingsPlan/SavingsPlanEffectiveCost": 7,
+      "pricing/unit": 4,
+      "lineItem/ResourceId": 4
+    },
+    "cleaning_seconds": 0.0232,
+    "cleaned_parquet_path": null,
+    "rejected_log_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\reports\\cleaning_report_demo_aws_cur_fixture.json",
+    "steps": [
+      {
+        "step_name": "missing_value_analysis",
+        "description": "Analyzed per-column missing counts without fabricating missing values.",
+        "affected_rows": 22,
+        "details": {
+          "columns_with_nulls": 4
+        }
+      },
+      {
+        "step_name": "duplicate_detection",
+        "description": "Checked full-row exact duplicates across all columns.",
+        "affected_rows": 0,
+        "details": {
+          "removed": 0
+        }
+      },
+      {
+        "step_name": "date_standardization",
+        "description": "Standardized 2 date/timestamp columns.",
+        "affected_rows": 0,
+        "details": {
+          "columns": [
+            "lineItem/UsageStartDate",
+            "lineItem/UsageEndDate"
+          ]
+        }
+      },
+      {
+        "step_name": "numerical_validation_and_negative_preservation",
+        "description": "Validated numeric cost/usage columns; preserved negative credits/adjustments.",
+        "affected_rows": 0,
+        "details": {
+          "cost_columns": [
+            "lineItem/UnblendedCost"
+          ],
+          "preserved_negative_cost_rows": 2
+        }
+      },
+      {
+        "step_name": "currency_validation",
+        "description": "Normalized ISO currency codes and verified currency homogeneity.",
+        "affected_rows": 0,
+        "details": {
+          "currency_column": "lineItem/CurrencyCode",
+          "currencies": {
+            "USD": 8
+          }
+        }
+      },
+      {
+        "step_name": "resource_id_validation",
+        "description": "Verified non-empty ResourceId coverage without inventing missing IDs.",
+        "affected_rows": 4,
+        "details": {
+          "valid_rows": 4,
+          "missing_rows": 4
+        }
+      },
+      {
+        "step_name": "line_item_outlier_investigation",
+        "description": "Flagged line-item cost IQR outliers for audit without deleting records.",
+        "affected_rows": 0,
+        "details": {
+          "cost_column": "lineItem/UnblendedCost"
+        }
+      }
+    ]
+  },
+  "cost_reconciliation": {
+    "source_row_count": 8,
+    "mapped_row_count": 8,
+    "pre_normalization_unblended_cost_sum": 35.1,
+    "billed_cost_sum": 35.1,
+    "billed_cost_diff": 0.0,
+    "effective_cost_sum": 46.95
+  },
+  "limitations": []
+}

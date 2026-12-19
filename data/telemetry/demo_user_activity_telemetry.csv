@@ -1,0 +1,317 @@
+dataset_scope,ActivityDate,UserType,ActiveUsers,TotalAPICalls,StorageUsageGB,ComputeUsage,Environment,Region,is_demonstration_data,data_classification
+focus_sandbox_multi_cloud_anonymized,2024-09-01,premium,197,26926,494.98,176.71,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-01,free,663,20020,255.18,121.04,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-01,premium,153,22164,347.62,136.78,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-01,free,454,18664,205.8,91.96,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-01,premium,79,10912,193.97,63.36,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-01,free,222,9216,99.35,39.14,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-01,premium,61,9442,144.99,50.54,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-01,free,140,5123,66.73,26.22,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-02,premium,257,38151,699.36,213.23,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-02,free,724,26029,296.34,139.24,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-02,premium,184,26512,418.41,148.81,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-02,free,477,19367,232.38,91.04,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-02,premium,103,15126,249.0,88.68,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-02,free,302,12529,139.28,58.46,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-02,premium,75,11048,187.1,58.29,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-02,free,135,4957,57.57,22.58,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-03,premium,235,36885,533.48,211.13,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-03,free,723,22607,313.24,132.49,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-03,premium,174,26220,438.31,144.87,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-03,free,512,18509,252.36,90.2,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-03,premium,112,15225,253.35,97.98,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-03,free,304,11725,147.3,52.12,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-03,premium,62,9300,145.92,54.12,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-03,free,209,7389,90.26,36.02,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-04,premium,267,39755,622.0,227.12,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-04,free,778,31060,367.47,150.39,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-04,premium,157,22233,374.92,120.2,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-04,free,496,15977,190.4,79.39,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-04,premium,85,11709,199.18,77.77,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-04,free,308,11265,149.96,49.69,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-04,premium,72,9893,169.14,64.23,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-04,free,160,4975,75.48,29.56,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-05,premium,257,34292,619.58,211.65,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-05,free,726,28264,327.49,153.94,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-05,premium,154,21069,373.74,132.59,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-05,free,521,22631,256.2,97.5,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-05,premium,99,13413,228.1,79.56,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-05,free,232,8454,88.43,44.71,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-05,premium,53,7061,119.13,45.88,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-05,free,137,5665,75.33,32.64,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-06,premium,252,34545,524.21,217.57,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-06,free,799,27764,342.96,134.04,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-06,premium,162,24872,392.62,136.42,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-06,free,462,15642,169.21,78.67,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-06,premium,75,11043,199.89,64.24,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-06,free,248,10399,105.41,38.76,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-06,premium,51,7099,138.68,41.26,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-06,free,138,5707,55.87,27.41,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-07,premium,221,31768,529.05,180.61,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-07,free,617,24547,263.61,95.94,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-07,premium,164,24006,432.45,140.71,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-07,free,474,17787,220.07,97.7,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-07,premium,56,7936,143.69,48.8,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-07,free,254,11212,116.63,39.5,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-07,premium,71,11233,188.76,59.71,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-07,free,129,4704,67.48,20.36,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-08,premium,206,30930,482.21,175.05,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-08,free,619,23117,289.0,128.84,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-08,premium,135,20270,282.48,114.42,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-08,free,392,13574,152.51,63.68,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-08,premium,93,14166,204.7,79.19,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-08,free,256,9232,111.01,51.21,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-08,premium,52,8096,123.59,42.39,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-08,free,169,6271,78.1,31.02,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-09,premium,270,39345,657.24,263.49,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-09,free,720,32765,293.28,125.46,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-09,premium,168,23566,411.15,152.93,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-09,free,504,17682,210.32,69.08,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-09,premium,84,11466,194.93,67.72,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-09,free,272,10233,98.49,40.98,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-09,premium,63,8486,140.84,59.34,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-09,free,158,7840,61.84,27.28,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-10,premium,249,39549,560.74,208.6,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-10,free,723,29722,341.07,124.7,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-10,premium,174,23316,411.38,145.58,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-10,free,474,18452,200.14,89.79,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-10,premium,92,13454,225.65,78.44,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-10,free,286,10868,118.38,53.29,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-10,premium,62,10386,168.27,57.58,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-10,free,152,6011,62.6,23.98,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-11,premium,238,35010,588.34,181.54,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-11,free,789,32909,372.98,124.5,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-11,premium,163,23979,392.48,136.17,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-11,free,536,20146,234.45,98.12,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-11,premium,111,13816,262.46,95.33,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-11,free,304,11912,131.15,44.04,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-11,premium,48,7623,104.16,42.87,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-11,free,174,6383,77.77,27.66,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-12,premium,244,37918,606.93,228.53,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-12,free,738,31520,348.3,158.58,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-12,premium,171,25928,402.79,145.92,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-12,free,521,18345,260.23,81.5,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-12,premium,95,13630,244.69,84.32,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-12,free,288,13041,140.12,42.79,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-12,premium,72,9765,167.2,66.64,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-12,free,148,6001,61.43,23.64,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-13,premium,237,32058,544.94,205.15,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-13,free,734,31284,352.64,98.48,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-13,premium,179,26058,440.71,166.62,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-13,free,509,15141,214.01,97.64,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-13,premium,103,16151,252.89,91.91,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-13,free,234,8358,114.82,47.12,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-13,premium,72,10575,175.72,58.09,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-13,free,220,8230,97.32,41.29,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-14,premium,197,26897,469.11,182.04,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-14,free,678,23747,277.23,124.78,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-14,premium,149,21619,387.3,133.03,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-14,free,425,17581,203.02,96.29,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-14,premium,93,11994,245.58,76.92,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-14,free,240,9224,123.71,35.51,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-14,premium,49,6477,111.76,42.73,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-14,free,135,5413,62.61,20.49,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-15,premium,210,36022,489.14,215.45,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-15,free,684,32591,312.53,155.68,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-15,premium,152,26652,348.73,151.09,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-15,free,465,21217,228.33,95.1,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-15,premium,68,11490,162.0,71.02,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-15,free,242,8922,93.21,44.23,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-15,premium,43,7124,108.03,42.52,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-15,free,187,8533,94.33,44.68,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-16,premium,253,41731,658.57,254.92,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-16,free,713,29583,299.66,130.33,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-16,premium,152,25572,383.12,165.53,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-16,free,478,18791,224.49,91.58,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-16,premium,70,11904,148.78,73.46,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-16,free,226,9587,95.67,43.17,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-16,premium,66,11519,156.53,67.28,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-16,free,178,8239,91.85,36.59,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-17,premium,251,45089,589.92,265.74,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-17,free,764,35429,338.79,167.6,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-17,premium,189,35478,455.57,191.08,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-17,free,505,24818,205.9,110.63,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-17,premium,87,15104,197.92,80.35,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-17,free,282,10307,111.14,57.31,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-17,premium,53,9890,135.99,50.61,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-17,free,174,8044,74.76,35.97,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-18,premium,259,45598,608.42,273.55,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-18,free,771,31050,347.19,203.82,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-18,premium,191,34870,461.02,197.12,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-18,free,508,22663,224.27,99.98,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-18,premium,80,13143,199.99,84.58,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-18,free,252,11669,109.79,55.81,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-18,premium,61,10894,129.64,60.16,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-18,free,151,5568,56.66,36.19,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-19,premium,264,43651,574.1,225.66,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-19,free,724,30890,413.42,160.07,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-19,premium,168,29370,363.86,166.01,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-19,free,489,22121,217.94,111.6,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-19,premium,102,17998,234.27,106.88,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-19,free,272,13969,109.21,52.94,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-19,premium,75,12718,195.79,73.57,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-19,free,229,11601,104.56,49.82,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-20,premium,254,42724,573.74,249.07,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-20,free,754,35174,280.27,169.76,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-20,premium,158,28485,322.46,152.26,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-20,free,506,19276,206.8,109.98,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-20,premium,93,15724,220.98,94.22,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-20,free,284,11589,137.84,64.09,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-20,premium,81,14220,198.0,89.49,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-20,free,215,9566,93.45,42.43,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-21,premium,199,32068,451.07,198.89,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-21,free,670,30939,303.21,132.05,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-21,premium,123,21773,292.25,119.35,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-21,free,412,19378,189.27,75.58,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-21,premium,80,13856,181.2,81.0,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-21,free,180,7024,93.03,42.72,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-21,premium,73,12703,148.81,69.0,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-21,free,179,7816,70.95,40.58,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-22,premium,215,34763,488.99,218.18,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-22,free,659,33796,256.27,143.25,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-22,premium,158,24946,348.84,155.13,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-22,free,449,19198,220.29,97.54,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-22,premium,69,12090,159.62,73.6,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-22,free,272,11514,113.74,60.72,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-22,premium,50,8734,107.36,51.5,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-22,free,185,7530,85.43,34.03,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-23,premium,262,43138,578.39,272.14,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-23,free,783,35867,328.31,189.03,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-23,premium,160,27417,390.45,155.52,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-23,free,541,25278,229.02,110.45,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-23,premium,96,15626,195.66,104.02,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-23,free,286,15741,122.9,49.67,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-23,premium,60,10129,142.29,56.84,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-23,free,172,8111,81.91,31.39,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-24,premium,252,47255,611.3,248.51,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-24,free,786,34798,377.88,139.74,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-24,premium,152,25532,406.93,151.13,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-24,free,497,25601,196.22,111.4,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-24,premium,93,15266,225.67,98.92,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-24,free,224,9754,81.85,47.5,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-24,premium,62,10438,148.04,56.9,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-24,free,186,7138,88.18,37.56,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-25,premium,276,48957,673.68,266.98,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-25,free,780,30867,383.6,171.12,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-25,premium,164,28566,403.94,167.67,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-25,free,543,23986,266.53,122.12,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-25,premium,110,18362,256.82,107.69,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-25,free,316,15169,165.87,64.22,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-25,premium,54,9375,127.61,56.73,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-25,free,225,8062,91.95,44.27,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-26,premium,236,38560,534.0,234.33,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-26,free,733,36131,320.87,140.58,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-26,premium,177,31770,398.89,169.47,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-26,free,496,23349,217.71,111.77,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-26,premium,76,13430,170.6,76.18,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-26,free,222,9767,86.4,40.21,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-26,premium,58,9761,130.31,57.9,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-26,free,175,8637,58.79,31.93,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-27,premium,271,49536,661.89,282.21,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-27,free,774,31176,304.97,171.33,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-27,premium,158,27727,374.75,160.67,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-27,free,474,21554,231.73,108.33,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-27,premium,76,11637,193.82,80.74,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-27,free,232,9456,82.83,49.74,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-27,premium,53,9830,131.3,52.17,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-27,free,216,8914,97.32,44.59,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-28,premium,217,40685,578.91,229.98,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-28,free,633,26052,311.91,142.55,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-28,premium,127,22999,316.9,132.08,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-28,free,437,20708,204.1,77.23,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-28,premium,72,11999,158.98,78.27,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-28,free,182,9420,94.27,39.59,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-28,premium,37,6334,89.93,35.09,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-28,free,163,7568,73.84,30.37,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-29,premium,205,34945,547.28,214.78,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-29,free,590,26483,272.84,125.84,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-29,premium,140,22742,332.83,135.2,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-29,free,430,17131,204.49,94.7,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-29,premium,97,16501,247.29,102.43,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-29,free,260,12725,117.51,50.83,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-29,premium,38,6607,93.36,40.56,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-29,free,159,7829,70.5,29.82,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-30,premium,240,41481,568.73,233.79,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-30,free,749,34343,318.18,149.68,prod,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-30,premium,183,30723,445.9,186.05,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-30,free,544,21914,231.71,131.19,prod,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-30,premium,109,18927,242.6,97.79,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-30,free,304,11367,137.24,64.76,dev,US East (N. Virginia),True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-30,premium,58,10487,115.95,59.32,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+focus_sandbox_multi_cloud_anonymized,2024-09-30,free,184,9400,72.42,37.68,dev,West US 2,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-01,premium,224,30877,526.64,206.39,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-01,free,672,30475,291.11,146.56,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-01,premium,165,26240,393.69,141.33,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-01,free,415,16377,252.71,81.77,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-02,premium,210,32078,492.6,173.36,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-02,free,628,26146,283.58,116.54,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-02,premium,156,23040,384.34,117.49,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-02,free,392,15941,157.15,59.25,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-03,premium,254,37001,583.18,226.45,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-03,free,781,25485,335.56,131.44,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-03,premium,169,24882,380.05,149.77,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-03,free,484,18514,172.01,68.16,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-04,premium,244,34949,581.81,207.06,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-04,free,733,28515,364.58,115.65,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-04,premium,165,22482,403.15,150.52,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-04,free,550,19951,178.7,80.26,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-05,premium,265,37243,619.77,225.76,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-05,free,768,28226,385.89,127.86,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-05,premium,172,25599,373.18,149.55,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-05,free,529,20319,234.15,112.02,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-06,premium,259,41824,612.84,203.61,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-06,free,799,30585,316.55,131.81,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-06,premium,177,26452,408.28,159.19,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-06,free,499,21272,260.39,95.1,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-07,premium,264,34308,621.01,212.96,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-07,free,733,28204,308.91,129.5,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-07,premium,162,23270,398.86,135.82,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-07,free,506,19381,227.85,95.62,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-08,premium,197,31161,481.95,173.26,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-08,free,635,21207,282.96,126.24,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-08,premium,139,20390,352.08,121.56,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-08,free,391,16735,181.61,67.6,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-09,premium,222,26985,545.55,148.2,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-09,free,607,18881,286.86,115.06,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-09,premium,152,21174,396.05,125.52,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-09,free,412,19352,185.36,77.52,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-10,premium,269,46308,605.16,268.33,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-10,free,730,32629,278.69,151.32,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-10,premium,187,33379,449.77,184.92,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-10,free,465,20653,214.44,104.5,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-11,premium,261,42482,669.65,256.4,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-11,free,740,28988,349.42,164.03,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-11,premium,172,29745,431.78,175.74,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-11,free,492,23305,186.85,107.76,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-12,premium,266,46799,626.33,260.38,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-12,free,781,37740,409.22,193.91,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-12,premium,181,30810,443.98,188.48,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-12,free,530,24022,241.97,121.3,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-13,premium,242,39994,565.75,250.4,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-13,free,771,34581,360.07,174.09,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-13,premium,155,27458,380.81,145.9,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-13,free,522,26418,221.83,93.59,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-14,premium,266,43340,640.48,263.16,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-14,free,733,31880,352.56,160.67,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-14,premium,189,32958,471.07,169.65,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-14,free,546,23687,186.18,116.36,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-15,premium,207,37149,533.68,209.72,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-15,free,649,27802,307.79,131.0,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-15,premium,153,27385,354.4,159.62,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-15,free,463,22015,186.25,107.36,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-16,premium,224,38509,511.99,215.05,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-16,free,636,27150,303.45,122.93,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-16,premium,163,26270,386.21,164.38,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-16,free,472,25781,179.9,114.15,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-17,premium,260,45341,628.62,266.56,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-17,free,771,34098,403.0,156.72,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-17,premium,162,26883,387.34,153.8,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-17,free,541,25243,282.54,114.07,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-18,premium,264,42816,624.52,243.77,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-18,free,783,32251,361.23,186.96,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-18,premium,167,27790,436.75,169.54,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-18,free,518,22914,244.3,110.66,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-19,premium,254,42630,556.33,235.16,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-19,free,794,37678,346.32,159.18,Untagged,East US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-19,premium,160,28394,388.33,155.23,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY
+microsoft_ea_demo_account,2024-06-19,free,507,25221,268.18,112.7,Untagged,West US,True,DEMONSTRATION_SYNTHETIC_TELEMETRY

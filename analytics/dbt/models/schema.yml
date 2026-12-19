@@ -1,0 +1,336 @@
+version: 2
+
+models:
+  - name: stg_focus_billing
+    description: "Staging view over focus_sample_100k.parquet (FOCUS 1.0 anonymized multi-cloud sample)."
+    columns:
+      - name: record_id
+        tests:
+          - not_null
+          - unique
+      - name: charge_category
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["Usage", "Purchase", "Credit", "Adjustment", "Tax", "Other"]
+
+  - name: stg_cloud_billing
+    description: "Staging view over azure_ea_focus_1_0.parquet (Microsoft EA demo account mapped to FOCUS 1.0)."
+    columns:
+      - name: record_id
+        tests:
+          - not_null
+          - unique
+      - name: provider_name
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["Microsoft"]
+
+  - name: stg_resource_metadata
+    description: "Deduplicated Microsoft FinOps Toolkit ResourceTypes reference table."
+    columns:
+      - name: resource_type
+        tests:
+          - not_null
+          - unique
+
+  - name: int_unified_cloud_cost
+    description: "Scope-partitioned union of normalized FOCUS 1.0 datasets."
+    columns:
+      - name: row_surrogate_key
+        tests:
+          - not_null
+          - unique
+      - name: dataset_scope
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["focus_sandbox_multi_cloud_anonymized", "microsoft_ea_demo_account"]
+      - name: billed_cost
+        tests:
+          - not_null
+      - name: effective_cost
+        tests:
+          - not_null
+
+  - name: int_daily_cost_summary
+    description: "Daily expenditure summary per dataset_scope and charge_date."
+    columns:
+      - name: dataset_scope
+        tests:
+          - not_null
+      - name: charge_date
+        tests:
+          - not_null
+      - name: total_billed_cost
+        tests:
+          - not_null
+
+  - name: mart_cloud_spend
+    description: "Multi-dimensional spend mart powering Executive Overview and Cost Explorer."
+    columns:
+      - name: dataset_scope
+        tests:
+          - not_null
+      - name: billed_cost
+        tests:
+          - not_null
+      - name: effective_cost
+        tests:
+          - not_null
+
+  - name: mart_resource_spend
+    description: "Resource-level spend mart preserving unattributed rows explicitly."
+    columns:
+      - name: resource_id
+        tests:
+          - not_null
+      - name: dataset_scope
+        tests:
+          - not_null
+
+  - name: mart_unit_economics
+    description: "Unit economics mart grouped strictly by matching ConsumedUnit."
+    columns:
+      - name: consumed_unit
+        tests:
+          - not_null
+      - name: dataset_scope
+        tests:
+          - not_null
+
+  - name: mart_anomaly_features
+    description: "Contiguous daily feature table for Isolation Forest anomaly detection."
+    columns:
+      - name: charge_date
+        tests:
+          - not_null
+      - name: total_billed_cost
+        tests:
+          - not_null
+
+  - name: mart_cost_forecasting
+    description: "Chronological lag feature table for Linear Regression cost forecasting."
+    columns:
+      - name: charge_date
+        tests:
+          - not_null
+      - name: day_index
+        tests:
+          - not_null
+
+  - name: stg_user_telemetry
+    description: "Staging view over clearly labelled demonstration user activity telemetry."
+    columns:
+      - name: dataset_scope
+        tests:
+          - not_null
+      - name: activity_date
+        tests:
+          - not_null
+      - name: is_demonstration_data
+        tests:
+          - accepted_values:
+              arguments:
+                values: [true]
+
+  - name: fact_cloud_cost
+    description: "Normalized FOCUS 1.0 line-item fact table."
+    columns:
+      - name: row_surrogate_key
+        tests:
+          - not_null
+          - unique
+      - name: dataset_scope
+        tests:
+          - not_null
+      - name: billed_cost
+        tests:
+          - not_null
+
+  - name: fact_user_telemetry
+    description: "Demonstration user activity telemetry fact table."
+    columns:
+      - name: telemetry_key
+        tests:
+          - not_null
+          - unique
+
+  - name: dim_cloud_provider
+    description: "Cloud provider dimension."
+    columns:
+      - name: provider_name
+        tests:
+          - not_null
+
+  - name: dim_date
+    description: "Calendar date dimension."
+    columns:
+      - name: date_key
+        tests:
+          - not_null
+
+  - name: dim_resource
+    description: "Resource ownership dimension."
+    columns:
+      - name: resource_id
+        tests:
+          - not_null
+
+  - name: daily_cloud_cost
+    description: "Daily cloud cost mart."
+    columns:
+      - name: charge_date
+        tests:
+          - not_null
+
+  - name: monthly_cloud_cost
+    description: "Monthly cloud cost mart by provider."
+    columns:
+      - name: billing_month
+        tests:
+          - not_null
+
+  - name: service_cost_analysis
+    description: "Service-level cost analysis mart."
+    columns:
+      - name: service_name
+        tests:
+          - not_null
+
+  - name: cost_allocation
+    description: "Reconciled cost allocation mart across BU, cost center, environment, and ownership."
+    columns:
+      - name: dataset_scope
+        tests:
+          - not_null
+      - name: billed_cost
+        tests:
+          - not_null
+
+  - name: unit_economics
+    description: "Daily unit economics mart combining daily cloud cost with demo telemetry."
+    columns:
+      - name: dataset_scope
+        tests:
+          - not_null
+      - name: charge_date
+        tests:
+          - not_null
+      - name: total_billed_cost
+        tests:
+          - not_null
+
+  - name: stg_focus_aws
+    description: "AWS-filtered staging view over FOCUS 1.0 billing records."
+    columns:
+      - name: record_id
+        tests:
+          - not_null
+          - unique
+      - name: provider_name
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["AWS"]
+
+  - name: stg_focus_azure
+    description: "Microsoft Azure-filtered staging view over FOCUS 1.0 billing records."
+    columns:
+      - name: record_id
+        tests:
+          - not_null
+          - unique
+      - name: provider_name
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["Microsoft"]
+
+  - name: int_cloud_cost
+    description: "Intermediate AWS and Microsoft Azure MVP cloud cost table."
+    columns:
+      - name: row_surrogate_key
+        tests:
+          - not_null
+          - unique
+      - name: provider_name
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["AWS", "Microsoft"]
+
+  - name: int_resource_cost
+    description: "Intermediate resource-level cost aggregation."
+    columns:
+      - name: resource_id
+        tests:
+          - not_null
+      - name: billed_cost
+        tests:
+          - not_null
+
+  - name: int_daily_usage
+    description: "Intermediate daily usage summary grouped by matching ConsumedUnit."
+    columns:
+      - name: consumed_unit
+        tests:
+          - not_null
+      - name: charge_date
+        tests:
+          - not_null
+
+  - name: mart_daily_cloud_cost
+    description: "Canonical daily cloud cost mart."
+    columns:
+      - name: charge_date
+        tests:
+          - not_null
+
+  - name: mart_monthly_cloud_cost
+    description: "Canonical monthly cloud cost mart."
+    columns:
+      - name: billing_month
+        tests:
+          - not_null
+
+  - name: mart_provider_cost
+    description: "Provider-level cost mart separated by dataset_scope and billing_currency."
+    columns:
+      - name: provider_name
+        tests:
+          - not_null
+      - name: total_billed_cost
+        tests:
+          - not_null
+
+  - name: mart_service_cost
+    description: "Canonical service-level cost mart."
+    columns:
+      - name: service_name
+        tests:
+          - not_null
+
+  - name: mart_resource_cost
+    description: "Canonical resource-level cost mart."
+    columns:
+      - name: resource_id
+        tests:
+          - not_null
+
+  - name: mart_anomaly_results
+    description: "Statistical daily anomaly detection mart."
+    columns:
+      - name: dataset_scope
+        tests:
+          - not_null
+      - name: charge_date
+        tests:
+          - not_null
+      - name: actual_cost
+        tests:
+          - not_null

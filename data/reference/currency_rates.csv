@@ -1,0 +1,6 @@
+currency_code,currency_symbol,rate_from_usd,rate_date,source_note
+USD,$,1.0,2024-09-30,Base billing currency (no conversion)
+INR,₹,84.50,2024-09-30,Reference FX rate for display conversion only
+EUR,€,0.92,2024-09-30,Reference FX rate for display conversion only
+GBP,£,0.79,2024-09-30,Reference FX rate for display conversion only
+JPY,¥,152.00,2024-09-30,Reference FX rate for display conversion only

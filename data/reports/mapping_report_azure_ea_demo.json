@@ -1,0 +1,70 @@
+{
+  "dataset_key": "azure_ea_demo",
+  "source_classification": "ea_demo_account_sample",
+  "input_kind": "native_azure_ea_combined",
+  "focus_version": "1.0",
+  "rules_applied": [
+    {
+      "source_column": "CostInBillingCurrency (EA-Cost-Actual.csv)",
+      "target_column": "BilledCost",
+      "rule": "Actual invoiced cost; 0.0 for Amortized-only UnusedSavingsPlan rows."
+    },
+    {
+      "source_column": "CostInBillingCurrency (EA-Cost-Amortized.csv)",
+      "target_column": "EffectiveCost",
+      "rule": "Amortized cost including reservation/savings-plan amortization; 0.0 for Actual-only Purchase rows."
+    },
+    {
+      "source_column": "PayGPrice * Quantity",
+      "target_column": "ListCost",
+      "rule": "Public list cost derived from PayGPrice and PricingQuantity when available (0.0 for Purchase/Unused rows without list rate)."
+    },
+    {
+      "source_column": "UnitPrice * Quantity",
+      "target_column": "ContractedCost",
+      "rule": "Contracted EA cost derived from UnitPrice and PricingQuantity."
+    },
+    {
+      "source_column": "Quantity, UnitOfMeasure + PricingUnits.csv",
+      "target_column": "PricingQuantity, PricingUnit, ConsumedQuantity, ConsumedUnit",
+      "rule": "Join UnitOfMeasure to PricingUnits.csv (AccountTypes contains EA) -> DistinctUnits; ConsumedQuantity = Quantity * PricingBlockSize."
+    },
+    {
+      "source_column": "Date, BillingPeriodStartDate, BillingPeriodEndDate",
+      "target_column": "ChargePeriodStart, ChargePeriodEnd, BillingPeriodStart, BillingPeriodEnd",
+      "rule": "Convert Azure daily Date to 24h [start, start+1d) window and billing period boundaries."
+    },
+    {
+      "source_column": "ResourceLocation + Regions.csv",
+      "target_column": "RegionId, RegionName",
+      "rule": "Lowercase ResourceLocation joined against Regions.csv OriginalValue."
+    },
+    {
+      "source_column": "ConsumedService, ResourceId + Services.csv",
+      "target_column": "ServiceName, ServiceCategory, PublisherName",
+      "rule": "Extract ARM resource type from ResourceId (/providers/<ns>/<type>) and join Services.csv; fallback to MeterCategory/ServiceFamily."
+    },
+    {
+      "source_column": "ChargeType, PricingModel",
+      "target_column": "ChargeCategory, PricingCategory, CommitmentDiscountStatus",
+      "rule": "Usage/UnusedSavingsPlan -> ChargeCategory='Usage'; Purchase -> 'Purchase'; OnDemand/Spot -> 'Standard'; Reservation/SavingsPlan -> 'Committed'."
+    }
+  ],
+  "cost_reconciliation": {
+    "mapped_row_count": 135272,
+    "mapped_billed_cost_sum": 35445.859,
+    "mapped_effective_cost_sum": 36040.5961,
+    "mapped_list_cost_sum": 35426.9595,
+    "mapped_contracted_cost_sum": 35426.2031,
+    "official_microsoft_focus_row_count": 135272,
+    "official_billed_cost_sum": 35445.859,
+    "official_effective_cost_sum": 36040.5961,
+    "billed_cost_diff": 0.0,
+    "effective_cost_diff": 0.0
+  },
+  "limitations": [
+    "Derived from Microsoft Enterprise Agreement (EA) demo account exports, not production billing.",
+    "ListCost and ContractedCost are computed from PayGPrice*Quantity and UnitPrice*Quantity; rounding/credit nuances on 0-cost rows can differ slightly from Microsoft internal export rounding.",
+    "Covers 19 contiguous days (2024-06-01 to 2024-06-19)."
+  ]
+}

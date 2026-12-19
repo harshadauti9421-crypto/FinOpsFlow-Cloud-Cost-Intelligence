@@ -1,0 +1,62 @@
+{
+  "dataset_key": "focus_sample_100k",
+  "source_classification": "anonymized_real_world_sample",
+  "input_kind": "standardized_focus_1_0",
+  "focus_version": "1.0",
+  "rules_applied": [
+    {
+      "source_column": "*",
+      "target_column": "*",
+      "rule": "Preserve all 44 native FOCUS 1.0 columns without altering financial values."
+    },
+    {
+      "source_column": "ChargeCategory",
+      "target_column": "ChargeCategory",
+      "rule": "Normalize casing (e.g., 'usage' -> 'Usage') while logging raw vs canonical counts."
+    },
+    {
+      "source_column": "BillingPeriodStart, BillingPeriodEnd, ChargePeriodStart, ChargePeriodEnd",
+      "target_column": "datetime64[ns]",
+      "rule": "Parse ISO timestamps cleanly to Arrow-compatible datetime64[ns]."
+    },
+    {
+      "source_column": "BilledCost, EffectiveCost, ListCost, ContractedCost, ConsumedQuantity, PricingQuantity",
+      "target_column": "float64",
+      "rule": "Cast numeric cost and quantity columns to float64 without inventing missing values."
+    },
+    {
+      "source_column": "Tags",
+      "target_column": "tag_application, tag_environment, tag_business_unit, tag_cost_center",
+      "rule": "Extract common JSON tag keys into nullable helper columns; keep raw Tags intact."
+    }
+  ],
+  "transformations_recorded": {
+    "charge_category_case_normalized_rows": 2,
+    "raw_charge_category_counts": {
+      "Usage": 99451,
+      "Credit": 282,
+      "Adjustment": 256,
+      "Tax": 6,
+      "Purchase": 3,
+      "usage": 2
+    },
+    "extracted_tag_columns": [
+      "tag_application",
+      "tag_environment",
+      "tag_business_unit",
+      "tag_cost_center"
+    ]
+  },
+  "cost_reconciliation": {
+    "billed_cost_sum": 1426.9224,
+    "effective_cost_sum": 914.6,
+    "list_cost_sum": 1450.7245,
+    "contracted_cost_sum": 880.3822,
+    "note": "61,920 rows have EffectiveCost == 0 while BilledCost != 0 in the upstream FOCUS-Sample-Data release; both columns are preserved without alteration."
+  },
+  "limitations": [
+    "Input is already normalized to FOCUS 1.0; native raw provider fields are not present.",
+    "CommitmentDiscount* columns are populated on ~0.24% of rows (243/100,000).",
+    "ChargeClass is 100% null in this sample."
+  ]
+}

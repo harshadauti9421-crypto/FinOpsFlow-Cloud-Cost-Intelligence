@@ -1,0 +1,72 @@
+{
+  "generated_at_utc": "2026-12-14T17:20:20.545933+00:00",
+  "provenance": {
+    "dataset_key": "ref_regions",
+    "display_name": "Microsoft FinOps Toolkit Regions Reference",
+    "publisher": "Microsoft Corporation (FinOps Toolkit v15)",
+    "source_url": "https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/open-data",
+    "license": "MIT",
+    "classification": "supplementary_reference_data",
+    "input_kind": "reference_lookup",
+    "organization_scope": "reference_metadata",
+    "focus_version": null,
+    "file_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\raw\\microsoft_toolkit\\reference\\Regions.csv",
+    "file_size_bytes": 18189,
+    "sha256": "2360a41289f3ddfc8c6ad32125ca17cb5dcf0db66ede561a902bb70b25eb94f4",
+    "compression": null,
+    "notes": "Maps raw Azure ResourceLocation variants to canonical RegionId and RegionName."
+  },
+  "performance": {
+    "ingestion_seconds": 0.0041,
+    "dataframe_memory_mb": 0.086
+  },
+  "shape": {
+    "row_count": 500,
+    "column_count": 3,
+    "columns": [
+      "OriginalValue",
+      "RegionId",
+      "RegionName"
+    ],
+    "dtypes": {
+      "OriginalValue": "object",
+      "RegionId": "object",
+      "RegionName": "object"
+    }
+  },
+  "integrity": {
+    "validation_passed": true,
+    "missing_required_columns": [],
+    "validation_issues": [],
+    "full_row_duplicates": 0,
+    "primary_key_columns": [
+      "OriginalValue"
+    ],
+    "primary_key_duplicates": 0,
+    "null_counts": {
+      "OriginalValue": 0,
+      "RegionId": 0,
+      "RegionName": 0
+    },
+    "null_percentages": {
+      "OriginalValue": 0.0,
+      "RegionId": 0.0,
+      "RegionName": 0.0
+    }
+  },
+  "coverage": {
+    "dates": {},
+    "providers": {},
+    "currencies": {},
+    "charge_categories": {},
+    "top_units": {},
+    "top_services": {},
+    "resource_id_coverage": null,
+    "tag_keys_top": {}
+  },
+  "numeric_summary": {
+    "costs": {},
+    "usage": {}
+  },
+  "limitations": []
+}

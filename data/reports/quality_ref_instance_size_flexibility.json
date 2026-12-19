@@ -1,0 +1,72 @@
+{
+  "generated_at_utc": "2026-12-14T17:20:20.889018+00:00",
+  "provenance": {
+    "dataset_key": "ref_instance_size_flexibility",
+    "display_name": "Microsoft FinOps Toolkit InstanceSizeFlexibility Reference",
+    "publisher": "Microsoft Corporation (FinOps Toolkit v15)",
+    "source_url": "https://learn.microsoft.com/en-us/cloud-computing/finops/toolkit/open-data",
+    "license": "MIT",
+    "classification": "supplementary_reference_data",
+    "input_kind": "reference_lookup",
+    "organization_scope": "reference_metadata",
+    "focus_version": null,
+    "file_path": "C:\\Users\\DELL\\Desktop\\FinOpsFlow\\data\\raw\\microsoft_toolkit\\reference\\InstanceSizeFlexibility.csv",
+    "file_size_bytes": 79150,
+    "sha256": "d2aed3f0e3851cccc353d7a5af097fd7a07b0079c47c021f440e1c59c7449738",
+    "compression": null,
+    "notes": "Maps Azure ARM SKU names to InstanceSizeFlexibilityGroup and normalization Ratio."
+  },
+  "performance": {
+    "ingestion_seconds": 0.0093,
+    "dataframe_memory_mb": 0.2
+  },
+  "shape": {
+    "row_count": 1386,
+    "column_count": 3,
+    "columns": [
+      "InstanceSizeFlexibilityGroup",
+      "ArmSkuName",
+      "Ratio"
+    ],
+    "dtypes": {
+      "InstanceSizeFlexibilityGroup": "object",
+      "ArmSkuName": "object",
+      "Ratio": "float64"
+    }
+  },
+  "integrity": {
+    "validation_passed": true,
+    "missing_required_columns": [],
+    "validation_issues": [],
+    "full_row_duplicates": 0,
+    "primary_key_columns": [
+      "ArmSkuName"
+    ],
+    "primary_key_duplicates": 0,
+    "null_counts": {
+      "InstanceSizeFlexibilityGroup": 0,
+      "ArmSkuName": 0,
+      "Ratio": 0
+    },
+    "null_percentages": {
+      "InstanceSizeFlexibilityGroup": 0.0,
+      "ArmSkuName": 0.0,
+      "Ratio": 0.0
+    }
+  },
+  "coverage": {
+    "dates": {},
+    "providers": {},
+    "currencies": {},
+    "charge_categories": {},
+    "top_units": {},
+    "top_services": {},
+    "resource_id_coverage": null,
+    "tag_keys_top": {}
+  },
+  "numeric_summary": {
+    "costs": {},
+    "usage": {}
+  },
+  "limitations": []
+}

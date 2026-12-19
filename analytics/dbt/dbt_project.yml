@@ -1,0 +1,35 @@
+name: "finopsflow"
+version: "1.0.0"
+config-version: 2
+
+profile: "finopsflow_duckdb"
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+vars:
+  focus_parquet_path: "../../data/normalized/focus_sample_100k.parquet"
+  azure_ea_parquet_path: "../../data/normalized/azure_ea_focus_1_0.parquet"
+  services_csv_path: "../../data/reference/Services.csv"
+  resource_types_csv_path: "../../data/reference/ResourceTypes.csv"
+  telemetry_csv_path: "../../data/telemetry/demo_user_activity_telemetry.csv"
+  deployments_csv_path: "../../data/telemetry/demo_deployment_events.csv"
+
+models:
+  finopsflow:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: table
+    analytics:
+      +materialized: table
+    marts:
+      +materialized: table

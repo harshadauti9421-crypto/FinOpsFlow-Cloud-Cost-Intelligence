@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Environment
+.env
+
+# Large raw & generated data artifacts (keep normalized 11MB FOCUS Parquets for cloud deploy)
+data/raw/
+data/processed/
+analytics/duckdb/*.duckdb
+analytics/duckdb/*.duckdb.wal
+analytics/dbt/target/
+analytics/dbt/logs/
+models/saved_models/*.joblib
+logs/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

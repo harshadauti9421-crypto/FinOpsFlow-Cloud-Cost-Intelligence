@@ -1,0 +1,1917 @@
+{
+  "focus_sample_100k": {
+    "dataset_scope": "focus_sandbox_multi_cloud_anonymized",
+    "metrics": [
+      {
+        "metric_id": "cost_per_resource",
+        "label": "Cost per Attributed Resource",
+        "status": "available",
+        "value": 0.057355,
+        "effective_value": 0.045967,
+        "unit": "USD / resource",
+        "formula": "SUM(billed_cost WHERE ResourceId IS NOT NULL) / COUNT(DISTINCT ResourceId)",
+        "source_columns": [
+          "mart_resource_spend.billed_cost",
+          "mart_resource_spend.resource_id"
+        ],
+        "calculation_breakdown": {
+          "attributed_billed_cost": 2558.1887,
+          "attributed_effective_cost": 2050.28,
+          "distinct_attributed_resources": 44603,
+          "unattributed_billed_cost": -1131.2663,
+          "unattributed_line_items": 8455
+        },
+        "methodology_notes": "Excludes rows without ResourceId from numerator and denominator to avoid attributing account-level fees/credits to arbitrary resources; unattributed spend is reported separately."
+      },
+      {
+        "metric_id": "cost_per_gb_month",
+        "label": "Cost per GB-Month",
+        "status": "available",
+        "value": 0.061468,
+        "effective_value": 0.015403,
+        "unit": "USD / GB-Month",
+        "formula": "(SUM(billed_cost) / SUM(consumed_quantity)) * 1 WHERE consumed_unit IN ['GB-Months', 'GB/Month', 'GB Month', 'GB Months'] AND consumed_quantity > 0",
+        "source_columns": [
+          "mart_unit_economics.billed_cost",
+          "mart_unit_economics.effective_cost",
+          "mart_unit_economics.consumed_quantity",
+          "mart_unit_economics.consumed_unit"
+        ],
+        "calculation_breakdown": {
+          "matched_units": [
+            "GB-Months",
+            "GB/Month",
+            "GB Month",
+            "GB Months"
+          ],
+          "numerator_billed_cost": 124.086,
+          "numerator_effective_cost": 31.0946,
+          "denominator_consumed_quantity": 2018.7007,
+          "positive_qty_rows": 17373,
+          "excluded_nonpositive_qty_rows": 113
+        },
+        "methodology_notes": "Computed from storage rows measured in GB-Months / GB/Month with positive consumed quantity."
+      },
+      {
+        "metric_id": "cost_per_vcpu_hour",
+        "label": "Cost per vCPU-Hour",
+        "status": "available",
+        "value": 0.101102,
+        "effective_value": 0.0,
+        "unit": "USD / vCPU-Hour",
+        "formula": "(SUM(billed_cost) / SUM(consumed_quantity)) * 1 WHERE consumed_unit IN ['vCPU-Hours'] AND consumed_quantity > 0",
+        "source_columns": [
+          "mart_unit_economics.billed_cost",
+          "mart_unit_economics.effective_cost",
+          "mart_unit_economics.consumed_quantity",
+          "mart_unit_economics.consumed_unit"
+        ],
+        "calculation_breakdown": {
+          "matched_units": [
+            "vCPU-Hours"
+          ],
+          "numerator_billed_cost": 25.4971,
+          "numerator_effective_cost": 0.0,
+          "denominator_consumed_quantity": 252.1928,
+          "positive_qty_rows": 81,
+          "excluded_nonpositive_qty_rows": 0
+        },
+        "methodology_notes": "Computed strictly from rows billed in 'vCPU-Hours' with positive quantity."
+      },
+      {
+        "metric_id": "cost_per_1k_requests",
+        "label": "Cost per 1,000 Cloud-Metered Requests",
+        "status": "partial",
+        "value": 0.002113,
+        "effective_value": 0.0,
+        "unit": "USD / 1,000 requests",
+        "formula": "(SUM(billed_cost) / SUM(consumed_quantity)) * 1000 WHERE consumed_unit IN ['Requests', 'API Requests'] AND consumed_quantity > 0",
+        "source_columns": [
+          "mart_unit_economics.billed_cost",
+          "mart_unit_economics.effective_cost",
+          "mart_unit_economics.consumed_quantity",
+          "mart_unit_economics.consumed_unit"
+        ],
+        "calculation_breakdown": {
+          "matched_units": [
+            "Requests",
+            "API Requests"
+          ],
+          "numerator_billed_cost": 2.6953,
+          "numerator_effective_cost": 0.0,
+          "denominator_consumed_quantity": 1275610.0,
+          "positive_qty_rows": 6497,
+          "excluded_nonpositive_qty_rows": 0
+        },
+        "methodology_notes": "Computed strictly from cloud-metered billing units ('Requests', 'API Requests'). Does NOT represent end-user application API gateway telemetry."
+      },
+      {
+        "metric_id": "cloud_cost_growth",
+        "label": "Half-Period Cloud Cost Growth (Second Half vs First Half)",
+        "status": "available",
+        "value": -1.38,
+        "gross_usage_growth_pct": 42.44,
+        "unit": "%",
+        "formula": "((Second_Half_Billed - First_Half_Billed) / First_Half_Billed) * 100",
+        "source_columns": [
+          "int_daily_cost_summary.charge_date",
+          "int_daily_cost_summary.total_billed_cost"
+        ],
+        "calculation_breakdown": {
+          "first_half_window": "2024-09-01 to 2024-09-15 (15 days)",
+          "second_half_window": "2024-09-16 to 2024-09-30 (15 days)",
+          "first_half_billed_cost": 718.3986,
+          "second_half_billed_cost": 708.5073,
+          "first_half_gross_usage_cost": 1167.3033,
+          "second_half_gross_usage_cost": 1662.6914
+        },
+        "daily_growth_series": [
+          {
+            "charge_date": "2024-09-02",
+            "previous_date": "2024-09-01",
+            "previous_cost": 14.8942,
+            "current_cost": 55.9556,
+            "pct_change": 275.69,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-03",
+            "previous_date": "2024-09-02",
+            "previous_cost": 55.9556,
+            "current_cost": 51.1662,
+            "pct_change": -8.56,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-04",
+            "previous_date": "2024-09-03",
+            "previous_cost": 51.1662,
+            "current_cost": 93.5573,
+            "pct_change": 82.85,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-05",
+            "previous_date": "2024-09-04",
+            "previous_cost": 93.5573,
+            "current_cost": 48.9567,
+            "pct_change": -47.67,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-06",
+            "previous_date": "2024-09-05",
+            "previous_cost": 48.9567,
+            "current_cost": 35.62,
+            "pct_change": -27.24,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-07",
+            "previous_date": "2024-09-06",
+            "previous_cost": 35.62,
+            "current_cost": 29.5699,
+            "pct_change": -16.99,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-08",
+            "previous_date": "2024-09-07",
+            "previous_cost": 29.5699,
+            "current_cost": 30.2018,
+            "pct_change": 2.14,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-09",
+            "previous_date": "2024-09-08",
+            "previous_cost": 30.2018,
+            "current_cost": 80.5017,
+            "pct_change": 166.55,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-10",
+            "previous_date": "2024-09-09",
+            "previous_cost": 80.5017,
+            "current_cost": 54.6992,
+            "pct_change": -32.05,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-11",
+            "previous_date": "2024-09-10",
+            "previous_cost": 54.6992,
+            "current_cost": 69.4194,
+            "pct_change": 26.91,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-12",
+            "previous_date": "2024-09-11",
+            "previous_cost": 69.4194,
+            "current_cost": -52.9145,
+            "pct_change": -176.22,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-13",
+            "previous_date": "2024-09-12",
+            "previous_cost": -52.9145,
+            "current_cost": 79.7541,
+            "pct_change": null,
+            "status": "skipped_nonpositive_previous_day_cost"
+          },
+          {
+            "charge_date": "2024-09-14",
+            "previous_date": "2024-09-13",
+            "previous_cost": 79.7541,
+            "current_cost": 100.6586,
+            "pct_change": 26.21,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-15",
+            "previous_date": "2024-09-14",
+            "previous_cost": 100.6586,
+            "current_cost": 26.3584,
+            "pct_change": -73.81,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-16",
+            "previous_date": "2024-09-15",
+            "previous_cost": 26.3584,
+            "current_cost": 97.836,
+            "pct_change": 271.18,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-17",
+            "previous_date": "2024-09-16",
+            "previous_cost": 97.836,
+            "current_cost": -43.1039,
+            "pct_change": -144.06,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-18",
+            "previous_date": "2024-09-17",
+            "previous_cost": -43.1039,
+            "current_cost": 83.4083,
+            "pct_change": null,
+            "status": "skipped_nonpositive_previous_day_cost"
+          },
+          {
+            "charge_date": "2024-09-19",
+            "previous_date": "2024-09-18",
+            "previous_cost": 83.4083,
+            "current_cost": 70.5453,
+            "pct_change": -15.42,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-20",
+            "previous_date": "2024-09-19",
+            "previous_cost": 70.5453,
+            "current_cost": 56.7365,
+            "pct_change": -19.57,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-21",
+            "previous_date": "2024-09-20",
+            "previous_cost": 56.7365,
+            "current_cost": -13.8438,
+            "pct_change": -124.4,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-22",
+            "previous_date": "2024-09-21",
+            "previous_cost": -13.8438,
+            "current_cost": 26.1499,
+            "pct_change": null,
+            "status": "skipped_nonpositive_previous_day_cost"
+          },
+          {
+            "charge_date": "2024-09-23",
+            "previous_date": "2024-09-22",
+            "previous_cost": 26.1499,
+            "current_cost": -1.3548,
+            "pct_change": -105.18,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-24",
+            "previous_date": "2024-09-23",
+            "previous_cost": -1.3548,
+            "current_cost": 62.2461,
+            "pct_change": null,
+            "status": "skipped_nonpositive_previous_day_cost"
+          },
+          {
+            "charge_date": "2024-09-25",
+            "previous_date": "2024-09-24",
+            "previous_cost": 62.2461,
+            "current_cost": 50.974,
+            "pct_change": -18.11,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-26",
+            "previous_date": "2024-09-25",
+            "previous_cost": 50.974,
+            "current_cost": 121.7078,
+            "pct_change": 138.76,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-27",
+            "previous_date": "2024-09-26",
+            "previous_cost": 121.7078,
+            "current_cost": 129.415,
+            "pct_change": 6.33,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-28",
+            "previous_date": "2024-09-27",
+            "previous_cost": 129.415,
+            "current_cost": 53.3064,
+            "pct_change": -58.81,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-29",
+            "previous_date": "2024-09-28",
+            "previous_cost": 53.3064,
+            "current_cost": 56.0917,
+            "pct_change": 5.23,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-09-30",
+            "previous_date": "2024-09-29",
+            "previous_cost": 56.0917,
+            "current_cost": -41.6073,
+            "pct_change": -174.18,
+            "status": "ok"
+          }
+        ],
+        "methodology_notes": "Computed strictly across contiguous daily observations. Individual days following a negative net-credit day have pct_change=null to prevent misleading sign flips."
+      },
+      {
+        "metric_id": "cost_per_active_user",
+        "label": "Cost per Active User",
+        "status": "unavailable",
+        "value": null,
+        "unit": "USD / active user",
+        "formula": "Allocated Cloud Expenditure / Genuine Active Users",
+        "source_columns": [],
+        "calculation_breakdown": {},
+        "methodology_notes": "Unavailable: Secondary cloud billing datasets do not include genuine Daily/Monthly Active User telemetry for the same organization and billing period. Never fabricated."
+      },
+      {
+        "metric_id": "cost_per_premium_user",
+        "label": "Cost per Premium User",
+        "status": "unavailable",
+        "value": null,
+        "unit": "USD / premium user",
+        "formula": "Allocated Cloud Expenditure / Genuine Premium Users",
+        "source_columns": [],
+        "calculation_breakdown": {},
+        "methodology_notes": "Unavailable: Secondary cloud billing datasets do not include genuine paid/premium subscriber counts for the same organization and billing period. Never fabricated."
+      }
+    ],
+    "unit_breakdown": [
+      {
+        "consumed_unit": "GB",
+        "total_rows": 55267,
+        "positive_qty_rows": 55139,
+        "excluded_nonpositive_rows": 128,
+        "billed_cost_positive_qty": 98.490336,
+        "effective_cost_positive_qty": 63.313876,
+        "total_positive_quantity": 7734.53337,
+        "billed_cost_per_unit": 0.01273384,
+        "effective_cost_per_unit": 0.00818587
+      },
+      {
+        "consumed_unit": "GB-Months",
+        "total_rows": 16759,
+        "positive_qty_rows": 16758,
+        "excluded_nonpositive_rows": 1,
+        "billed_cost_positive_qty": 99.648065,
+        "effective_cost_positive_qty": 7.0,
+        "total_positive_quantity": 1472.389177,
+        "billed_cost_per_unit": 0.0676778,
+        "effective_cost_per_unit": 0.00475418
+      },
+      {
+        "consumed_unit": "Hours",
+        "total_rows": 11038,
+        "positive_qty_rows": 10929,
+        "excluded_nonpositive_rows": 109,
+        "billed_cost_positive_qty": 2272.378214,
+        "effective_cost_positive_qty": 1941.264543,
+        "total_positive_quantity": 12422.100688,
+        "billed_cost_per_unit": 0.18293027,
+        "effective_cost_per_unit": 0.15627506
+      },
+      {
+        "consumed_unit": "Requests",
+        "total_rows": 5297,
+        "positive_qty_rows": 5297,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 2.270261,
+        "effective_cost_positive_qty": 0.0,
+        "total_positive_quantity": 1190593.0,
+        "billed_cost_per_unit": 1.91e-06,
+        "effective_cost_per_unit": 0.0
+      },
+      {
+        "consumed_unit": "Units",
+        "total_rows": 2862,
+        "positive_qty_rows": 2226,
+        "excluded_nonpositive_rows": 636,
+        "billed_cost_positive_qty": 51.481028,
+        "effective_cost_positive_qty": 50.818628,
+        "total_positive_quantity": 4226.765183,
+        "billed_cost_per_unit": 0.01217977,
+        "effective_cost_per_unit": 0.01202305
+      },
+      {
+        "consumed_unit": "API Requests",
+        "total_rows": 1200,
+        "positive_qty_rows": 1200,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 0.425065,
+        "effective_cost_positive_qty": 0.0,
+        "total_positive_quantity": 85017.0,
+        "billed_cost_per_unit": 5e-06,
+        "effective_cost_per_unit": 0.0
+      },
+      {
+        "consumed_unit": "Events",
+        "total_rows": 1052,
+        "positive_qty_rows": 1052,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 0.058785,
+        "effective_cost_positive_qty": 0.0,
+        "total_positive_quantity": 322699.0,
+        "billed_cost_per_unit": 1.8e-07,
+        "effective_cost_per_unit": 0.0
+      },
+      {
+        "consumed_unit": "GiB/Second-Months",
+        "total_rows": 777,
+        "positive_qty_rows": 675,
+        "excluded_nonpositive_rows": 102,
+        "billed_cost_positive_qty": 1.186775,
+        "effective_cost_positive_qty": 0.0,
+        "total_positive_quantity": 0.027262,
+        "billed_cost_per_unit": 43.532206,
+        "effective_cost_per_unit": 0.0
+      },
+      {
+        "consumed_unit": "IOPS-Months",
+        "total_rows": 662,
+        "positive_qty_rows": 646,
+        "excluded_nonpositive_rows": 16,
+        "billed_cost_positive_qty": 9.22259,
+        "effective_cost_positive_qty": 0.0,
+        "total_positive_quantity": 507.295833,
+        "billed_cost_per_unit": 0.0181799,
+        "effective_cost_per_unit": 0.0
+      },
+      {
+        "consumed_unit": "Metrics",
+        "total_rows": 494,
+        "positive_qty_rows": 494,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 7.064686,
+        "effective_cost_positive_qty": 3.0,
+        "total_positive_quantity": 593174.813889,
+        "billed_cost_per_unit": 1.191e-05,
+        "effective_cost_per_unit": 5.06e-06
+      },
+      {
+        "consumed_unit": "GB/Month",
+        "total_rows": 448,
+        "positive_qty_rows": 350,
+        "excluded_nonpositive_rows": 98,
+        "billed_cost_positive_qty": 24.094597,
+        "effective_cost_positive_qty": 24.094597,
+        "total_positive_quantity": 436.579127,
+        "billed_cost_per_unit": 0.05518953,
+        "effective_cost_per_unit": 0.05518953
+      },
+      {
+        "consumed_unit": "Keys",
+        "total_rows": 378,
+        "positive_qty_rows": 378,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 0.527778,
+        "effective_cost_positive_qty": 0.0,
+        "total_positive_quantity": 0.527778,
+        "billed_cost_per_unit": 1.0,
+        "effective_cost_per_unit": 0.0
+      },
+      {
+        "consumed_unit": "Queries",
+        "total_rows": 377,
+        "positive_qty_rows": 377,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 0.003806,
+        "effective_cost_positive_qty": 0.0,
+        "total_positive_quantity": 16165.0,
+        "billed_cost_per_unit": 2.4e-07,
+        "effective_cost_per_unit": 0.0
+      },
+      {
+        "consumed_unit": "Units/Month",
+        "total_rows": 355,
+        "positive_qty_rows": 289,
+        "excluded_nonpositive_rows": 66,
+        "billed_cost_positive_qty": 80.301282,
+        "effective_cost_positive_qty": 80.301282,
+        "total_positive_quantity": 2.943759,
+        "billed_cost_per_unit": 27.27848373,
+        "effective_cost_per_unit": 27.27848373
+      },
+      {
+        "consumed_unit": "LCU-Hours",
+        "total_rows": 310,
+        "positive_qty_rows": 310,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 0.408947,
+        "effective_cost_positive_qty": 0.0,
+        "total_positive_quantity": 55.171905,
+        "billed_cost_per_unit": 0.00741223,
+        "effective_cost_per_unit": 0.0
+      },
+      {
+        "consumed_unit": "GB Months",
+        "total_rows": 279,
+        "positive_qty_rows": 265,
+        "excluded_nonpositive_rows": 14,
+        "billed_cost_positive_qty": 0.343295,
+        "effective_cost_positive_qty": 0.0,
+        "total_positive_quantity": 109.732416,
+        "billed_cost_per_unit": 0.00312847,
+        "effective_cost_per_unit": 0.0
+      },
+      {
+        "consumed_unit": "Seconds",
+        "total_rows": 273,
+        "positive_qty_rows": 273,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 0.386101,
+        "effective_cost_positive_qty": 0.0,
+        "total_positive_quantity": 27193.875512,
+        "billed_cost_per_unit": 1.42e-05,
+        "effective_cost_per_unit": 0.0
+      },
+      {
+        "consumed_unit": "Lambda-GB-Seconds",
+        "total_rows": 193,
+        "positive_qty_rows": 193,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 5.173199,
+        "effective_cost_positive_qty": 0.0,
+        "total_positive_quantity": 1233487.6175,
+        "billed_cost_per_unit": 4.19e-06,
+        "effective_cost_per_unit": 0.0
+      },
+      {
+        "consumed_unit": "OCPU Per Hour",
+        "total_rows": 155,
+        "positive_qty_rows": 75,
+        "excluded_nonpositive_rows": 80,
+        "billed_cost_positive_qty": 8.686261,
+        "effective_cost_positive_qty": 10.0,
+        "total_positive_quantity": 868.626111,
+        "billed_cost_per_unit": 0.01,
+        "effective_cost_per_unit": 0.01151243
+      },
+      {
+        "consumed_unit": "Gigabyte Per Hour",
+        "total_rows": 143,
+        "positive_qty_rows": 99,
+        "excluded_nonpositive_rows": 44,
+        "billed_cost_positive_qty": 16.201516,
+        "effective_cost_positive_qty": 18.0,
+        "total_positive_quantity": 10801.010556,
+        "billed_cost_per_unit": 0.0015,
+        "effective_cost_per_unit": 0.00166651
+      }
+    ],
+    "daily_trends": {
+      "gb_month": [
+        {
+          "charge_date": "2024-09-01",
+          "billed_cost": 2.412405,
+          "effective_cost": 0.002315,
+          "consumed_quantity": 35.74989,
+          "line_items": 577,
+          "billed_cost_per_unit": 0.06748,
+          "effective_cost_per_unit": 6.5e-05
+        },
+        {
+          "charge_date": "2024-09-02",
+          "billed_cost": 2.062064,
+          "effective_cost": 0.014825,
+          "consumed_quantity": 27.395466,
+          "line_items": 572,
+          "billed_cost_per_unit": 0.07527,
+          "effective_cost_per_unit": 0.000541
+        },
+        {
+          "charge_date": "2024-09-03",
+          "billed_cost": 3.947443,
+          "effective_cost": 0.724725,
+          "consumed_quantity": 74.180386,
+          "line_items": 588,
+          "billed_cost_per_unit": 0.053214,
+          "effective_cost_per_unit": 0.00977
+        },
+        {
+          "charge_date": "2024-09-04",
+          "billed_cost": 16.361653,
+          "effective_cost": 14.20147,
+          "consumed_quantity": 334.940972,
+          "line_items": 512,
+          "billed_cost_per_unit": 0.048849,
+          "effective_cost_per_unit": 0.0424
+        },
+        {
+          "charge_date": "2024-09-05",
+          "billed_cost": 5.453073,
+          "effective_cost": 3.230215,
+          "consumed_quantity": 127.453416,
+          "line_items": 586,
+          "billed_cost_per_unit": 0.042785,
+          "effective_cost_per_unit": 0.025344
+        },
+        {
+          "charge_date": "2024-09-06",
+          "billed_cost": 2.707593,
+          "effective_cost": 0.216872,
+          "consumed_quantity": 45.567759,
+          "line_items": 526,
+          "billed_cost_per_unit": 0.059419,
+          "effective_cost_per_unit": 0.004759
+        },
+        {
+          "charge_date": "2024-09-07",
+          "billed_cost": 3.030607,
+          "effective_cost": 0.03863,
+          "consumed_quantity": 44.178483,
+          "line_items": 544,
+          "billed_cost_per_unit": 0.068599,
+          "effective_cost_per_unit": 0.000874
+        },
+        {
+          "charge_date": "2024-09-08",
+          "billed_cost": 2.510069,
+          "effective_cost": 0.028599,
+          "consumed_quantity": 35.558681,
+          "line_items": 547,
+          "billed_cost_per_unit": 0.070589,
+          "effective_cost_per_unit": 0.000804
+        },
+        {
+          "charge_date": "2024-09-09",
+          "billed_cost": 3.937298,
+          "effective_cost": 1.218396,
+          "consumed_quantity": 48.42024,
+          "line_items": 572,
+          "billed_cost_per_unit": 0.081315,
+          "effective_cost_per_unit": 0.025163
+        },
+        {
+          "charge_date": "2024-09-10",
+          "billed_cost": 2.55962,
+          "effective_cost": 0.682171,
+          "consumed_quantity": 33.399474,
+          "line_items": 584,
+          "billed_cost_per_unit": 0.076637,
+          "effective_cost_per_unit": 0.020425
+        },
+        {
+          "charge_date": "2024-09-11",
+          "billed_cost": 3.28424,
+          "effective_cost": 0.0,
+          "consumed_quantity": 55.499835,
+          "line_items": 584,
+          "billed_cost_per_unit": 0.059176,
+          "effective_cost_per_unit": 0.0
+        },
+        {
+          "charge_date": "2024-09-12",
+          "billed_cost": 4.104172,
+          "effective_cost": 1.075437,
+          "consumed_quantity": 59.662416,
+          "line_items": 547,
+          "billed_cost_per_unit": 0.06879,
+          "effective_cost_per_unit": 0.018025
+        },
+        {
+          "charge_date": "2024-09-13",
+          "billed_cost": 6.212618,
+          "effective_cost": 2.984704,
+          "consumed_quantity": 84.59682,
+          "line_items": 583,
+          "billed_cost_per_unit": 0.073438,
+          "effective_cost_per_unit": 0.035282
+        },
+        {
+          "charge_date": "2024-09-14",
+          "billed_cost": 3.411578,
+          "effective_cost": 0.131227,
+          "consumed_quantity": 46.993287,
+          "line_items": 567,
+          "billed_cost_per_unit": 0.072597,
+          "effective_cost_per_unit": 0.002792
+        },
+        {
+          "charge_date": "2024-09-15",
+          "billed_cost": 3.006037,
+          "effective_cost": 0.012447,
+          "consumed_quantity": 39.646214,
+          "line_items": 572,
+          "billed_cost_per_unit": 0.075822,
+          "effective_cost_per_unit": 0.000314
+        },
+        {
+          "charge_date": "2024-09-16",
+          "billed_cost": 4.430889,
+          "effective_cost": 1.390132,
+          "consumed_quantity": 54.718582,
+          "line_items": 590,
+          "billed_cost_per_unit": 0.080976,
+          "effective_cost_per_unit": 0.025405
+        },
+        {
+          "charge_date": "2024-09-17",
+          "billed_cost": 4.066669,
+          "effective_cost": 0.0,
+          "consumed_quantity": 56.318921,
+          "line_items": 582,
+          "billed_cost_per_unit": 0.072208,
+          "effective_cost_per_unit": 0.0
+        },
+        {
+          "charge_date": "2024-09-18",
+          "billed_cost": 3.408713,
+          "effective_cost": 0.081655,
+          "consumed_quantity": 47.640218,
+          "line_items": 566,
+          "billed_cost_per_unit": 0.071551,
+          "effective_cost_per_unit": 0.001714
+        },
+        {
+          "charge_date": "2024-09-19",
+          "billed_cost": 3.795135,
+          "effective_cost": 1.060775,
+          "consumed_quantity": 57.736125,
+          "line_items": 547,
+          "billed_cost_per_unit": 0.065732,
+          "effective_cost_per_unit": 0.018373
+        },
+        {
+          "charge_date": "2024-09-20",
+          "billed_cost": 2.975669,
+          "effective_cost": 0.0,
+          "consumed_quantity": 38.080115,
+          "line_items": 511,
+          "billed_cost_per_unit": 0.078142,
+          "effective_cost_per_unit": 0.0
+        },
+        {
+          "charge_date": "2024-09-21",
+          "billed_cost": 3.091707,
+          "effective_cost": 0.0,
+          "consumed_quantity": 51.9434,
+          "line_items": 571,
+          "billed_cost_per_unit": 0.059521,
+          "effective_cost_per_unit": 0.0
+        },
+        {
+          "charge_date": "2024-09-22",
+          "billed_cost": 2.919192,
+          "effective_cost": 0.0,
+          "consumed_quantity": 47.305348,
+          "line_items": 585,
+          "billed_cost_per_unit": 0.06171,
+          "effective_cost_per_unit": 0.0
+        },
+        {
+          "charge_date": "2024-09-23",
+          "billed_cost": 4.006376,
+          "effective_cost": 0.0,
+          "consumed_quantity": 71.053102,
+          "line_items": 625,
+          "billed_cost_per_unit": 0.056386,
+          "effective_cost_per_unit": 0.0
+        },
+        {
+          "charge_date": "2024-09-24",
+          "billed_cost": 5.487396,
+          "effective_cost": 0.0,
+          "consumed_quantity": 90.362235,
+          "line_items": 724,
+          "billed_cost_per_unit": 0.060727,
+          "effective_cost_per_unit": 0.0
+        },
+        {
+          "charge_date": "2024-09-25",
+          "billed_cost": 4.329359,
+          "effective_cost": 0.0,
+          "consumed_quantity": 60.590201,
+          "line_items": 635,
+          "billed_cost_per_unit": 0.071453,
+          "effective_cost_per_unit": 0.0
+        },
+        {
+          "charge_date": "2024-09-26",
+          "billed_cost": 5.303928,
+          "effective_cost": 1.0,
+          "consumed_quantity": 85.107952,
+          "line_items": 641,
+          "billed_cost_per_unit": 0.06232,
+          "effective_cost_per_unit": 0.01175
+        },
+        {
+          "charge_date": "2024-09-27",
+          "billed_cost": 5.208708,
+          "effective_cost": 1.0,
+          "consumed_quantity": 81.98766,
+          "line_items": 677,
+          "billed_cost_per_unit": 0.06353,
+          "effective_cost_per_unit": 0.012197
+        },
+        {
+          "charge_date": "2024-09-28",
+          "billed_cost": 3.966394,
+          "effective_cost": 1.0,
+          "consumed_quantity": 79.705198,
+          "line_items": 533,
+          "billed_cost_per_unit": 0.049763,
+          "effective_cost_per_unit": 0.012546
+        },
+        {
+          "charge_date": "2024-09-29",
+          "billed_cost": 3.46453,
+          "effective_cost": 1.0,
+          "consumed_quantity": 44.304506,
+          "line_items": 589,
+          "billed_cost_per_unit": 0.078198,
+          "effective_cost_per_unit": 0.022571
+        },
+        {
+          "charge_date": "2024-09-30",
+          "billed_cost": 2.630823,
+          "effective_cost": 0.0,
+          "consumed_quantity": 58.603817,
+          "line_items": 536,
+          "billed_cost_per_unit": 0.044892,
+          "effective_cost_per_unit": 0.0
+        }
+      ],
+      "hours": [
+        {
+          "charge_date": "2024-09-01",
+          "billed_cost": 14.876029,
+          "effective_cost": 8.95374,
+          "consumed_quantity": 340.665797,
+          "line_items": 276,
+          "billed_cost_per_unit": 0.043668,
+          "effective_cost_per_unit": 0.026283
+        },
+        {
+          "charge_date": "2024-09-02",
+          "billed_cost": 56.269751,
+          "effective_cost": 50.619206,
+          "consumed_quantity": 507.139222,
+          "line_items": 281,
+          "billed_cost_per_unit": 0.110955,
+          "effective_cost_per_unit": 0.099813
+        },
+        {
+          "charge_date": "2024-09-03",
+          "billed_cost": 45.992214,
+          "effective_cost": 44.102627,
+          "consumed_quantity": 478.573598,
+          "line_items": 265,
+          "billed_cost_per_unit": 0.096103,
+          "effective_cost_per_unit": 0.092154
+        },
+        {
+          "charge_date": "2024-09-04",
+          "billed_cost": 76.62911,
+          "effective_cost": 67.491955,
+          "consumed_quantity": 530.714115,
+          "line_items": 305,
+          "billed_cost_per_unit": 0.144389,
+          "effective_cost_per_unit": 0.127172
+        },
+        {
+          "charge_date": "2024-09-05",
+          "billed_cost": 37.50659,
+          "effective_cost": 31.214159,
+          "consumed_quantity": 527.729521,
+          "line_items": 308,
+          "billed_cost_per_unit": 0.071072,
+          "effective_cost_per_unit": 0.059148
+        },
+        {
+          "charge_date": "2024-09-06",
+          "billed_cost": 26.033022,
+          "effective_cost": 17.127438,
+          "consumed_quantity": 355.729472,
+          "line_items": 293,
+          "billed_cost_per_unit": 0.073182,
+          "effective_cost_per_unit": 0.048147
+        },
+        {
+          "charge_date": "2024-09-07",
+          "billed_cost": 23.228073,
+          "effective_cost": 15.072058,
+          "consumed_quantity": 375.522489,
+          "line_items": 268,
+          "billed_cost_per_unit": 0.061855,
+          "effective_cost_per_unit": 0.040136
+        },
+        {
+          "charge_date": "2024-09-08",
+          "billed_cost": 29.223898,
+          "effective_cost": 17.29012,
+          "consumed_quantity": 487.155118,
+          "line_items": 336,
+          "billed_cost_per_unit": 0.059989,
+          "effective_cost_per_unit": 0.035492
+        },
+        {
+          "charge_date": "2024-09-09",
+          "billed_cost": 76.265989,
+          "effective_cost": 67.482,
+          "consumed_quantity": 355.729735,
+          "line_items": 284,
+          "billed_cost_per_unit": 0.214393,
+          "effective_cost_per_unit": 0.1897
+        },
+        {
+          "charge_date": "2024-09-10",
+          "billed_cost": 34.136113,
+          "effective_cost": 30.114581,
+          "consumed_quantity": 438.531543,
+          "line_items": 303,
+          "billed_cost_per_unit": 0.077842,
+          "effective_cost_per_unit": 0.068671
+        },
+        {
+          "charge_date": "2024-09-11",
+          "billed_cost": 41.155616,
+          "effective_cost": 29.3858,
+          "consumed_quantity": 332.601588,
+          "line_items": 351,
+          "billed_cost_per_unit": 0.123738,
+          "effective_cost_per_unit": 0.088351
+        },
+        {
+          "charge_date": "2024-09-12",
+          "billed_cost": 103.733551,
+          "effective_cost": 94.246681,
+          "consumed_quantity": 547.027321,
+          "line_items": 391,
+          "billed_cost_per_unit": 0.189631,
+          "effective_cost_per_unit": 0.172289
+        },
+        {
+          "charge_date": "2024-09-13",
+          "billed_cost": 72.763747,
+          "effective_cost": 70.071416,
+          "consumed_quantity": 635.555643,
+          "line_items": 384,
+          "billed_cost_per_unit": 0.114488,
+          "effective_cost_per_unit": 0.110252
+        },
+        {
+          "charge_date": "2024-09-14",
+          "billed_cost": 114.798404,
+          "effective_cost": 101.289906,
+          "consumed_quantity": 485.722191,
+          "line_items": 396,
+          "billed_cost_per_unit": 0.236346,
+          "effective_cost_per_unit": 0.208535
+        },
+        {
+          "charge_date": "2024-09-15",
+          "billed_cost": 72.820097,
+          "effective_cost": 61.993828,
+          "consumed_quantity": 451.469743,
+          "line_items": 352,
+          "billed_cost_per_unit": 0.161296,
+          "effective_cost_per_unit": 0.137316
+        },
+        {
+          "charge_date": "2024-09-16",
+          "billed_cost": 104.754306,
+          "effective_cost": 94.55,
+          "consumed_quantity": 407.734359,
+          "line_items": 375,
+          "billed_cost_per_unit": 0.256918,
+          "effective_cost_per_unit": 0.231891
+        },
+        {
+          "charge_date": "2024-09-17",
+          "billed_cost": 62.860645,
+          "effective_cost": 50.050286,
+          "consumed_quantity": 398.21451,
+          "line_items": 339,
+          "billed_cost_per_unit": 0.157856,
+          "effective_cost_per_unit": 0.125687
+        },
+        {
+          "charge_date": "2024-09-18",
+          "billed_cost": 182.779484,
+          "effective_cost": 168.77922,
+          "consumed_quantity": 688.17069,
+          "line_items": 430,
+          "billed_cost_per_unit": 0.265602,
+          "effective_cost_per_unit": 0.245258
+        },
+        {
+          "charge_date": "2024-09-19",
+          "billed_cost": 79.248223,
+          "effective_cost": 69.429521,
+          "consumed_quantity": 426.451734,
+          "line_items": 380,
+          "billed_cost_per_unit": 0.185832,
+          "effective_cost_per_unit": 0.162807
+        },
+        {
+          "charge_date": "2024-09-20",
+          "billed_cost": 71.634135,
+          "effective_cost": 58.0,
+          "consumed_quantity": 298.901857,
+          "line_items": 345,
+          "billed_cost_per_unit": 0.239658,
+          "effective_cost_per_unit": 0.194044
+        },
+        {
+          "charge_date": "2024-09-21",
+          "billed_cost": 37.955004,
+          "effective_cost": 29.0,
+          "consumed_quantity": 256.570703,
+          "line_items": 335,
+          "billed_cost_per_unit": 0.147932,
+          "effective_cost_per_unit": 0.113029
+        },
+        {
+          "charge_date": "2024-09-22",
+          "billed_cost": 31.817539,
+          "effective_cost": 22.0,
+          "consumed_quantity": 227.890871,
+          "line_items": 263,
+          "billed_cost_per_unit": 0.139617,
+          "effective_cost_per_unit": 0.096537
+        },
+        {
+          "charge_date": "2024-09-23",
+          "billed_cost": 80.728119,
+          "effective_cost": 61.0,
+          "consumed_quantity": 356.021637,
+          "line_items": 452,
+          "billed_cost_per_unit": 0.226751,
+          "effective_cost_per_unit": 0.171338
+        },
+        {
+          "charge_date": "2024-09-24",
+          "billed_cost": 158.828512,
+          "effective_cost": 139.0,
+          "consumed_quantity": 397.651454,
+          "line_items": 502,
+          "billed_cost_per_unit": 0.399416,
+          "effective_cost_per_unit": 0.349552
+        },
+        {
+          "charge_date": "2024-09-25",
+          "billed_cost": 154.868024,
+          "effective_cost": 138.0,
+          "consumed_quantity": 416.366373,
+          "line_items": 530,
+          "billed_cost_per_unit": 0.371951,
+          "effective_cost_per_unit": 0.331439
+        },
+        {
+          "charge_date": "2024-09-26",
+          "billed_cost": 97.297225,
+          "effective_cost": 75.0,
+          "consumed_quantity": 392.022523,
+          "line_items": 475,
+          "billed_cost_per_unit": 0.248193,
+          "effective_cost_per_unit": 0.191316
+        },
+        {
+          "charge_date": "2024-09-27",
+          "billed_cost": 133.057118,
+          "effective_cost": 115.0,
+          "consumed_quantity": 380.921883,
+          "line_items": 507,
+          "billed_cost_per_unit": 0.349303,
+          "effective_cost_per_unit": 0.301899
+        },
+        {
+          "charge_date": "2024-09-28",
+          "billed_cost": 61.183406,
+          "effective_cost": 48.0,
+          "consumed_quantity": 250.17677,
+          "line_items": 324,
+          "billed_cost_per_unit": 0.244561,
+          "effective_cost_per_unit": 0.191864
+        },
+        {
+          "charge_date": "2024-09-29",
+          "billed_cost": 71.314548,
+          "effective_cost": 61.0,
+          "consumed_quantity": 278.690998,
+          "line_items": 373,
+          "billed_cost_per_unit": 0.255891,
+          "effective_cost_per_unit": 0.21888
+        },
+        {
+          "charge_date": "2024-09-30",
+          "billed_cost": 118.619722,
+          "effective_cost": 106.0,
+          "consumed_quantity": 396.447229,
+          "line_items": 506,
+          "billed_cost_per_unit": 0.299207,
+          "effective_cost_per_unit": 0.267375
+        }
+      ]
+    }
+  },
+  "azure_ea_demo": {
+    "dataset_scope": "microsoft_ea_demo_account",
+    "metrics": [
+      {
+        "metric_id": "cost_per_resource",
+        "label": "Cost per Attributed Resource",
+        "status": "available",
+        "value": 48.89084,
+        "effective_value": 49.711167,
+        "unit": "USD / resource",
+        "formula": "SUM(billed_cost WHERE ResourceId IS NOT NULL) / COUNT(DISTINCT ResourceId)",
+        "source_columns": [
+          "mart_resource_spend.billed_cost",
+          "mart_resource_spend.resource_id"
+        ],
+        "calculation_breakdown": {
+          "attributed_billed_cost": 35445.859,
+          "attributed_effective_cost": 36040.5961,
+          "distinct_attributed_resources": 725,
+          "unattributed_billed_cost": 0.0,
+          "unattributed_line_items": 0
+        },
+        "methodology_notes": "Excludes rows without ResourceId from numerator and denominator to avoid attributing account-level fees/credits to arbitrary resources; unattributed spend is reported separately."
+      },
+      {
+        "metric_id": "cost_per_gb_month",
+        "label": "Cost per GB-Month",
+        "status": "available",
+        "value": 0.052915,
+        "effective_value": 0.052915,
+        "unit": "USD / GB-Month",
+        "formula": "(SUM(billed_cost) / SUM(consumed_quantity)) * 1 WHERE consumed_unit IN ['GB-Months', 'GB/Month', 'GB Month', 'GB Months'] AND consumed_quantity > 0",
+        "source_columns": [
+          "mart_unit_economics.billed_cost",
+          "mart_unit_economics.effective_cost",
+          "mart_unit_economics.consumed_quantity",
+          "mart_unit_economics.consumed_unit"
+        ],
+        "calculation_breakdown": {
+          "matched_units": [
+            "GB-Months",
+            "GB/Month",
+            "GB Month",
+            "GB Months"
+          ],
+          "numerator_billed_cost": 376.9934,
+          "numerator_effective_cost": 376.9934,
+          "denominator_consumed_quantity": 7124.5194,
+          "positive_qty_rows": 12738,
+          "excluded_nonpositive_qty_rows": 0
+        },
+        "methodology_notes": "Computed from storage rows measured in GB-Months / GB/Month with positive consumed quantity."
+      },
+      {
+        "metric_id": "cost_per_vcpu_hour",
+        "label": "Cost per vCPU-Hour",
+        "status": "unavailable",
+        "value": null,
+        "effective_value": null,
+        "unit": "USD / vCPU-Hour",
+        "formula": "(SUM(billed_cost) / SUM(consumed_quantity)) * 1",
+        "source_columns": [
+          "mart_unit_economics.billed_cost",
+          "mart_unit_economics.consumed_quantity",
+          "mart_unit_economics.consumed_unit"
+        ],
+        "calculation_breakdown": {
+          "matched_units": [
+            "vCPU-Hours"
+          ],
+          "positive_qty_rows": 0,
+          "excluded_nonpositive_qty_rows": 0
+        },
+        "methodology_notes": "Unavailable for scope 'microsoft_ea_demo_account': no positive-quantity rows match units ['vCPU-Hours']."
+      },
+      {
+        "metric_id": "cost_per_1k_requests",
+        "label": "Cost per 1,000 Cloud-Metered Requests",
+        "status": "unavailable",
+        "value": null,
+        "effective_value": null,
+        "unit": "USD / 1,000 requests",
+        "formula": "(SUM(billed_cost) / SUM(consumed_quantity)) * 1000",
+        "source_columns": [
+          "mart_unit_economics.billed_cost",
+          "mart_unit_economics.consumed_quantity",
+          "mart_unit_economics.consumed_unit"
+        ],
+        "calculation_breakdown": {
+          "matched_units": [
+            "Requests",
+            "API Requests"
+          ],
+          "positive_qty_rows": 0,
+          "excluded_nonpositive_qty_rows": 0
+        },
+        "methodology_notes": "Unavailable for scope 'microsoft_ea_demo_account': no positive-quantity rows match units ['Requests', 'API Requests']."
+      },
+      {
+        "metric_id": "cloud_cost_growth",
+        "label": "Half-Period Cloud Cost Growth (Second Half vs First Half)",
+        "status": "available",
+        "value": 6.77,
+        "gross_usage_growth_pct": 6.71,
+        "unit": "%",
+        "formula": "((Second_Half_Billed - First_Half_Billed) / First_Half_Billed) * 100",
+        "source_columns": [
+          "int_daily_cost_summary.charge_date",
+          "int_daily_cost_summary.total_billed_cost"
+        ],
+        "calculation_breakdown": {
+          "first_half_window": "2024-06-01 to 2024-06-09 (9 days)",
+          "second_half_window": "2024-06-10 to 2024-06-19 (10 days)",
+          "first_half_billed_cost": 17142.3589,
+          "second_half_billed_cost": 18303.5001,
+          "first_half_gross_usage_cost": 19919.4716,
+          "second_half_gross_usage_cost": 21256.6922
+        },
+        "daily_growth_series": [
+          {
+            "charge_date": "2024-06-02",
+            "previous_date": "2024-06-01",
+            "previous_cost": 1904.4048,
+            "current_cost": 1904.4008,
+            "pct_change": -0.0,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-03",
+            "previous_date": "2024-06-02",
+            "previous_cost": 1904.4008,
+            "current_cost": 1904.873,
+            "pct_change": 0.02,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-04",
+            "previous_date": "2024-06-03",
+            "previous_cost": 1904.873,
+            "current_cost": 1904.6739,
+            "pct_change": -0.01,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-05",
+            "previous_date": "2024-06-04",
+            "previous_cost": 1904.6739,
+            "current_cost": 1904.8918,
+            "pct_change": 0.01,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-06",
+            "previous_date": "2024-06-05",
+            "previous_cost": 1904.8918,
+            "current_cost": 1904.9617,
+            "pct_change": 0.0,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-07",
+            "previous_date": "2024-06-06",
+            "previous_cost": 1904.9617,
+            "current_cost": 1904.6419,
+            "pct_change": -0.02,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-08",
+            "previous_date": "2024-06-07",
+            "previous_cost": 1904.6419,
+            "current_cost": 1904.5909,
+            "pct_change": -0.0,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-09",
+            "previous_date": "2024-06-08",
+            "previous_cost": 1904.5909,
+            "current_cost": 1904.9202,
+            "pct_change": 0.02,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-10",
+            "previous_date": "2024-06-09",
+            "previous_cost": 1904.9202,
+            "current_cost": 1935.657,
+            "pct_change": 1.61,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-11",
+            "previous_date": "2024-06-10",
+            "previous_cost": 1935.657,
+            "current_cost": 1904.9528,
+            "pct_change": -1.59,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-12",
+            "previous_date": "2024-06-11",
+            "previous_cost": 1904.9528,
+            "current_cost": 1904.9186,
+            "pct_change": -0.0,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-13",
+            "previous_date": "2024-06-12",
+            "previous_cost": 1904.9186,
+            "current_cost": 1904.9862,
+            "pct_change": 0.0,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-14",
+            "previous_date": "2024-06-13",
+            "previous_cost": 1904.9862,
+            "current_cost": 1904.732,
+            "pct_change": -0.01,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-15",
+            "previous_date": "2024-06-14",
+            "previous_cost": 1904.732,
+            "current_cost": 1903.5912,
+            "pct_change": -0.06,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-16",
+            "previous_date": "2024-06-15",
+            "previous_cost": 1903.5912,
+            "current_cost": 1904.9703,
+            "pct_change": 0.07,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-17",
+            "previous_date": "2024-06-16",
+            "previous_cost": 1904.9703,
+            "current_cost": 1905.0138,
+            "pct_change": 0.0,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-18",
+            "previous_date": "2024-06-17",
+            "previous_cost": 1905.0138,
+            "current_cost": 1903.0029,
+            "pct_change": -0.11,
+            "status": "ok"
+          },
+          {
+            "charge_date": "2024-06-19",
+            "previous_date": "2024-06-18",
+            "previous_cost": 1903.0029,
+            "current_cost": 1131.6755,
+            "pct_change": -40.53,
+            "status": "ok"
+          }
+        ],
+        "methodology_notes": "Computed strictly across contiguous daily observations. Individual days following a negative net-credit day have pct_change=null to prevent misleading sign flips."
+      },
+      {
+        "metric_id": "cost_per_active_user",
+        "label": "Cost per Active User",
+        "status": "unavailable",
+        "value": null,
+        "unit": "USD / active user",
+        "formula": "Allocated Cloud Expenditure / Genuine Active Users",
+        "source_columns": [],
+        "calculation_breakdown": {},
+        "methodology_notes": "Unavailable: Secondary cloud billing datasets do not include genuine Daily/Monthly Active User telemetry for the same organization and billing period. Never fabricated."
+      },
+      {
+        "metric_id": "cost_per_premium_user",
+        "label": "Cost per Premium User",
+        "status": "unavailable",
+        "value": null,
+        "unit": "USD / premium user",
+        "formula": "Allocated Cloud Expenditure / Genuine Premium Users",
+        "source_columns": [],
+        "calculation_breakdown": {},
+        "methodology_notes": "Unavailable: Secondary cloud billing datasets do not include genuine paid/premium subscriber counts for the same organization and billing period. Never fabricated."
+      }
+    ],
+    "unit_breakdown": [
+      {
+        "consumed_unit": "Units",
+        "total_rows": 75991,
+        "positive_qty_rows": 75973,
+        "excluded_nonpositive_rows": 18,
+        "billed_cost_positive_qty": 18.998737,
+        "effective_cost_positive_qty": 18.999737,
+        "total_positive_quantity": 22785914.405914,
+        "billed_cost_per_unit": 8.3e-07,
+        "effective_cost_per_unit": 8.3e-07
+      },
+      {
+        "consumed_unit": "Hours",
+        "total_rows": 17708,
+        "positive_qty_rows": 17708,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 32515.083198,
+        "effective_cost_positive_qty": 33109.814293,
+        "total_positive_quantity": 206521.83851,
+        "billed_cost_per_unit": 0.15744138,
+        "effective_cost_per_unit": 0.16032113
+      },
+      {
+        "consumed_unit": "GB",
+        "total_rows": 14976,
+        "positive_qty_rows": 14976,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 97.636063,
+        "effective_cost_positive_qty": 97.636063,
+        "total_positive_quantity": 688.657026,
+        "billed_cost_per_unit": 0.14177749,
+        "effective_cost_per_unit": 0.14177749
+      },
+      {
+        "consumed_unit": "GB/Month",
+        "total_rows": 12738,
+        "positive_qty_rows": 12738,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 376.993376,
+        "effective_cost_positive_qty": 376.993376,
+        "total_positive_quantity": 7124.519361,
+        "billed_cost_per_unit": 0.05291492,
+        "effective_cost_per_unit": 0.05291492
+      },
+      {
+        "consumed_unit": "Units/Month",
+        "total_rows": 9659,
+        "positive_qty_rows": 9659,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 1731.3417,
+        "effective_cost_positive_qty": 1731.3417,
+        "total_positive_quantity": 916.536564,
+        "billed_cost_per_unit": 1.88900451,
+        "effective_cost_per_unit": 1.88900451
+      },
+      {
+        "consumed_unit": "Units/Hour",
+        "total_rows": 2609,
+        "positive_qty_rows": 2609,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 658.00358,
+        "effective_cost_positive_qty": 658.00358,
+        "total_positive_quantity": 49718.0,
+        "billed_cost_per_unit": 0.01323472,
+        "effective_cost_per_unit": 0.01323472
+      },
+      {
+        "consumed_unit": "50K",
+        "total_rows": 892,
+        "positive_qty_rows": 892,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 0.00359,
+        "effective_cost_positive_qty": 0.00359,
+        "total_positive_quantity": 0.00718,
+        "billed_cost_per_unit": 0.5,
+        "effective_cost_per_unit": 0.5
+      },
+      {
+        "consumed_unit": "Units/Day",
+        "total_rows": 304,
+        "positive_qty_rows": 304,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 15.158299,
+        "effective_cost_positive_qty": 15.158299,
+        "total_positive_quantity": 111.916965,
+        "billed_cost_per_unit": 0.13544237,
+        "effective_cost_per_unit": 0.13544237
+      },
+      {
+        "consumed_unit": "100K",
+        "total_rows": 258,
+        "positive_qty_rows": 258,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 0.001808,
+        "effective_cost_positive_qty": 0.001808,
+        "total_positive_quantity": 0.03014,
+        "billed_cost_per_unit": 0.05998673,
+        "effective_cost_per_unit": 0.05998673
+      },
+      {
+        "consumed_unit": "GiB Hours",
+        "total_rows": 58,
+        "positive_qty_rows": 58,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 19.237999,
+        "effective_cost_positive_qty": 19.242999,
+        "total_positive_quantity": 1564.5,
+        "billed_cost_per_unit": 0.01229658,
+        "effective_cost_per_unit": 0.01229978
+      },
+      {
+        "consumed_unit": "GB Hours",
+        "total_rows": 57,
+        "positive_qty_rows": 57,
+        "excluded_nonpositive_rows": 0,
+        "billed_cost_positive_qty": 8.951178,
+        "effective_cost_positive_qty": 8.951178,
+        "total_positive_quantity": 2011.500728,
+        "billed_cost_per_unit": 0.00445,
+        "effective_cost_per_unit": 0.00445
+      }
+    ],
+    "daily_trends": {
+      "gb_month": [
+        {
+          "charge_date": "2024-06-01",
+          "billed_cost": 20.274553,
+          "effective_cost": 20.274553,
+          "consumed_quantity": 375.482253,
+          "line_items": 666,
+          "billed_cost_per_unit": 0.053996,
+          "effective_cost_per_unit": 0.053996
+        },
+        {
+          "charge_date": "2024-06-02",
+          "billed_cost": 20.267012,
+          "effective_cost": 20.267012,
+          "consumed_quantity": 375.410956,
+          "line_items": 669,
+          "billed_cost_per_unit": 0.053986,
+          "effective_cost_per_unit": 0.053986
+        },
+        {
+          "charge_date": "2024-06-03",
+          "billed_cost": 20.538859,
+          "effective_cost": 20.538859,
+          "consumed_quantity": 383.630643,
+          "line_items": 672,
+          "billed_cost_per_unit": 0.053538,
+          "effective_cost_per_unit": 0.053538
+        },
+        {
+          "charge_date": "2024-06-04",
+          "billed_cost": 20.670982,
+          "effective_cost": 20.670982,
+          "consumed_quantity": 387.704658,
+          "line_items": 672,
+          "billed_cost_per_unit": 0.053316,
+          "effective_cost_per_unit": 0.053316
+        },
+        {
+          "charge_date": "2024-06-05",
+          "billed_cost": 20.663672,
+          "effective_cost": 20.663672,
+          "consumed_quantity": 387.639812,
+          "line_items": 672,
+          "billed_cost_per_unit": 0.053306,
+          "effective_cost_per_unit": 0.053306
+        },
+        {
+          "charge_date": "2024-06-06",
+          "billed_cost": 20.656646,
+          "effective_cost": 20.656646,
+          "consumed_quantity": 387.582114,
+          "line_items": 672,
+          "billed_cost_per_unit": 0.053296,
+          "effective_cost_per_unit": 0.053296
+        },
+        {
+          "charge_date": "2024-06-07",
+          "billed_cost": 20.386965,
+          "effective_cost": 20.386965,
+          "consumed_quantity": 385.230726,
+          "line_items": 672,
+          "billed_cost_per_unit": 0.052921,
+          "effective_cost_per_unit": 0.052921
+        },
+        {
+          "charge_date": "2024-06-08",
+          "billed_cost": 20.271899,
+          "effective_cost": 20.271899,
+          "consumed_quantity": 384.223233,
+          "line_items": 669,
+          "billed_cost_per_unit": 0.052761,
+          "effective_cost_per_unit": 0.052761
+        },
+        {
+          "charge_date": "2024-06-09",
+          "billed_cost": 20.264957,
+          "effective_cost": 20.264957,
+          "consumed_quantity": 384.155286,
+          "line_items": 669,
+          "billed_cost_per_unit": 0.052752,
+          "effective_cost_per_unit": 0.052752
+        },
+        {
+          "charge_date": "2024-06-10",
+          "billed_cost": 20.257993,
+          "effective_cost": 20.257993,
+          "consumed_quantity": 384.086607,
+          "line_items": 669,
+          "billed_cost_per_unit": 0.052743,
+          "effective_cost_per_unit": 0.052743
+        },
+        {
+          "charge_date": "2024-06-11",
+          "billed_cost": 20.251064,
+          "effective_cost": 20.251064,
+          "consumed_quantity": 384.019366,
+          "line_items": 670,
+          "billed_cost_per_unit": 0.052734,
+          "effective_cost_per_unit": 0.052734
+        },
+        {
+          "charge_date": "2024-06-12",
+          "billed_cost": 20.24409,
+          "effective_cost": 20.24409,
+          "consumed_quantity": 383.950399,
+          "line_items": 673,
+          "billed_cost_per_unit": 0.052726,
+          "effective_cost_per_unit": 0.052726
+        },
+        {
+          "charge_date": "2024-06-13",
+          "billed_cost": 20.23764,
+          "effective_cost": 20.23764,
+          "consumed_quantity": 383.871938,
+          "line_items": 670,
+          "billed_cost_per_unit": 0.05272,
+          "effective_cost_per_unit": 0.05272
+        },
+        {
+          "charge_date": "2024-06-14",
+          "billed_cost": 20.231931,
+          "effective_cost": 20.231931,
+          "consumed_quantity": 383.829673,
+          "line_items": 670,
+          "billed_cost_per_unit": 0.052711,
+          "effective_cost_per_unit": 0.052711
+        },
+        {
+          "charge_date": "2024-06-15",
+          "billed_cost": 20.225732,
+          "effective_cost": 20.225732,
+          "consumed_quantity": 383.769313,
+          "line_items": 669,
+          "billed_cost_per_unit": 0.052703,
+          "effective_cost_per_unit": 0.052703
+        },
+        {
+          "charge_date": "2024-06-16",
+          "billed_cost": 20.220283,
+          "effective_cost": 20.220283,
+          "consumed_quantity": 383.711933,
+          "line_items": 669,
+          "billed_cost_per_unit": 0.052697,
+          "effective_cost_per_unit": 0.052697
+        },
+        {
+          "charge_date": "2024-06-17",
+          "billed_cost": 20.208019,
+          "effective_cost": 20.208019,
+          "consumed_quantity": 383.511289,
+          "line_items": 672,
+          "billed_cost_per_unit": 0.052692,
+          "effective_cost_per_unit": 0.052692
+        },
+        {
+          "charge_date": "2024-06-18",
+          "billed_cost": 19.945953,
+          "effective_cost": 19.945953,
+          "consumed_quantity": 375.801069,
+          "line_items": 675,
+          "billed_cost_per_unit": 0.053076,
+          "effective_cost_per_unit": 0.053076
+        },
+        {
+          "charge_date": "2024-06-19",
+          "billed_cost": 11.175126,
+          "effective_cost": 11.175126,
+          "consumed_quantity": 226.908093,
+          "line_items": 668,
+          "billed_cost_per_unit": 0.04925,
+          "effective_cost_per_unit": 0.04925
+        }
+      ],
+      "hours": [
+        {
+          "charge_date": "2024-06-01",
+          "billed_cost": 1747.812871,
+          "effective_cost": 1781.189671,
+          "consumed_quantity": 11112.279082,
+          "line_items": 971,
+          "billed_cost_per_unit": 0.157287,
+          "effective_cost_per_unit": 0.16029
+        },
+        {
+          "charge_date": "2024-06-02",
+          "billed_cost": 1747.846202,
+          "effective_cost": 1781.268304,
+          "consumed_quantity": 11112.912046,
+          "line_items": 931,
+          "billed_cost_per_unit": 0.157281,
+          "effective_cost_per_unit": 0.160288
+        },
+        {
+          "charge_date": "2024-06-03",
+          "billed_cost": 1747.965686,
+          "effective_cost": 1781.392939,
+          "consumed_quantity": 11113.128162,
+          "line_items": 931,
+          "billed_cost_per_unit": 0.157288,
+          "effective_cost_per_unit": 0.160296
+        },
+        {
+          "charge_date": "2024-06-04",
+          "billed_cost": 1747.653348,
+          "effective_cost": 1781.042918,
+          "consumed_quantity": 11111.514844,
+          "line_items": 931,
+          "billed_cost_per_unit": 0.157283,
+          "effective_cost_per_unit": 0.160288
+        },
+        {
+          "charge_date": "2024-06-05",
+          "billed_cost": 1747.849671,
+          "effective_cost": 1781.212041,
+          "consumed_quantity": 11111.866802,
+          "line_items": 938,
+          "billed_cost_per_unit": 0.157296,
+          "effective_cost_per_unit": 0.160298
+        },
+        {
+          "charge_date": "2024-06-06",
+          "billed_cost": 1747.997605,
+          "effective_cost": 1781.421807,
+          "consumed_quantity": 11114.206712,
+          "line_items": 953,
+          "billed_cost_per_unit": 0.157276,
+          "effective_cost_per_unit": 0.160283
+        },
+        {
+          "charge_date": "2024-06-07",
+          "billed_cost": 1747.924611,
+          "effective_cost": 1781.416928,
+          "consumed_quantity": 11113.163599,
+          "line_items": 932,
+          "billed_cost_per_unit": 0.157284,
+          "effective_cost_per_unit": 0.160298
+        },
+        {
+          "charge_date": "2024-06-08",
+          "billed_cost": 1747.928332,
+          "effective_cost": 1781.328927,
+          "consumed_quantity": 11113.231761,
+          "line_items": 948,
+          "billed_cost_per_unit": 0.157284,
+          "effective_cost_per_unit": 0.160289
+        },
+        {
+          "charge_date": "2024-06-09",
+          "billed_cost": 1747.93768,
+          "effective_cost": 1781.369845,
+          "consumed_quantity": 11113.24973,
+          "line_items": 941,
+          "billed_cost_per_unit": 0.157284,
+          "effective_cost_per_unit": 0.160292
+        },
+        {
+          "charge_date": "2024-06-10",
+          "billed_cost": 1768.685771,
+          "effective_cost": 1781.393121,
+          "consumed_quantity": 11120.459614,
+          "line_items": 934,
+          "billed_cost_per_unit": 0.159048,
+          "effective_cost_per_unit": 0.160191
+        },
+        {
+          "charge_date": "2024-06-11",
+          "billed_cost": 1747.975417,
+          "effective_cost": 1781.386675,
+          "consumed_quantity": 11113.753663,
+          "line_items": 942,
+          "billed_cost_per_unit": 0.15728,
+          "effective_cost_per_unit": 0.160287
+        },
+        {
+          "charge_date": "2024-06-12",
+          "billed_cost": 1747.948683,
+          "effective_cost": 1781.372649,
+          "consumed_quantity": 11114.159663,
+          "line_items": 945,
+          "billed_cost_per_unit": 0.157272,
+          "effective_cost_per_unit": 0.16028
+        },
+        {
+          "charge_date": "2024-06-13",
+          "billed_cost": 1748.035984,
+          "effective_cost": 1781.512306,
+          "consumed_quantity": 11114.218344,
+          "line_items": 957,
+          "billed_cost_per_unit": 0.157279,
+          "effective_cost_per_unit": 0.160291
+        },
+        {
+          "charge_date": "2024-06-14",
+          "billed_cost": 1747.744927,
+          "effective_cost": 1781.210406,
+          "consumed_quantity": 11112.577792,
+          "line_items": 955,
+          "billed_cost_per_unit": 0.157276,
+          "effective_cost_per_unit": 0.160288
+        },
+        {
+          "charge_date": "2024-06-15",
+          "billed_cost": 1746.603143,
+          "effective_cost": 1780.023818,
+          "consumed_quantity": 11104.897975,
+          "line_items": 951,
+          "billed_cost_per_unit": 0.157282,
+          "effective_cost_per_unit": 0.160292
+        },
+        {
+          "charge_date": "2024-06-16",
+          "billed_cost": 1748.046694,
+          "effective_cost": 1781.479641,
+          "consumed_quantity": 11114.854415,
+          "line_items": 945,
+          "billed_cost_per_unit": 0.157271,
+          "effective_cost_per_unit": 0.160279
+        },
+        {
+          "charge_date": "2024-06-17",
+          "billed_cost": 1747.981629,
+          "effective_cost": 1781.403732,
+          "consumed_quantity": 11113.69314,
+          "line_items": 934,
+          "billed_cost_per_unit": 0.157282,
+          "effective_cost_per_unit": 0.160289
+        },
+        {
+          "charge_date": "2024-06-18",
+          "billed_cost": 1746.256947,
+          "effective_cost": 1778.957997,
+          "consumed_quantity": 11087.581274,
+          "line_items": 941,
+          "billed_cost_per_unit": 0.157497,
+          "effective_cost_per_unit": 0.160446
+        },
+        {
+          "charge_date": "2024-06-19",
+          "billed_cost": 1034.887997,
+          "effective_cost": 1049.430567,
+          "consumed_quantity": 6510.089892,
+          "line_items": 728,
+          "billed_cost_per_unit": 0.158967,
+          "effective_cost_per_unit": 0.161201
+        }
+      ]
+    }
+  }
+}
